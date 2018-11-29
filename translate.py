@@ -1,3 +1,5 @@
+# -*- encoding: utf-8 -*-
+
 import os
 import re
 import json
@@ -266,7 +268,7 @@ def quotes(lang='en'):
 	# save changes to file
 	print("Saving changes shown above to :", os.path.join(lang, xml_dir, xml_fname))
 	with open(os.path.join(lang, xml_dir, xml_fname), 'w') as f:
-		f.write(xmltodict.unparse(xml, pretty=True))
+		f.write(xmltodict.unparse(xml, pretty=True).encode('UTF-8'))
 
 	# open file again and convert `<Yomi></Yomi>` to `<Yomi />`, which the program expects apparently
 	with open(os.path.join(lang, xml_dir, xml_fname), 'r') as f:
@@ -282,5 +284,5 @@ def quotes(lang='en'):
 #quests()
 #quest_hash()
 #stype()
-quotes('tcn')
+quotes()
 print("Changes compiled. To start over, replace the `Xml/` folder in `en/` with the one from `jp/`.")
