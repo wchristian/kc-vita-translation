@@ -7,7 +7,7 @@ import xmltodict
 xml_dir = os.path.join("Xml", "tables", "master")
 jp_xml_dir = os.path.join("jp", xml_dir)
 en_xml_dir = os.path.join("en", xml_dir)
-kc3_trans_dir = "kc3-vita-translations"
+kc3_trans_dir = os.path.join("kc3-translations", "data")
 kc3_en_dir = os.path.join(kc3_trans_dir, "en")
 kc3_jp_dir = os.path.join(kc3_trans_dir, "jp")
 

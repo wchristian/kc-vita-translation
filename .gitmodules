@@ -1,0 +1,3 @@
+[submodule "kc3-translations"]
+    path = kc3-translations
+    url = git@github.com:wchristian/kc3-translations.git
