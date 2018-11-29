@@ -206,77 +206,45 @@ def quotes(lang='en'):
 	xml = xmltodict.parse(open(os.path.join(jp_xml_dir, xml_fname), 'rb'))
 
 	# get KC3 JSON, id as key and translation as value
-	list_fname = 'quotes.json'
-	datalist = json.load(open(os.path.join(kc3_trans_dir, lang, list_fname), 'r'))
+	datalist = json.load(open(os.path.join(kc3_trans_dir, lang, 'quotes.json'), 'r'))
 	
 	# get original ship name to help
-	shipxml_fname = 'mst_ship.xml'
-	shipxml = xmltodict.parse(open(os.path.join(en_xml_dir, shipxml_fname), 'rb'))
+	shipxml = xmltodict.parse(open(os.path.join(en_xml_dir, 'mst_ship.xml'), 'rb'))
 
-	# compile a shiphash table with Id as key by processing shiplist XML
-	shiplist = {}
-	for item in shipxml['mst_ship_data']['mst_ship']:
-		shiplist[item['Id']] = item['Name']
-
-	# compile a shiphash table with Name as key
-	shipnames = {}
-	for item in shipxml['mst_ship_data']['mst_ship']:
-		shipnames[item['Name']] = item['Id']
+	vita_kc3_map = {
+		'147': '35',
+		'177': '176',
+		'180': '175',
+		'353': '432',
+		'357': '440',
+		'463': '440',
+	}
 
 	# replace all names with corresponding unicode string
 	for item in xml['mst_shiptext_data']['mst_shiptext']:
-		if (item['Id'] == '147'): # Verniy
-			item['Getmes'] = datalist['147']['1'] # retain original getmessage
-			item['Sinfo'] = datalist['35']['25']
-			continue
-		if (item['Id'] == '177'): # Prinz Eugen (not easily found due to space)
-			item['Getmes'] = datalist['176']['1']
-			item['Sinfo'] = datalist['176']['25']
-			continue
-		if (item['Id'] == '353'): # Graf Zeppelin (not easily found due to space)
-			item['Getmes'] = datalist['432']['1'] # retain original getmessage
-			item['Sinfo'] = datalist['432']['25']
-			continue
-		elif (item['Id'] == '357') or (item['Id'] == '463'): # Iowa
-			item['Getmes'] = datalist['440']['1']
-			item['Sinfo'] = datalist['440']['25']
-			continue
-		
-		# Skip null shiptext IDs
 		if (item['Getmes'] == None) and (item['Sinfo'] == None):
 			continue
 		
+		item_id = item['Id']
+		if item_id in vita_kc3_map:
+			item_id = vita_kc3_map[item_id]
+
 		try:
-			item['Getmes'] = datalist[item['Id']]['1'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
+			item['Getmes'] = datalist[item_id]['1'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
 		except KeyError: # if get message not found, check if kai
 			pass
 		
 		try:
-			item['Sinfo'] = datalist[item['Id']]['25'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
+			item['Sinfo'] = datalist[item_id]['25'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
 		except KeyError: # ignore ship IDs with empty slots
-			# if Sinfo is missing, get base name to find and insert base ship text
-			fullname = shiplist[item['Id']].split()
-			
-			try:
-				base_id = shipnames[fullname[0]] # find basename ID
-				item['Getmes'] = datalist[base_id]['1'].replace(r'<br/>', r'\n')
-				item['Sinfo'] = datalist[base_id]['25'].replace('<br/>', r'\n')
-			except KeyError:
-				pass
+			pass
 
 	
 	# save changes to file
 	print("Saving changes shown above to :", os.path.join(lang, xml_dir, xml_fname))
-	with open(os.path.join(lang, xml_dir, xml_fname), 'w') as f:
-		f.write(xmltodict.unparse(xml, pretty=True).encode('UTF-8'))
-
-	# open file again and convert `<Yomi></Yomi>` to `<Yomi />`, which the program expects apparently
-	with open(os.path.join(lang, xml_dir, xml_fname), 'r') as f:
-		filedata = f.read()
-	
+	filedata = xmltodict.unparse(xml, pretty=True).encode('UTF-8')
 	filedata = re.sub(r'\<(\w+)\>\</(\w+)\>', r'<\1 />', filedata) # in memory but should be small
-
-	with open(os.path.join(lang, xml_dir, xml_fname), 'w') as f:
+	with open(os.path.join(lang, xml_dir, xml_fname), 'wb') as f:
 		f.write(filedata)
 
 #ships()
