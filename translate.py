@@ -9,7 +9,8 @@ import xmltodict
 xml_dir = os.path.join("Xml", "tables", "master")
 jp_xml_dir = os.path.join("jp", xml_dir)
 en_xml_dir = os.path.join("en", xml_dir)
-kc3_trans_dir = os.path.join("kc3-translations", "data")
+kc3_trans_base_dir = "kc3-translations"
+kc3_trans_dir = os.path.join(kc3_trans_base_dir, "data")
 kc3_en_dir = os.path.join(kc3_trans_dir, "en")
 kc3_jp_dir = os.path.join(kc3_trans_dir, "jp")
 
@@ -210,15 +211,15 @@ def quotes(lang='en'):
 	
 	# get original ship name to help
 	shipxml = xmltodict.parse(open(os.path.join(en_xml_dir, 'mst_ship.xml'), 'rb'))
+	
+	remodellist = json.load(open(os.path.join(kc3_trans_base_dir, 'tools', 'remodelGroups.json'), 'r'))
+	
+	remodels = {}
+	for key, value in remodellist.iteritems():
+		for id in value['group']:
+			remodels[str(id)] = str(key)
 
-	vita_kc3_map = {
-		'147': '35',
-		'177': '176',
-		'180': '175',
-		'353': '432',
-		'357': '440',
-		'463': '440',
-	}
+	vita_kc3_map = { '463': '357' }
 
 	# replace all names with corresponding unicode string
 	for item in xml['mst_shiptext_data']['mst_shiptext']:
@@ -232,11 +233,17 @@ def quotes(lang='en'):
 		try:
 			item['Getmes'] = datalist[item_id]['1'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
 		except KeyError: # if get message not found, check if kai
+			if item_id in remodels:
+				item_id2 = remodels[item_id]
+			item['Getmes'] = datalist[item_id2]['1'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
 			pass
 		
 		try:
 			item['Sinfo'] = datalist[item_id]['25'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
 		except KeyError: # ignore ship IDs with empty slots
+			if item_id in remodels:
+				item_id2 = remodels[item_id]
+			item['Sinfo'] = datalist[item_id2]['25'].replace(r'<br/>', r'\n').replace(r'<br />', r'\n')
 			pass
 
 	
