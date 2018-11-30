@@ -1,2672 +1,2672 @@
 <?xml version="1.0" encoding="utf-8"?>
 <mst_quest_data xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
-<mst_quest>
-	<Id>101</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>601</Torigger>
-	<Name>First Formation!</Name>
-	<Details>Have 2 ships in your main fleet.</Details>
-	<Get_1>11,1,10</Get_1>
-	<Mat>30,30,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>102</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>101</Torigger>
-	<Name>Form a Destroyer Squadron!</Name>
-	<Details>Have 4 DD in your main fleet.</Details>
-	<Get_1>1,1,5</Get_1>
-	<Mat>50,50,50,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>103</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>102</Torigger>
-	<Name>Form a Torpedo Squadron!</Name>
-	<Details>Have a CL as a flagship and 4 DD in your main fleet.</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>101,100,1</Get_2>
-	<Mat>60,60,0,30</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>104</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>103</Torigger>
-	<Name>Form a Six Ship Fleet!</Name>
-	<Details>Have 6 ships in your main fleet.</Details>
-	<Get_1>2,0,2</Get_1>
-	<Mat>70,0,70,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>105</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>103</Torigger>
-	<Name>Form a Squadron with Two Light Cruisers!</Name>
-	<Details>Have 2 CL in your main fleet.</Details>
-	<Get_1>1,2,7</Get_1>
-	<Mat>80,80,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>106</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>104,105</Torigger>
-	<Name>Form a Heavy Cruiser Squadron!</Name>
-	<Details>Have 2 CA in your main fleet.</Details>
-	<Get_1>1,1,5</Get_1>
-	<Get_2>1,1,7</Get_2>
-	<Mat>0,100,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>107</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>106</Torigger>
-	<Name>Form a Carrier Task Force!</Name>
-	<Details>Have a CV/CVL as a flagship and 3 DD in your main fleet.</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>1,1,7</Get_2>
-	<Mat>100,0,100,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>108</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>105</Torigger>
-	<Name>Form the Tenryuu-class!</Name>
-	<Details>Have Tenryuu, and Tatsuta in your main fleet.</Details>
-	<Get_1>1,2,5</Get_1>
-	<Get_2>101,100,1</Get_2>
-	<Mat>100,100,100,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>109</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>304,238</Torigger>
-	<Name>Form the Sendai class!</Name>
-	<Details>Have Sendai , Jintsuu, and Naka in your main fleet.</Details>
-	<Get_1>2,0,5</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>0,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>110</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>109</Torigger>
-	<Name>Form the Myoukou-class!</Name>
-	<Details>Have Myoukou, Nachi, Ashigara, and Haguro in your main fleet.</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,1,6</Get_2>
-	<Mat>150,100,150,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>111</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>108</Torigger>
-	<Name>Form the Fusou-class!</Name>
-	<Details>Have Fusou and Yamashiro in your main fleet.</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,2,6</Get_2>
-	<Mat>200,200,200,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>112</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>111</Torigger>
-	<Name>Form the Ise-class!</Name>
-	<Details>Have Ise and Hyuuga in your main fleet.</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,2,6</Get_2>
-	<Mat>300,200,300,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>113</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>107</Torigger>
-	<Name>Form the Main Fleet with BB and CA!</Name>
-	<Details>Have a BB and 2 CA in your main fleet.</Details>
-	<Get_1>1,2,5</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>0,200,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>114</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>113,118</Torigger>
-	<Name>Organize the Nagumo Task Force!</Name>
-	<Details>Have ONLY Akagi, Kaga, Hiryuu, and Souryuu in your main fleet.</Details>
-	<Get_1>2,0,8</Get_1>
-	<Get_2>101,1000,1</Get_2>
-	<Mat>300,300,300,700</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>115</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>104</Torigger>
-	<Name>Form the Second Fleet!</Name>
-	<Details>Have a flagship in your second fleet.</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>100,100,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>116</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>104</Torigger>
-	<Name>Ready a Seaplane Tender</Name>
-	<Details>Have an Seaplane Tender in your main fleet.</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>101,100,1</Get_2>
-	<Mat>0,0,0,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>117</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>215</Torigger>
-	<Name>Form a Carrier Task Force in the Second Fleet!</Name>
-	<Details>Have a CV/CVL and 3 DD in your second fleet.</Details>
-	<Get_1>1,2,5</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>100,0,0,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>118</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>110,239</Torigger>
-	<Name>Form the Kongou-class!</Name>
-	<Details>Have Kongou, Hiei, Haruna, and Kirishima in your main fleet.</Details>
-	<Get_1>2,0,7</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>0,0,400,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>119</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>113</Torigger>
-	<Name>Form the Mikawa Fleet!</Name>
-	<Details>Have Choukai, Aoba, Kako, Furutaka, Tenryuu, and a FAST ship in your main fleet.</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>400,0,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>120</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>116</Torigger>
-	<Name>Form the Destroyer Division 6!</Name>
-	<Details>Have ONLY Akatsuki, Hibiki, Inazuma, and Ikazuchi in your main fleet.</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>150,150,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>121</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>119</Torigger>
-	<Name>Form the Cruiser Division 4!</Name>
-	<Details>Have Atago, Takao, Choukai, and Maya in your main fleet.</Details>
-	<Get_1>1,4,7</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>300,150,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>122</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>121</Torigger>
-	<Name>Form the Nishimura Fleet!</Name>
-	<Details>Have Fusou, Yamashiro, Mogami, and Shigure in your main fleet.</Details>
-	<Get_1>13,1,54</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>200,200,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>123</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>122</Torigger>
-	<Name>Form the Carrier Division 5!</Name>
-	<Details>Have Shoukaku, Zuikaku, and 2 DD in your main fleet.</Details>
-	<Get_1>13,1,63</Get_1>
-	<Get_2>101,700,1</Get_2>
-	<Mat>500,0,0,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>124</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>121</Torigger>
-	<Name>Form the New Mikawa Fleet!</Name>
-	<Details>Have Choukai, Aoba, Kinugasa, Kako, Furutaka, and Tenryuu in your main fleet.</Details>
-	<Get_1>13,1,54</Get_1>
-	<Get_2>101,450,1</Get_2>
-	<Mat>300,0,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>125</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>121</Torigger>
-	<Name>Form a Submarine Fleet!</Name>
-	<Details>Have 2 SS in your main fleet.</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>150,150,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>126</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>122</Torigger>
-	<Name>Form a Naval Aviation Strike Fleet!</Name>
-	<Details>Have 2 BBV and 2 CAV in your main fleet.</Details>
-	<Get_1>12,2,26</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>0,0,250,250</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>127</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>121</Torigger>
-	<Name>Form a Medium-Sized Submarine Fleet!</Name>
-	<Details>Have 3 SS in your main fleet.</Details>
-	<Get_1>13,1,59</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>150,150,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>128</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>120</Torigger>
-	<Name>Form the Cruiser Division 6!</Name>
-	<Details>Have Furutaka, Kako, Aoba, and Kinugasa in your main fleet.</Details>
-	<Get_1>13,1,59</Get_1>
-	<Get_2>101,350,1</Get_2>
-	<Mat>300,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>129</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>121</Torigger>
-	<Name>Form the 5th Fleet!</Name>
-	<Details>Have Nachi, Ashigara, Tama, and Kiso in your fleet.</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,350,1</Get_2>
-	<Mat>350,0,350,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>130</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>129</Torigger>
-	<Name>Form the Torpedo Squadron 1!</Name>
-	<Details>Have Abukuma, Akebono, Ushio, Kasumi and Shiranui in your fleet.</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,350,1</Get_2>
-	<Mat>200,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>131</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>125</Torigger>
-	<Name>Form the Destroyer Division 8!</Name>
-	<Details>Have Asashio, Michishio, Ooshio, and Arashio in your fleet.</Details>
-	<Get_1>12,1,145</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>180,180,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>132</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>239</Torigger>
-	<Name>Form the Destroyer Division 18!</Name>
-	<Details>Have ONLY Kasumi, Arare, Kagerou, and Shiranui in your fleet.</Details>
-	<Get_1>12,1,145</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>180,180,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>133</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>131</Torigger>
-	<Name>Form the Destroyer Division 30 (First Generation)!</Name>
-	<Details>Have ONLY Mutsuki, Kisaragi, Yayoi, and Mochizuki in your fleet.</Details>
-	<Get_1>12,1,145</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>230,230,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>134</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>306</Torigger>
-	<Name>In Preparation of Love! (Part 3)</Name>
-	<Details>Organize your feelings and deploy your fleet with a high level flagship (Lv.90~99)!</Details>
-	<Get_1>3,1,12</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>88,88,88,88</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>135</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>245</Torigger>
-	<Name>A New Voyage!</Name>
-	<Details>Organize a fleet of 6 ships with your newly bonded ship of Lv.100 or more as flagship!</Details>
-	<Get_1>12,1,43</Get_1>
-	<Mat>300,300,300,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>136</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>133</Torigger>
-	<Name>Form the 30th Destroyer Fleet (Second Generation).</Name>
-	<Details>Have only Mutsuki, Yayoi, Uzuki, and Mochizuki in your fleet.</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>230,230,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>137</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>248</Torigger>
-	<Name>Form the 5th Fleet!</Name>
-	<Details>Have Myoukou, Nachi, and Haguro in your fleet.</Details>
-	<Get_1>1,4,7</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>0,350,350,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>138</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>128</Torigger>
-	<Name>Form the new 2nd Carrier Division!</Name>
-	<Details>Have Hiryuu Kai Ni as the flagship, Souryuu, and 2 destroyers in your fleet.</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>101,700,1</Get_2>
-	<Mat>200,200,0,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>139</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>127</Torigger>
-	<Name>Form the 6th Submarine Fleet</Name>
-	<Details>Have a submarine tender and 4 (or more) submarines in your fleet.</Details>
-	<Get_1>13,1,59</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>250,250,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>140</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>137</Torigger>
-	<Name>Test the new RADAR!</Name>
-	<Details>Have Myoukou Kai-Ni as the flagship of your fleet.</Details>
-	<Get_1>12,1,88</Get_1>
-	<Mat>300,0,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>141</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>250</Torigger>
-	<Name>Reorganise the Strengthened 2nd Carrier Division.</Name>
-	<Details>Have Souryuu Kai-Ni as flagship with Hiryuu Kai-Ni, and 2 destroyers in your fleet.</Details>
-	<Get_1>1,4,7</Get_1>
-	<Get_2>101,800,1</Get_2>
-	<Mat>0,0,0,450</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>142</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>123</Torigger>
-	<Name>Organise the Elite 3rd Battleship Division.</Name>
-	<Details>Have all four Kongou-class Kai class ships and 2 battleships in your main fleet.</Details>
-	<Get_1>1,2,5</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>100,100,100,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>143</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>132</Torigger>
-	<Name>Deploy a New Standard Aircraft Carrier.</Name>
-	<Details>Have Unryuu, Amagi or Katsuragi as your flagship.</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,800,1</Get_2>
-	<Mat>0,250,250,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>144</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>257</Torigger>
-	<Name>Organise the Main Battleship Fleet: the 2nd Squadron!</Name>
-	<Details>Have Nagato, Mutsu, Fusou, and Yamashiro in your main fleet.</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>400,400,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>145</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>116,297</Torigger>
-	<Name>Prepare the Arsenal for Renovations.</Name>
-	<Details>Have Akashi as your flagship in your main fleet.</Details>
-	<Get_1>1,5,8</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>100,0,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>146</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>137,224</Torigger>
-	<Name>Organise the Nishimura Fleet!</Name>
-	<Details>Have Fusou, Yamashiro, Mogami, Shigure, and Michishio in your main fleet.</Details>
-	<Get_1>1,3,8</Get_1>
-	<Get_2>101,600,1</Get_2>
-	<Mat>300,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>147</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>123</Torigger>
-	<Name>Organise the Counterattack Squadron!</Name>
-	<Details>Have Kasumi as the flagship, Ashigara, 1 CL and 3 more DDs in your main fleet.</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>1,3,7</Get_2>
-	<Mat>250,250,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>148</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>132</Torigger>
-	<Name>Organise the 11th Destroyer Division!</Name>
-	<Details>Have the 4 Special-type destroyers: Fubuki, Shirayuki, Hatsuyuki, and Murakumo in your main fleet. One of them should be the flagship.</Details>
-	<Get_1>12,1,145</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>110,110,110,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>149</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>266</Torigger>
-	<Name>Organise the 21st Destroyer Division!</Name>
-	<Details>Have only Hatsuharu, Nenohi, Wakaba, and Hatsushimo in your main fleet.</Details>
-	<Get_1>12,1,145</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>210,210,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>150</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>270</Torigger>
-	<Name>Organise the 22nd Destroyer Division!</Name>
-	<Details>Have only Satsuki, Fumizuki, Nagatsuki, and 1 more DD in your main fleet.</Details>
-	<Get_1>12,1,145</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>220,220,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>151</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>136,227</Torigger>
-	<Name>Organise the New Edition of the Mikawa Fleet!</Name>
-	<Details>Have Choukai Kai-Ni as the flagship and any five of Aoba, Kinugasa, Kako, Furutaka, Tenryuu, Yuubari in your main fleet.</Details>
-	<Get_1>13,1,54</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>300,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>152</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>111,273</Torigger>
-	<Name>Organize the 18th Squadron!</Name>
-	<Details>Have Tenryuu, Tatsuta, and 2 or more other ships in your fleet.</Details>
-	<Get_1>103,1,1</Get_1>
-	<Get_2>1,2,6</Get_2>
-	<Mat>180,180,0,180</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>153</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>227</Torigger>
-	<Name>Organize the surface attack fleet!</Name>
-	<Details>Have Hiei, Kirishima, Nagara, Akatsuki, Ikazuchi, Inazuma in your fleet</Details>
-	<Get_1>12,1,43</Get_1>
-	<Get_2>101,550,1</Get_2>
-	<Mat>0,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>154</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>224</Torigger>
-	<Name>Organize the new 6th Destroyer Division!</Name>
-	<Details>Have Akatsuki Kai-Ni as Flagship with Hibiki/Bep, Ikazuchi, Inazuma in your fleet</Details>
-	<Get_1>12,1,74</Get_1>
-	<Mat>150,150,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>155</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>201,240</Torigger>
-	<Name>「第一水雷戦隊」北方突入準備！</Name>
-	<Details>「阿武隈」を旗艦として「響」「初霜」「若葉」「五月雨」「島風」による一水戦を編成せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>200,200,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>156</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>309</Torigger>
-	<Name>「第一水雷戦隊」北方再突入準備！</Name>
-	<Details>「阿武隈改二」を旗艦として「響」「夕雲」「長波」「秋雲」「島風」の一水戦を再編成せよ！</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>300,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>157</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>999</Torigger>
-	<Name>「赤城」に艦攻「村田隊」を配属せよ！</Name>
-	<Details>秘書艦を航空母艦「赤城」とし、同艦に艦攻「村田隊」を配属せよ！</Details>
-	<Get_1>12,2,43</Get_1>
-	<Get_2>13,1,54</Get_2>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>158</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>999</Torigger>
-	<Name>「翔鶴」に艦攻「村田隊」を配置転換せよ！</Name>
-	<Details>秘書艦を航空母艦「翔鶴」として、同艦に艦攻「村田隊」を配置転換せよ！</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>1,3,8</Get_2>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>159</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>282</Torigger>
-	<Name>空母機動部隊「第三艦隊」を編成せよ！</Name>
-	<Details>「翔鶴」を旗艦として、「瑞鶴」「瑞鳳」及び随伴艦を配備した第三艦隊を編成せよ！</Details>
-	<Get_1>1,4,8</Get_1>
-	<Get_2>101,1000,1</Get_2>
-	<Mat>300,300,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>160</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>263,123</Torigger>
-	<Name>Reorganize the 5th Carrier Division!</Name>
-	<Details>Have Shoukaku, Zuikaku, Oboro and Akigumo in your main fleet.</Details>
-	<Get_1>1,5,7</Get_1>
-	<Get_2>101,800,1</Get_2>
-	<Mat>300,0,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>161</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>151,262</Torigger>
-	<Name>新編「第二一戦隊」出撃準備！</Name>
-	<Details>「那智改二」「足柄改二」及び「多摩」「木曾」を基幹とした、第二一戦隊を編成せよ！</Details>
-	<Get_1>1,4,8</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>210,210,210,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>162</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>216,109</Torigger>
-	<Name>Organize the 16th Squadron!</Name>
-	<Details>Have Natori as flagship, Isuzu and Kinu in your fleet.</Details>
-	<Get_1>1,4,7</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>160,160,160,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>163</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>263,159</Torigger>
-	<Name>Organize the 3rd Carrier Division.</Name>
-	<Details>Have Zuikaku Kai as flagship, Zuihou, Chitose, and Chiyoda (both as CVL, not AV) in your main fleet.</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>13,1,70</Get_2>
-	<Mat>600,600,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>164</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>292</Torigger>
-	<Name>Organize the 4th Carrier Division!</Name>
-	<Details>Have Ise Kai and Hyuuga Kai in your main fleet.</Details>
-	<Get_1>12,1,79</Get_1>
-	<Get_2>1,3,8</Get_2>
-	<Mat>0,400,700,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>165</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>265,164</Torigger>
-	<Name>Organize Ozawa's Fleet!</Name>
-	<Details>Have Zuikaku Kai as flagship, Zuihou Kai, Chitose and Chiyoda (both as CVL), Ise Kai and Hyuuga Kai in your main fleet!</Details>
-	<Get_1>1,5,7</Get_1>
-	<Get_2>13,1,70</Get_2>
-	<Mat>0,800,0,600</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>166</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>293,625</Torigger>
-	<Name>Organize the New Carrier Division!</Name>
-	<Details>Have Zuikaku Kai Ni, Shoukaku Kai Ni and two Destroyers in your fleet.</Details>
-	<Get_1>13,2,59</Get_1>
-	<Get_2>13,1,70</Get_2>
-	<Mat>600,600,0,900</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>167</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>288</Torigger>
-	<Name>Organize the 16th Squadron (Second Generation)!</Name>
-	<Details>Have Natori as flagship, Isuzu and Kinu in your fleet.</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>1,3,6</Get_2>
-	<Mat>300,300,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>168</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>294,286</Torigger>
-	<Name>Organize the New Carrier Division!</Name>
-	<Details>Have 2 CV, 2 BBV/CAV and 2 DD in your fleet.</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>1,3,8</Get_2>
-	<Mat>0,800,0,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>169</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>295,147</Torigger>
-	<Name>Organise a Forced High-speed Transport Fleet!</Name>
-	<Details>Have Sendai Kai Ni as flagship, Kawakaze Kai Ni, Shigure Kai Ni and two other destroyers in your fleet.</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>12,3,145</Get_2>
-	<Mat>400,400,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>170</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>239,127</Torigger>
-	<Name>Seikyo a case organize the " submarine fleet " !</Name>
-	<Details>Have a level 80 Submarines as flagship with atleast 3 other lvl 40 Submarines in any of your fleets</Details>
-	<Get_1>12,1,67</Get_1>
-	<Get_2>1,3,7</Get_2>
-	<Mat>400,400,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>171</Id>
-	<Category>1</Category>
-	<Type>1</Type>
-	<Torigger>296,164</Torigger>
-	<Name>Organize the Seikyo "Aviation Battleship ABV " squadron </Name>
-	<Details>「伊勢改」「日向改」「扶桑改二」「山城改二」と直衛駆逐艦2隻の精強航空戦艦戦隊を編成せよ！</Details>
-	<Get_1>12,1,80</Get_1>
-	<Get_2>1,3,7</Get_2>
-	<Mat>300,0,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>201</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>204</Torigger>
-	<Name>敵艦隊を撃破せよ！</Name>
-	<Details>艦隊を出撃させ、敵艦隊を捕捉、これを撃滅せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Mat>100,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>202</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>302</Torigger>
-	<Name>「艦娘」出撃！</Name>
-	<Details>艦隊を出撃させ、敵艦隊と交戦せよ！</Details>
-	<Get_1>1,1,7</Get_1>
-	<Mat>30,30,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>203</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>202</Torigger>
-	<Name>鎮守府正面海域を護れ！</Name>
-	<Details>鎮守府正面海域に艦隊を出撃させ、敵艦の跳梁を阻止せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Mat>50,50,50,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>204</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>203</Torigger>
-	<Name>鎮守府海域沖を警備せよ！</Name>
-	<Details>鎮守府海域沖に艦隊を出撃させ、同方面の警備を強化せよ！</Details>
-	<Get_1>103,1,1</Get_1>
-	<Get_2>3,1,10</Get_2>
-	<Mat>100,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>205</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>204</Torigger>
-	<Name>接近する「敵前衛艦隊」を迎撃せよ！</Name>
-	<Details>鎮守府海域沖に接近する「敵前衛艦隊」を捕捉、これを撃破せよ！</Details>
-	<Get_1>11,1,11</Get_1>
-	<Get_2>12,1,44</Get_2>
-	<Mat>100,0,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>206</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>205</Torigger>
-	<Name>「水雷戦隊」出撃せよ！</Name>
-	<Details>軽巡洋艦1隻を旗艦とし、複数の駆逐艦からなる水雷戦隊で出撃せよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>101,100,1</Get_2>
-	<Mat>70,70,0,70</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>207</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>206,106</Torigger>
-	<Name>「重巡洋艦」出撃せよ！</Name>
-	<Details>重巡洋艦を旗艦とした艦隊を編成、これを出撃させよ！</Details>
-	<Get_1>2,0,3</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>80,80,80,80</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>208</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>207</Torigger>
-	<Name>「戦艦」出撃せよ！</Name>
-	<Details>海上の覇者、戦艦を旗艦とした艦隊を編成、これを出撃させよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>0,160,160,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>209</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>208</Torigger>
-	<Name>「空母機動部隊」抜錨せよ！</Name>
-	<Details>空母1隻とその護衛艦艇で構成した空母機動部隊を出撃させよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>200,0,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>210</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>216</Torigger>
-	<Name>敵艦隊を全力邀撃せよ！</Name>
-	<Details>艦隊全力出撃！今月中に艦隊を8回以上出撃、遊弋する敵艦隊を邀撃せよ！</Details>
-	<Get_1>1,4,6</Get_1>
-	<Get_2>101,50,1</Get_2>
-	<Mat>250,250,250,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>211</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>201</Torigger>
-	<Name>敵空母を撃沈せよ！</Name>
-	<Details>艦隊の脅威となる敵空母群。これを捕捉し、同2隻を確実に撃沈せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>150,150,150,450</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>212</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>201</Torigger>
-	<Name>敵輸送船団を叩け！</Name>
-	<Details>複数の輸送艦を撃沈し、敵の補給路を寸断せよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>0,600,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>213</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>216</Torigger>
-	<Name>海上通商破壊作戦</Name>
-	<Details>今月中に敵輸送艦を5隻以上撃沈せよ！</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>500,0,500,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>214</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>216</Torigger>
-	<Name>あ号作戦</Name>
-	<Details>今月中に全力出撃を行い、可能な限り多くの敵艦隊を捕捉、これを迎撃せよ！</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>400,400,400,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>215</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>115</Torigger>
-	<Name>新設第2艦隊、抜錨せよ！</Name>
-	<Details>新たに編成した「第2艦隊」を出撃させよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>0,0,200,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>216</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>201</Torigger>
-	<Name>Ambush an Enemy Fleet</Name>
-	<Details>Defeat an enemy fleet</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,2,6</Get_2>
-	<Mat>100,100,100,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>217</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>117</Torigger>
-	<Name>Crush The Enemy Task Force!</Name>
-	<Details>Sink an enemy aircraft carrier!</Details>
-	<Get_1>11,1,83</Get_1>
-	<Mat>0,0,0,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>218</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>210</Torigger>
-	<Name>Shred Enemy Supply lines</Name>
-	<Details>Sink 3 enemy transport ships"</Details>
-	<Get_1>1,2,5</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>300,50,300,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>219</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>119</Torigger>
-	<Name>Sortie the Mikawa Fleet</Name>
-	<Details>Sortie Choukai, Aoba, Kako, Furutaka, and Tenryuu, with one additional fast ship to any map</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>300,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>220</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>218</Torigger>
-	<Name>い号作戦</Name>
-	<Details>有力な母艦航空隊で全力出撃を行い、今月中に可能な限り多くの敵空母を撃滅せよ！</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>0,600,0,600</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>221</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>214</Torigger>
-	<Name>ろ号作戦</Name>
-	<Details>今月中に可能な限り敵輸送船団を捕捉、敵輸送艦を撃滅し、敵補給線を寸断せよ！</Details>
-	<Get_1>1,3,5</Get_1>
-	<Get_2>101,250,1</Get_2>
-	<Mat>400,0,800,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>222</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>213</Torigger>
-	<Name>Sortie the 6th Destroyer Division</Name>
-	<Details>Sortie a fleet with ONLY Akatsuki, Hibiki, Inazuma, and Ikazuchi</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>200,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>223</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>121</Torigger>
-	<Name>「第四戦隊」出撃せよ！</Name>
-	<Details>「愛宕」「高雄」「鳥海」「摩耶」を基幹とする第四戦隊で、近海諸島防衛線の敵を撃滅せよ！</Details>
-	<Get_1>3,1,10</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>150,100,150,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>224</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>122</Torigger>
-	<Name>「西村艦隊」出撃せよ！</Name>
-	<Details>「扶桑」「山城」「最上」「時雨」を基幹とする西村艦隊で、南方航路西部の敵を撃破せよ！</Details>
-	<Get_1>13,1,63</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>400,0,400,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>225</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>123</Torigger>
-	<Name>「第五航空戦隊」出撃せよ！</Name>
-	<Details>「翔鶴」「瑞鶴」を基幹とする第五航空戦隊で、沖ノ島海域の敵を邀撃せよ！</Details>
-	<Get_1>3,1,12</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>200,200,0,700</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>226</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>218,235</Torigger>
-	<Name>南方連絡海域の制海権を確立せよ！</Name>
-	<Details>艦隊を南方連絡海域に全力出撃させ今月中に敵艦隊を撃滅、同方面の制海権を確立せよ！</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>300,0,0,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>227</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>124</Torigger>
-	<Name>新「三川艦隊」出撃せよ！</Name>
-	<Details>完全編成した「三川艦隊」をもって、トラック泊地の警備を実施、同方面の制海権を確保せよ！</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,250,1</Get_2>
-	<Mat>100,150,100,150</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>228</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>220</Torigger>
-	<Name>Marine Escort Battle</Name>
-	<Details>Sink 10 Submarines</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,2,8</Get_2>
-	<Mat>600,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>229</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>228</Torigger>
-	<Name>トラック泊地を防衛せよ！</Name>
-	<Details>南方泊地海域方面に接近中敵艦隊を撃破、同方面及びトラック泊地を防衛せよ！</Details>
-	<Get_1>1,2,5</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>400,0,0,700</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>230</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>226</Torigger>
-	<Name>敵潜水艦を制圧せよ！</Name>
-	<Details>対潜能力の充実した艦隊で出撃、敵潜水艦狩りを実施せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>101,100,1</Get_2>
-	<Mat>300,30,300,30</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>231</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>125</Torigger>
-	<Name>「潜水艦隊」出撃せよ！</Name>
-	<Details>伊号潜水艦2隻以上からなる潜水艦隊でオリョール海西部の敵艦隊を撃破せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>150,0,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>232</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>126</Torigger>
-	<Name>「航空水上打撃艦隊」出撃せよ！</Name>
-	<Details>航空戦艦2隻と航空巡洋艦2隻を基幹とする艦隊で、幌筵泊地沖の敵艦隊を邀撃せよ！</Details>
-	<Get_1>13,1,54</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>0,300,0,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>233</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>128</Torigger>
-	<Name>「第六戦隊」出撃せよ！</Name>
-	<Details>「第六戦隊」をもって出撃し、オリョール海東部の敵と交戦、これに「完全勝利」せよ！</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>400,200,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>234</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>206,109</Torigger>
-	<Name>北方海峡の警備を実施せよ！</Name>
-	<Details>有力な艦隊を北方海峡に展開、同海峡の警備を複数回実施せよ！</Details>
-	<Get_1>12,1,28</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>300,0,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>235</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>207,237</Torigger>
-	<Name>南方連絡海域正面の制海権を確保せよ！</Name>
-	<Details>有力な艦隊を南方海域正面に展開、敵戦力を撃滅して同海域の制海権を確保せよ！</Details>
-	<Get_1>12,1,46</Get_1>
-	<Get_2>103,2,1</Get_2>
-	<Mat>400,0,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>236</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>235,316</Torigger>
-	<Name>トラック泊地周辺の対潜哨戒を実施せよ！</Name>
-	<Details>艦隊を南方泊地に進出させ、トラック泊地対潜哨戒を実施せよ！</Details>
-	<Get_1>11,1,89</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>300,300,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>237</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>103,205</Torigger>
-	<Name>近海諸島防衛線を支援せよ！</Name>
-	<Details>艦隊を鎮守府海域外縁部に展開、近海諸島防衛線を支援せよ！</Details>
-	<Get_1>11,1,123</Get_1>
-	<Get_2>103,1,1</Get_2>
-	<Mat>200,0,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>238</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>235</Torigger>
-	<Name>南方連絡航路対潜哨戒を実施せよ！</Name>
-	<Details>有力な艦隊を南方海域正面に展開、敵戦力を撃滅して同海域の制海権を確保せよ！</Details>
-	<Get_1>2,0,4</Get_1>
-	<Get_2>103,2,1</Get_2>
-	<Mat>400,0,400,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>239</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>234</Torigger>
-	<Name>オリョール海西部に進出せよ！</Name>
-	<Details>有力な艦隊を中部西海域に展開、オリョール海進出を図れ！</Details>
-	<Get_1>2,0,6</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>400,400,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>240</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>132,279</Torigger>
-	<Name>「第十八駆逐隊」出撃せよ！</Name>
-	<Details>編成した「第十八駆逐隊」を含む艦隊で出撃し、北方海域モーレイ海の敵を撃滅せよ！</Details>
-	<Get_1>3,1,12</Get_1>
-	<Get_2>1,2,7</Get_2>
-	<Mat>0,200,0,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>241</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>228</Torigger>
-	<Name>敵北方艦隊主力を撃滅せよ！</Name>
-	<Details>北方海域の深部に出撃し、敵北方艦隊の主力艦隊を捕捉、これを撃滅せよ！</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>1,3,8</Get_2>
-	<Mat>500,300,500,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>242</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>229,285</Torigger>
-	<Name>敵東方中枢艦隊を撃破せよ！</Name>
-	<Details>西方海域カレー洋深部に突入し、敵秘匿泊地を攻撃、同泊地周辺の敵戦力を痛打せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,800,1</Get_2>
-	<Mat>800,0,800,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>243</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>258</Torigger>
-	<Name>南方海域珊瑚諸島沖の制空権を握れ！</Name>
-	<Details>南方海域珊瑚諸島沖に反復出撃し、敵機動部隊本隊を捕捉撃滅、制海権を確保せよ！</Details>
-	<Get_1>1,5,7</Get_1>
-	<Get_2>1,5,8</Get_2>
-	<Mat>0,600,0,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>244</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>133,279</Torigger>
-	<Name>「第三十駆逐隊」出撃せよ！</Name>
-	<Details>「第三十駆逐隊(第一次)」を含む艦隊で出撃し、キス島沖の主力艦隊と交戦せよ！</Details>
-	<Get_1>13,1,54</Get_1>
-	<Mat>200,200,200,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>245</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>134</Torigger>
-	<Name>式の準備！(最終)</Name>
-	<Details>練度の高い(Lv.90～99)第一艦隊旗艦で出撃し、オリョール海西部の暁に勝利を刻め！</Details>
-	<Get_1>13,1,55</Get_1>
-	<Mat>0,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>246</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>135,285</Torigger>
-	<Name>二人でする初めての任務！</Name>
-	<Details>強い絆を結んだ艦娘を旗艦とした第一艦隊でリランカ島へ出撃、敵中枢を撃滅せよ！</Details>
-	<Get_1>14,1,183</Get_1>
-	<Mat>500,500,500,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>247</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>412,285</Torigger>
-	<Name>「航空戦艦」抜錨せよ！</Name>
-	<Details>航空戦艦2隻を基幹とする艦隊を西方海域カレー洋に展開、同海域の敵勢力を撃破せよ！</Details>
-	<Get_1>1,4,6</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>0,500,500,900</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>248</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>136</Torigger>
-	<Name>「第三十駆逐隊」対潜哨戒！</Name>
-	<Details>「第三十駆逐隊(第二次)」は直ちに抜錨！南方トラック泊地の対潜哨戒を実施せよ！</Details>
-	<Get_1>13,1,52</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>330,330,330,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>249</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>137</Torigger>
-	<Name>「第五戦隊」出撃せよ！</Name>
-	<Details>「第五戦隊」は沖ノ島沖の戦闘哨戒を実施、敵艦隊主力を捕捉、これを撃滅せよ！</Details>
-	<Get_1>1,5,7</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>550,550,550,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>250</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>138</Torigger>
-	<Name>新編「第二航空戦隊」出撃せよ！</Name>
-	<Details>新編「二航戦」を基幹とした艦隊で、珊瑚諸島沖に出撃、敵機動部隊を撃滅せよ！</Details>
-	<Get_1>13,1,54</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>0,800,0,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>251</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>141,285</Torigger>
-	<Name>精鋭「第二航空戦隊」抜錨せよ！</Name>
-	<Details>錬成を終え再編成「二航戦」を基幹とした艦隊で、敵リランカ島を空襲、破砕せよ！</Details>
-	<Get_1>13,1,52</Get_1>
-	<Get_2>13,1,70</Get_2>
-	<Mat>800,0,800,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>252</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>142</Torigger>
-	<Name>「第六○一航空隊」発艦せよ！</Name>
-	<Details>雲龍型航空母艦旗艦の機動部隊で南方泊地沖で敵機動部隊を迎撃、これを撃滅せよ！</Details>
-	<Get_1>12,1,108</Get_1>
-	<Get_2>13,1,70</Get_2>
-	<Mat>0,300,0,900</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>253</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>105</Torigger>
-	<Name>「軽空母」戦隊、出撃せよ！</Name>
-	<Details>軽空母1～2隻、軽巡1隻、駆逐艦3～4隻の艦隊でバシー島の敵を撃滅せよ！</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>1,3,6</Get_2>
-	<Mat>0,300,0,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>254</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>206</Torigger>
-	<Name>「水雷戦隊」バシー島沖緊急展開</Name>
-	<Details>軽巡を旗艦とした水雷戦隊(軽巡最大2隻他駆逐艦)でバシー島沖の敵を撃滅せよ！</Details>
-	<Get_1>13,1,52</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>300,500,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>255</Id>
-	<Category>2</Category>
-	<Type>6</Type>
-	<Torigger>254</Torigger>
-	<Name>「潜水艦隊」出撃せよ！</Name>
-	<Details>潜水艦戦力を中核とした艦隊で中部海域哨戒線へ反復出撃、敵戦力を漸減せよ！</Details>
-	<Get_1>13,1,59</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>0,600,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>256</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>221</Torigger>
-	<Name>「水雷戦隊」南西へ！</Name>
-	<Details>軽巡旗艦の水雷戦隊(軽巡最大3隻他駆逐艦)を急派、近海諸島防衛線で敵を撃滅せよ！</Details>
-	<Get_1>13,1,59</Get_1>
-	<Get_2>1,3,8</Get_2>
-	<Mat>500,0,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>257</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>143</Torigger>
-	<Name>「第二戦隊」抜錨！</Name>
-	<Details>「第二戦隊」を基幹とした艦隊でカレー洋に進出、反復出撃により敵海上兵力を撃滅せよ！</Details>
-	<Get_1>12,1,116</Get_1>
-	<Mat>0,800,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>258</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>144</Torigger>
-	<Name>「水上打撃部隊」南方へ！</Name>
-	<Details>戦艦3隻軽巡1隻他を基幹とした水上打撃部隊で南方海域へ進出、敵艦隊を撃滅せよ！</Details>
-	<Get_1>1,4,6</Get_1>
-	<Get_2>1,4,8</Get_2>
-	<Mat>400,400,800,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>259</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>258,279</Torigger>
-	<Name>「戦艦部隊」北方海域に突入せよ！</Name>
-	<Details>戦艦2隻と直援軽空母1隻(正規空母無し)基幹の艦隊で、北方キス島後方海域に突入せよ！</Details>
-	<Get_1>12,1,116</Get_1>
-	<Get_2>1,4,7</Get_2>
-	<Mat>0,600,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>260</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>238</Torigger>
-	<Name>南方連絡線制海権を確保せよ！</Name>
-	<Details>南方航路西部に主力艦隊を展開、敵戦力を撃破して同海域の制海権を確保せよ！</Details>
-	<Get_1>103,2,1</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>400,400,400,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>261</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>146,224</Torigger>
-	<Name>「西村艦隊」南方海域へ進出せよ！</Name>
-	<Details>「西村艦隊」を南方海域に進出させ、敵主力艦隊へ突入、これを撃滅せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>1,5,8</Get_2>
-	<Mat>0,300,700,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>262</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>233</Torigger>
-	<Name>「第六戦隊」オリョール海へ出撃せよ！</Name>
-	<Details>「古鷹」「加古」「青葉」「衣笠」ら「第六戦隊」基幹の艦隊で、オリョール海東部の敵を撃滅せよ！</Details>
-	<Get_1>13,1,52</Get_1>
-	<Get_2>3,2,12</Get_2>
-	<Mat>600,600,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>263</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>221,239</Torigger>
-	<Name>「空母機動部隊」西へ！</Name>
-	<Details>航空母艦2隻(随伴駆逐艦2隻)を基幹とする機動部隊で、カレー洋の敵艦隊を撃滅せよ！</Details>
-	<Get_1>1,4,8</Get_1>
-	<Get_2>3,2,12</Get_2>
-	<Mat>0,0,800,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>264</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>260</Torigger>
-	<Name>資源地帯の制海権を確保せよ！</Name>
-	<Details>南西海域ズンダ海峡付近の敵戦力を撃破して同海峡を制圧、資源地帯の制海権を確保せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,600,1</Get_2>
-	<Mat>600,600,0,600</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>265</Id>
-	<Category>2</Category>
-	<Type>7</Type>
-	<Torigger>263,147</Torigger>
-	<Name>「水上反撃部隊」突入せよ！</Name>
-	<Details>駆逐艦旗艦の重巡1隻軽巡1隻駆逐艦2隻を含む水上反撃部隊を編成、沖ノ島沖に突入せよ！</Details>
-	<Get_1>1,4,7</Get_1>
-	<Get_2>1,5,8</Get_2>
-	<Mat>300,600,0,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>266</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>148</Torigger>
-	<Name>「第十一駆逐隊」出撃せよ！</Name>
-	<Details>「第十一駆逐隊」を含む艦隊で出撃し、中部西海域バシー島沖の敵艦隊を撃破せよ！</Details>
-	<Get_1>13,1,54</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>0,300,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>267</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>264</Torigger>
-	<Name>西南要塞を攻略せよ！</Name>
-	<Details>西南海域要塞沖に主力艦隊を投入、敵東洋艦隊を撃破した後、西南要塞攻略を実施せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,800,1</Get_2>
-	<Mat>800,800,400,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>268</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>149,279</Torigger>
-	<Name>「第二一駆逐隊」出撃せよ！</Name>
-	<Details>「第二一駆逐隊」を含む艦隊で出撃し、北方海域モーレイ海の敵を撃滅せよ！</Details>
-	<Get_1>13,1,56</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>300,300,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>269</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>150</Torigger>
-	<Name>「第二二駆逐隊」出撃せよ！</Name>
-	<Details>「第二二駆逐隊」を含む艦隊で近海諸島防衛線に出撃、敵主力艦隊を撃滅せよ！</Details>
-	<Get_1>13,2,59</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>0,200,0,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>270</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>249,268</Torigger>
-	<Name>「那智戦隊」抜錨せよ！</Name>
-	<Details>旗艦「那智」及び「初霜」「霞」「潮」「曙」他1隻の艦隊でバシー島沖の敵を撃滅せよ！</Details>
-	<Get_1>1,2,8</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>500,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>271</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>416</Torigger>
-	<Name>「改装防空重巡」出撃せよ！</Name>
-	<Details>摩耶改または摩耶改二及び駆逐3隻を含む艦隊で南方トラック泊地の警備を実施せよ！</Details>
-	<Get_1>12,1,35</Get_1>
-	<Get_2>12,1,40</Get_2>
-	<Mat>300,200,300,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>272</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>307</Torigger>
-	<Name>新編「三川艦隊」ソロモン方面へ！</Name>
-	<Details>第一艦隊に編成した「三川艦隊」を南方海域に進出させ、同方面の敵艦隊を撃滅せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>1,6,7</Get_2>
-	<Mat>700,700,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>273</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>120,216</Torigger>
-	<Name>「第六駆逐隊」対潜哨戒なのです！</Name>
-	<Details>「第六駆逐隊」を含む艦隊で南方連絡航路へ展開、同航路の対潜哨戒を実施せよ！</Details>
-	<Get_1>12,1,46</Get_1>
-	<Get_2>1,4,7</Get_2>
-	<Mat>200,200,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>274</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>152</Torigger>
-	<Name>抜錨！「第十八戦隊」</Name>
-	<Details>「天龍」「龍田」を基幹とした「第十八戦隊」を南方航路正面に展開、同海域警備を実施せよ！</Details>
-	<Get_1>13,1,52</Get_1>
-	<Get_2>1,4,6</Get_2>
-	<Mat>500,250,0,250</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>275</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>243,153</Torigger>
-	<Name>ソロモン海域に突入せよ！</Name>
-	<Details>「比叡」「霧島」「長良」「暁」「雷」「電」の艦隊で、南方ソロモン海域への突入作戦を実施せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,600,1</Get_2>
-	<Mat>500,0,500,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>276</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>273,154</Torigger>
-	<Name>「第六駆逐隊」対潜哨戒を徹底なのです！</Name>
-	<Details>「第六駆逐隊」を含む対潜哨戒部隊で南方連絡航路へ再展開、敵潜水艦部隊を痛打せよ！</Details>
-	<Get_1>12,1,46</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>300,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>277</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>155,279</Torigger>
-	<Name>「第一水雷戦隊」ケ号作戦、突入せよ！</Name>
-	<Details>北方突入準備を完了した「一水戦」で北方キス島に突入！包囲網を破り、友軍を救出せよ！</Details>
-	<Get_1>1,4,6</Get_1>
-	<Get_2>13,1,52</Get_2>
-	<Mat>300,300,0,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>278</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>156</Torigger>
-	<Name>「第一水雷戦隊」北方ケ号作戦、再突入！</Name>
-	<Details>北方再突入準備の新編「一水戦」で北方キス島に再突入を敢行、同撤収作戦を完遂せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,400,1</Get_2>
-	<Mat>500,500,0,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>279</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>234</Torigger>
-	<Name>北方海域の哨戒を実施せよ！</Name>
-	<Details>艦隊を北方海域に展開、モーレイ海の哨戒を実施せよ！</Details>
-	<Get_1>1,3,6</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>300,300,0,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>280</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>279</Torigger>
-	<Name>陽動作戦！「AL作戦」を実施せよ！</Name>
-	<Details>北方AL海域において、「AL作戦」を実施せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,800,1</Get_2>
-	<Mat>600,600,0,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>281</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>280,267</Torigger>
-	<Name>発動！「MI作戦」</Name>
-	<Details>MI海域において「MI作戦」を実施、同作戦を完遂せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,2000,1</Get_2>
-	<Mat>880,880,880,880</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>282</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>281,285</Torigger>
-	<Name>西部方面派遣艦隊、出撃せよ！</Name>
-	<Details>西方海域に西部方面派遣艦隊を派遣し、同方面の再集結中の敵増援艦隊を叩け！</Details>
-	<Get_1>3,3,12</Get_1>
-	<Get_2>101,1000,1</Get_2>
-	<Mat>880,880,880,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>283</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>281,290</Torigger>
-	<Name>決戦！「FS作戦」、発動せよ！</Name>
-	<Details>FS海域方面の戦略拠点攻略を実施する。「FS作戦」を発動、これを完遂せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,3000,1</Get_2>
-	<Mat>0,900,0,900</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>284</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>230,264</Torigger>
-	<Name>機動部隊出撃！ポートワインを痛打せよ！</Name>
-	<Details>航空母艦を旗艦とした空母機動部隊をポートワイン沖に展開、同地敵戦力を痛打せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>600,0,600,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>285</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>264</Torigger>
-	<Name>カレー洋作戦、開始せよ！</Name>
-	<Details>カレー洋正面海域に艦隊を展開、同海域の敵艦隊を撃破し、カレー洋作戦を実施せよ！</Details>
-	<Get_1>1,5,7</Get_1>
-	<Get_2>101,1000,1</Get_2>
-	<Mat>750,750,0,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>286</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>160</Torigger>
-	<Name>「第五航空戦隊」珊瑚諸島沖に出撃せよ！</Name>
-	<Details>再編成した「第五航空戦隊」を珊瑚諸島沖に展開、敵機動部隊を捕捉撃滅せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>0,800,0,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>287</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>161</Torigger>
-	<Name>新編「第二一戦隊」北方へ出撃せよ！</Name>
-	<Details>新編「第二一戦隊」を基幹とする艦隊を展開、北方AL諸島沖を遊弋する敵を撃滅せよ！</Details>
-	<Get_1>13,1,56</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>500,500,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>288</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>162</Torigger>
-	<Name>「第十六戦隊(第一次)」出撃せよ！</Name>
-	<Details>「第十六戦隊」を幌筵泊地正面に展開、同泊地の警備を実施せよ！</Details>
-	<Get_1>12,1,129</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>500,0,500,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>289</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>131</Torigger>
-	<Name>「第八駆逐隊」出撃せよ！</Name>
-	<Details>編成した「第八駆逐隊」を含む艦隊で出撃し、オリョール海西部の敵艦隊を撃滅せよ！</Details>
-	<Get_1>3,2,12</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>200,200,400,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>290</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>243,236</Torigger>
-	<Name>「鉄底海峡」を越えて</Name>
-	<Details>ソロモン海域深部に艦隊を突入、同方面の敵艦隊を撃破、「鉄底海峡」を突破せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,1500,1</Get_2>
-	<Mat>900,900,900,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>291</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>283</Torigger>
-	<Name>深海運河戦略攻撃</Name>
-	<Details>深海運河に潜水空母艦隊等を派遣し、同運河への戦略攻撃を実施せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,3000,1</Get_2>
-	<Mat>900,900,0,900</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>292</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>163</Torigger>
-	<Name>「第三航空戦隊」近海諸島防衛線に出撃！</Name>
-	<Details>編成した「第三航空戦隊」を近海諸島防衛線に展開、敵侵攻艦隊を捕捉撃滅せよ！</Details>
-	<Get_1>1,4,6</Get_1>
-	<Get_2>13,3,59</Get_2>
-	<Mat>500,0,500,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>293</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>165</Torigger>
-	<Name>「小沢艦隊」出撃せよ！</Name>
-	<Details>「小沢艦隊」を中部西海域沖ノ島沖に展開し、侵攻する敵機動部隊を捕捉、これを撃滅せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,700,1</Get_2>
-	<Mat>400,400,400,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>294</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>167</Torigger>
-	<Name>「第十六戦隊(第二次)」出撃せよ！</Name>
-	<Details>「第十六戦隊(第二次)」を西方海域ベーグル湾に展開、べーグル湾通商破壊戦を実施せよ！</Details>
-	<Get_1>13,2,54</Get_1>
-	<Get_2>3,2,12</Get_2>
-	<Mat>600,0,600,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>295</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>168</Torigger>
-	<Name>新編成航空戦隊、北方へ進出せよ！</Name>
-	<Details>「新編成航空戦隊」を北方アルフォンシーノ列島沖へ展開、同海域の敵艦隊を撃滅せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,700,1</Get_2>
-	<Mat>0,700,0,700</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>296</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>264,169</Torigger>
-	<Name>「礼号作戦」実施せよ！</Name>
-	<Details>精強な「水上反撃部隊」で、中部西海域オリョール海西部に突入！敵艦隊を撃滅せよ！</Details>
-	<Get_1>13,1,57</Get_1>
-	<Get_2>101,700,1</Get_2>
-	<Mat>800,800,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>297</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>236,109</Torigger>
-	<Name>トラック泊地周辺警備を実施せよ！</Name>
-	<Details>南方トラック泊地は前線の要だ。トラック泊地周辺警備を実施して、工作艦の前線投入を準備せよ！</Details>
-	<Get_1>11,1,182</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>0,500,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>298</Id>
-	<Category>2</Category>
-	<Type>1</Type>
-	<Torigger>144,281</Torigger>
-	<Name>艦隊旗艦、戦艦「大和」出撃せよ！</Name>
-	<Details>旗艦「大和」出撃する！MI諸島近海に展開し、その巨砲で敵MI島基地守備隊を粉砕せよ！</Details>
-	<Get_1>12,1,128</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>0,800,800,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>301</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>101</Torigger>
-	<Name>Your First "Exercise"!</Name>
-	<Details>Do the Fleet Movement Exercise</Details>
-	<Get_1>102,0,2</Get_1>
-	<Get_2>1,1,7</Get_2>
-	<Mat>30,30,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>302</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>301</Torigger>
-	<Name>Carry Out the Shelling Exercise!</Name>
-	<Details>Do the Shelling Exercise</Details>
-	<Get_1>102,0,3</Get_1>
-	<Mat>0,70,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>303</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>302</Torigger>
-	<Name>Carry Out the Torpedo Exercise!</Name>
-	<Details>Do the Torpedo Exercise</Details>
-	<Get_1>12,1,15</Get_1>
-	<Mat>80,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>304</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>302</Torigger>
-	<Name>Continue Carrying Out the Shelling Exercise!</Name>
-	<Details>Do the Shelling Excercise 3 times</Details>
-	<Get_1>12,1,63</Get_1>
-	<Mat>0,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>305</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>303,304</Torigger>
-	<Name>Carry out an Exercise to Increase Night Battle Proficiency!</Name>
-	<Details>Do Fleet Movement Exercise three times and Torpedo Exercise three times</Details>
-	<Get_1>12,1,129</Get_1>
-	<Get_2>102,0,4</Get_2>
-	<Mat>100,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>306</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>611,317</Torigger>
-	<Name>Prepare for the Ceremony! (Part 2)</Name>
-	<Details>Have a level 90 to 99 ship as your flagship in your first fleet</Details>
-	<Get_1>1,2,7</Get_1>
-	<Mat>0,0,88,88</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>307</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>151,317</Torigger>
-	<Name>作戦前に艦隊練度向上を図れ！</Name>
-	<Details>作戦前に艦隊の練度向上を図る！今月中に「対抗演習」を3回以上実施せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Mat>0,0,300,300</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>308</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>418,317</Torigger>
-	<Name>演習を強化、艦隊の練度向上に努めよ！</Name>
-	<Details>艦隊のさらなる練度向上を図る！今月中に「対抗演習」を4回以上実施せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>1,1,8</Get_2>
-	<Mat>0,300,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>309</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>277,305</Torigger>
-	<Name>北方再突入に備え、練度向上に努めよ！</Name>
-	<Details>艦隊再突入に備え、艦隊練度向上を図る！「艦隊行動演習」を継続実施せよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>1,2,8</Get_2>
-	<Mat>300,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>310</Id>
-	<Category>3</Category>
-	<Type>6</Type>
-	<Torigger>305</Torigger>
-	<Name>Carry Out the Shelling Exercise!</Name>
-	<Details>Carry Out the Shelling Exercise!</Details>
-	<Get_1>1,2,7</Get_1>
-	<Mat>0,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>311</Id>
-	<Category>3</Category>
-	<Type>6</Type>
-	<Torigger>310,305</Torigger>
-	<Name>Strive to Increase the Fleet's Night Battle Proficiency!</Name>
-	<Details>Do both Movement and Torpedo exercises 5 times each.</Details>
-	<Get_1>1,2,6</Get_1>
-	<Mat>100,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>312</Id>
-	<Category>3</Category>
-	<Type>6</Type>
-	<Torigger>310,316</Torigger>
-	<Name>Intensify the Anti-Submarine Warfare Excercise!</Name>
-	<Details>Do the Anti-Submarine Warfare Exercise three times</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>103,1,1</Get_2>
-	<Mat>200,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>313</Id>
-	<Category>3</Category>
-	<Type>6</Type>
-	<Torigger>311,319</Torigger>
-	<Name>艦隊の練度向上に努めよ！</Name>
-	<Details>艦隊の総合的な練度向上を図る！「総合演習」を継続実施せよ！</Details>
-	<Get_1>1,1,6</Get_1>
-	<Get_2>12,1,145</Get_2>
-	<Mat>0,200,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>314</Id>
-	<Category>3</Category>
-	<Type>6</Type>
-	<Torigger>312</Torigger>
-	<Name>Intensify the Aerial Battle Exercise!</Name>
-	<Details>Do the Aerial Battle Exercise three times</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>12,1,145</Get_2>
-	<Mat>0,0,0,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>315</Id>
-	<Category>3</Category>
-	<Type>6</Type>
-	<Torigger>310</Torigger>
-	<Name>Carry Out a Rival Exercise Among Friends!</Name>
-	<Details>Do Rival Exercises 5 times</Details>
-	<Get_1>1,2,8</Get_1>
-	<Get_2>12,1,145</Get_2>
-	<Mat>200,200,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>316</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>311</Torigger>
-	<Name>Carry Out the Anti-Submarine Warfare Exercise!</Name>
-	<Details>Do the Anti-Submarine Warfare Exercise</Details>
-	<Get_1>12,1,44</Get_1>
-	<Get_2>102,0,5</Get_2>
-	<Mat>80,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>317</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>104</Torigger>
-	<Name>Carry Out the Rival Exercise!</Name>
-	<Details>Do the Rival Exercise!</Details>
-	<Get_1>1,1,5</Get_1>
-	<Get_2>1,1,6</Get_2>
-	<Mat>0,0,80,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>318</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>316,317</Torigger>
-	<Name>Carry Out the Aerial Battle Exercise!</Name>
-	<Details>Do the Aerial Battle Exercise!!</Details>
-	<Get_1>12,1,96</Get_1>
-	<Get_2>102,0,6</Get_2>
-	<Mat>0,0,0,80</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>319</Id>
-	<Category>3</Category>
-	<Type>1</Type>
-	<Torigger>318</Torigger>
-	<Name>Carry Out the All-Rounded Exercise!</Name>
-	<Details>Do the All-Rounded Exercise</Details>
-	<Get_1>12,1,36</Get_1>
-	<Get_2>1,2,7</Get_2>
-	<Mat>100,100,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>401</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>105,602</Torigger>
-	<Name>Your First "Expedition"</Name>
-	<Details>Send a fleet on an expedition.</Details>
-	<Get_1>3,1,10</Get_1>
-	<Get_2>103,1,1</Get_2>
-	<Mat>50,50,50,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>402</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>401</Torigger>
-	<Name>Fleet Expedition implementation</Name>
-	<Details>Perform 3 successful expeditions by the end of the month</Details>
-	<Get_1>3,1,10</Get_1>
-	<Get_2>1,2,7</Get_2>
-	<Mat>100,100,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>403</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>402</Torigger>
-	<Name>Fleet Expedition implementation 2</Name>
-	<Details>Perform 10 successful expeditions by the end of the month！</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>103,1,1</Get_2>
-	<Mat>200,200,200,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>404</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>401</Torigger>
-	<Name>南方からの資源輸送作戦を強化せよ！</Name>
-	<Details>今月中に南方からの「資源輸送系遠征」を継続実施、12回以上成功させよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>13,1,52</Get_2>
-	<Mat>300,100,400,200</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>405</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>127</Torigger>
-	<Name>第１次潜水艦派遣作戦</Name>
-	<Details>第１次潜水艦派遣作戦を実施、これを成功させよ！</Details>
-	<Get_1>12,1,42</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>0,0,20,20</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>406</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>405</Torigger>
-	<Name>第２次潜水艦派遣作戦</Name>
-	<Details>第２次潜水艦派遣作戦を成功させよ！</Details>
-	<Get_1>12,1,64</Get_1>
-	<Get_2>1,3,7</Get_2>
-	<Mat>0,0,20,20</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>407</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>403</Torigger>
-	<Name>海上護衛・対潜作戦を強化せよ！</Name>
-	<Details>海上護衛遠征及び対潜作戦遠征を継続実施せよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>12,1,42</Get_2>
-	<Mat>300,150,0,150</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>408</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>406</Torigger>
-	<Name>潜水艦派遣作戦による技術入手の継続！</Name>
-	<Details>第３次及び第４次潜水艦派遣作戦を成功させ、他国製技術の導入に努めよ！</Details>
-	<Get_1>12,1,64</Get_1>
-	<Get_2>1,4,8</Get_2>
-	<Mat>0,0,0,800</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>409</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>408</Torigger>
-	<Name>潜水艦派遣による海外艦との接触作戦</Name>
-	<Details>有力な潜水艦隊派遣による海外艦との接触作戦を成功させよ！</Details>
-	<Get_1>11,1,174</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>150,150,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>410</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>130</Torigger>
-	<Name>南方海域への鼠輸送を実施せよ！</Name>
-	<Details>激戦海域である南方海域への「東京急行」系遠征を敢行、これを成功させよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>3,1,12</Get_2>
-	<Mat>100,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>411</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>410</Torigger>
-	<Name>南方海域への鼠輸送を継続実施せよ！</Name>
-	<Details>「東京急行」系遠征を継続的に反復実施、今月中に鼠輸送を6回成功せさよ！</Details>
-	<Get_1>103,1,1</Get_1>
-	<Get_2>1,2,8</Get_2>
-	<Mat>400,400,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>412</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>239</Torigger>
-	<Name>「北号作戦」を実施せよ！</Name>
-	<Details>航空戦艦2隻を投入する強行資源輸送作戦、「北号作戦」を実施せよ！</Details>
-	<Get_1>12,1,79</Get_1>
-	<Get_2>101,500,1</Get_2>
-	<Mat>100,100,0,150</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>413</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>412</Torigger>
-	<Name>「北号作戦」を継続実施せよ！</Name>
-	<Details>航空戦艦2隻を投入する強行資源輸送作戦、「北号作戦」を継続実施せよ！</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,2,8</Get_2>
-	<Mat>150,150,100,250</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>414</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>139</Torigger>
-	<Name>中部西海域潜水艦哨戒を実施せよ！</Name>
-	<Details>「中部西海域潜水艦哨戒」を反復実施し、哨戒と潜水艦隊練度向上に努めよ！</Details>
-	<Get_1>12,1,95</Get_1>
-	<Mat>100,100,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>415</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>414</Torigger>
-	<Name>遠洋潜水艦作戦を実施せよ！</Name>
-	<Details>「遠洋潜水艦作戦」を反復実施し、潜水艦隊による敵艦隊漸減に努めよ！</Details>
-	<Get_1>12,1,95</Get_1>
-	<Mat>150,150,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>416</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>207</Torigger>
-	<Name>防空射撃演習を継続実施せよ！</Name>
-	<Details>「防空射撃演習」を反復実施し、艦隊の防空能力を高めよ！</Details>
-	<Get_1>12,1,39</Get_1>
-	<Get_2>1,2,7</Get_2>
-	<Mat>0,150,0,150</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>417</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>271</Torigger>
-	<Name>囮機動部隊支援作戦を実施せよ！</Name>
-	<Details>「囮機動部隊支援作戦」を実施し、これを成功させよ！</Details>
-	<Get_1>12,1,120</Get_1>
-	<Get_2>1,2,7</Get_2>
-	<Mat>300,300,0,500</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>418</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>137</Torigger>
-	<Name>観艦式予行を実施せよ！</Name>
-	<Details>観艦式を実施する。準備として「観艦式予行」を実施、これを2回成功させよ！</Details>
-	<Get_1>1,3,7</Get_1>
-	<Mat>200,0,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>419</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>308</Torigger>
-	<Name>観艦式を敢行せよ！</Name>
-	<Details>練度の高い艦隊で「観艦式」本番を実施する。「観艦式」を成功させよ！</Details>
-	<Get_1>13,1,63</Get_1>
-	<Get_2>1,3,8</Get_2>
-	<Mat>200,0,800,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>420</Id>
-	<Category>4</Category>
-	<Type>6</Type>
-	<Torigger>410,286</Torigger>
-	<Name>空母機動部隊を積極運用せよ！</Name>
-	<Details>機動部隊で「MO作戦」及び「敵母港空襲作戦」を実施、これを成功させよ！</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>1,2,8</Get_2>
-	<Mat>200,300,0,400</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>421</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>409,414</Torigger>
-	<Name>潜水艦派遣による技術入手を強化せよ！</Name>
-	<Details>潜水艦派遣作戦を継続して成功させ、他国製技術の導入に努めよ！</Details>
-	<Get_1>12,1,79</Get_1>
-	<Get_2>101,150,1</Get_2>
-	<Mat>50,50,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>422</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>160,421</Torigger>
-	<Name>潜水艦派遣作戦による海外艦救援！</Name>
-	<Details>有力な潜水艦隊派遣による海外艦との接触、同救援を継続的に実施せよ！</Details>
-	<Get_1>11,1,441</Get_1>
-	<Get_2>101,200,1</Get_2>
-	<Mat>200,200,200,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>423</Id>
-	<Category>4</Category>
-	<Type>1</Type>
-	<Torigger>419</Torigger>
-	<Name>遠洋練習航海を実施せよ！</Name>
-	<Details>「遠洋練習航海」及び「南洋方面遠洋練習航海」を実施、これを成功させよ！</Details>
-	<Get_1>11,1,465</Get_1>
-	<Mat>0,400,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>501</Id>
-	<Category>5</Category>
-	<Type>1</Type>
-	<Torigger>203</Torigger>
-	<Name>Your First "Resupply"!</Name>
-	<Details>Resupply a Ship.</Details>
-	<Get_1>1,1,6</Get_1>
-	<Mat>50,50,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>502</Id>
-	<Category>5</Category>
-	<Type>1</Type>
-	<Torigger>204,501</Torigger>
-	<Name>"First Docking"</Name>
-	<Details>Repair a Ship.</Details>
-	<Get_1>1,1,6</Get_1>
-	<Get_2>1,1,7</Get_2>
-	<Mat>0,0,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>503</Id>
-	<Category>5</Category>
-	<Type>6</Type>
-	<Torigger>502</Torigger>
-	<Name>The Fleet's Large Maintenance</Name>
-	<Details>Repair 10 Ships</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,2,6</Get_2>
-	<Mat>200,100,300,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>504</Id>
-	<Category>5</Category>
-	<Type>6</Type>
-	<Torigger>503</Torigger>
-	<Name>Fleet Bartender's Festival!</Name>
-	<Details>Perform resupply to 30 or more ships!</Details>
-	<Get_1>1,2,6</Get_1>
-	<Get_2>1,2,5</Get_2>
-	<Mat>200,300,100,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>601</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Name>Your First "Construction"!</Name>
-	<Details>Construct one Ship</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>1,2,5</Get_2>
-	<Mat>50,50,50,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>602</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>203</Torigger>
-	<Name>Your First "Development"!</Name>
-	<Details>Develop one piece of equipment</Details>
-	<Get_1>1,3,7</Get_1>
-	<Mat>100,100,100,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>603</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>205,602</Torigger>
-	<Name>Your First "Dismantling"!</Name>
-	<Details>Dismantle a ship you don't need at the factory!</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>103,1,1</Get_2>
-	<Mat>60,60,60,60</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>604</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>207,603</Torigger>
-	<Name>The First Scrapping</Name>
-	<Details>Scrap a piece of equipment</Details>
-	<Get_1>1,2,7</Get_1>
-	<Get_2>1,1,6</Get_2>
-	<Mat>80,80,80,80</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>605</Id>
-	<Category>6</Category>
-	<Type>3</Type>
-	<Torigger>999</Torigger>
-	<Name>Instructions to Develop New Equipment</Name>
-	<Details>Craft a piece of equipment</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>1,1,5</Get_2>
-	<Mat>0,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>606</Id>
-	<Category>6</Category>
-	<Type>3</Type>
-	<Torigger>999</Torigger>
-	<Name>New Ship "Construction" Order</Name>
-	<Details>Construct a new ship girl today at the factory!</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>1,1,6</Get_2>
-	<Mat>0,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>607</Id>
-	<Category>6</Category>
-	<Type>6</Type>
-	<Torigger>216,604</Torigger>
-	<Name>Intensify the Concentration in Developing Equipment</Name>
-	<Details>Craft 5 pieces of equipment (Failures are OK)</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>1,2,6</Get_2>
-	<Mat>80,80,100,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>608</Id>
-	<Category>6</Category>
-	<Type>6</Type>
-	<Torigger>210,607</Torigger>
-	<Name>Strengthen the Fleet by Constructing Shipgirls</Name>
-	<Details>Craft </Details>
-	<Get_1>1,2,5</Get_1>
-	<Get_2>103,1,1</Get_2>
-	<Mat>200,200,300,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>609</Id>
-	<Category>6</Category>
-	<Type>6</Type>
-	<Torigger>221,608</Torigger>
-	<Name>Response to Disarmament Treaty</Name>
-	<Details>Scrap 2 ships</Details>
-	<Get_1>1,1,7</Get_1>
-	<Get_2>103,2,1</Get_2>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>610</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>704</Torigger>
-	<Name>Preparation for Large Ship Construction!(Part 2)</Name>
-	<Details>Scrap 5 pieces of equipment</Details>
-	<Get_1>4,0,0</Get_1>
-	<Get_2>101,700,1</Get_2>
-	<Mat>500,500,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>611</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>118</Torigger>
-	<Name>Preparation for the Ceremony (Part I)</Name>
-	<Details>Scrap equipment three times</Details>
-	<Get_1>1,1,7</Get_1>
-	<Mat>88,88,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>612</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>105</Torigger>
-	<Name>Preparing Drum Canisters for Transportation</Name>
-	<Details>Scrap equipment 3 times</Details>
-	<Get_1>12,3,75</Get_1>
-	<Mat>0,0,30,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>613</Id>
-	<Category>6</Category>
-	<Type>6</Type>
-	<Torigger>228</Torigger>
-	<Name>Recycling Resources</Name>
-	<Details>Scrap equipment 24 times</Details>
-	<Get_1>12,1,75</Get_1>
-	<Get_2>1,1,7</Get_2>
-	<Mat>0,0,120,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>614</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>250</Torigger>
-	<Name>Model Conversion (Tomonaga Squadron to Tenzan)</Name>
-	<Details>Have flagship equipped with Type 97 Torpedo Bomber (Tomonaga Squadron), then scrap 2 Tenzan.</Details>
-	<Get_1>15,1,1</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>615</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>250</Torigger>
-	<Name>Model Conversion (Egusa Squadron to Suisei)</Name>
-	<Details>Have flagship equipped with Type 99 Dive Bomber (Egusa Squadron), then scrap 2 Suisei.</Details>
-	<Get_1>15,1,2</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>616</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>252</Torigger>
-	<Name>Model Conversion (601 Air Group to Reppuu)</Name>
-	<Details>Have flagship equipped with Zero Fighter Type 52 Type C (601 Air Group), then scrap 2 Reppuu</Details>
-	<Get_1>15,1,3</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>617</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>608</Torigger>
-	<Name>Preparation for Irako</Name>
-	<Details>Scrap equipment 10 times</Details>
-	<Get_1>13,4,59</Get_1>
-	<Get_2>101,300,1</Get_2>
-	<Mat>100,0,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>618</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>145</Torigger>
-	<Name>The First Equipment Improvement</Name>
-	<Details>Do equipment modernization 1 time</Details>
-	<Get_1>1,7,8</Get_1>
-	<Mat>0,0,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>619</Id>
-	<Category>6</Category>
-	<Type>6</Type>
-	<Torigger>608,618</Torigger>
-	<Name>Reinforce Improvement for Equipment</Name>
-	<Details>Do equipment modernization 1 time</Details>
-	<Get_1>1,2,8</Get_1>
-	<Mat>0,50,0,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>620</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>163,621</Torigger>
-	<Name>精鋭「艦攻」部隊の編成</Name>
-	<Details>要「熟練搭乗員」任務：第一艦隊旗艦に練度max「九七式艦攻」搭載空母を配備した状態で、「九七式艦攻」x2を廃棄せよ！</Details>
-	<Get_1>15,1,4</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>621</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>211,625</Torigger>
-	<Name>精鋭「艦爆」部隊の編成</Name>
-	<Details>要「熟練搭乗員」任務：第一艦隊旗艦に練度max「九九式艦爆」搭載空母を配備した状態で、「九九式艦爆」x2を廃棄せよ！</Details>
-	<Get_1>15,1,5</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>622</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>220,623</Torigger>
-	<Name>Model Conversion (Murata Squadron to Tenzan)</Name>
-	<Details>Have Shoukaku equipped with Type 97 Torpedo Bomber (Murata Squadron) as flagship and then scrap 2 Tenzan (Heavenly Mountain)</Details>
-	<Get_1>15,1,6</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>623</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>286</Torigger>
-	<Name>Organize the Elite Type 97 Torpedo Bomber Force</Name>
-	<Details>Have Shoukaku or Akagi as flagship and then scrap 3 Type 97 Torpedo Bomber</Details>
-	<Get_1>12,1,143</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>624</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>999</Torigger>
-	<Name>Preparation of the Prototype Equipment</Name>
-	<Details>Scrap equipment 7 times</Details>
-	<Get_1>13,1,59</Get_1>
-	<Mat>0,0,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>625</Id>
-	<Category>6</Category>
-	<Type>7</Type>
-	<Torigger>159,216</Torigger>
-	<Name>Organize the New Elite Fighter Force</Name>
-	<Details>Have Skilled Crew Member, Equip Rank 7 Type 0 Fighter Model 21 on Houshou Secretary, then scrap 2 Type 0 Fighter Model 21 and a Type 96 Fighter</Details>
-	<Get_1>15,1,7</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>626</Id>
-	<Category>6</Category>
-	<Type>7</Type>
-	<Torigger>163,625</Torigger>
-	<Name>Model Conversion: Type 0 Fighter Model 21 (Skilled)</Name>
-	<Details>Equip a Type 0 Fighter Model 21 (Skilled) on a Carrier secretary, then scrap 2 Type 0 Fighter Model 52"</Details>
-	<Get_1>15,1,8</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>627</Id>
-	<Category>6</Category>
-	<Type>7</Type>
-	<Torigger>243,622</Torigger>
-	<Name>新型「艦戦」の改良</Name>
-	<Details>第一艦隊旗艦に練度max「烈風」搭載空母を配備した状態で、「烈風」x1「零戦52型」x1を廃棄せよ！</Details>
-	<Get_1>15,1,9</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>628</Id>
-	<Category>6</Category>
-	<Type>1</Type>
-	<Torigger>626,171</Torigger>
-	<Name>精鋭「新型瑞雲」部隊の編成</Name>
-	<Details>第一艦隊旗艦に練度max「瑞雲(六三四空)」搭載艦を配備した状態で、「瑞雲12型」x1「瑞雲」x2を廃棄せよ！</Details>
-	<Get_1>15,1,10</Get_1>
-	<Mat>0,0,0,50</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>701</Id>
-	<Category>7</Category>
-	<Type>1</Type>
-	<Torigger>204,401</Torigger>
-	<Name>The First Modernization</Name>
-	<Details>Perform a successful modernization</Details>
-	<Get_1>1,1,7</Get_1>
-	<Mat>0,0,60,30</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>702</Id>
-	<Category>7</Category>
-	<Type>6</Type>
-	<Torigger>701</Torigger>
-	<Name>Carry Out Ship Modernizations</Name>
-	<Details>Perform 2 successful modernizations by the end of the month</Details>
-	<Get_1>1,2,7</Get_1>
-	<Mat>50,50,100,0</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>703</Id>
-	<Category>7</Category>
-	<Type>6</Type>
-	<Torigger>702</Torigger>
-	<Name>Proceed with Modernization, and Prepare for War</Name>
-	<Details>Perform 10 successful modernizations by the end of the month</Details>
-	<Get_1>1,3,7</Get_1>
-	<Get_2>1,2,5</Get_2>
-	<Mat>200,200,300,100</Mat>
-</mst_quest>
-<mst_quest>
-	<Id>704</Id>
-	<Category>7</Category>
-	<Type>1</Type>
-	<Torigger>109</Torigger>
-	<Name>Preparation for Large Ship Construction (Part I)</Name>
-	<Details>Perform 4 successful modernizations</Details>
-	<Get_1>1,3,7</Get_1>
-	<Mat>0,0,300,300</Mat>
-</mst_quest>
+	<mst_quest>
+		<Id>101</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>601</Torigger>
+		<Name>First Formation!</Name>
+		<Details>Have 2 ships in your main fleet.</Details>
+		<Get_1>11,1,10</Get_1>
+		<Mat>30,30,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>102</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>101</Torigger>
+		<Name>Form a Destroyer Squadron!</Name>
+		<Details>Have 4 DD in your main fleet.</Details>
+		<Get_1>1,1,5</Get_1>
+		<Mat>50,50,50,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>103</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>102</Torigger>
+		<Name>Form a Torpedo Squadron!</Name>
+		<Details>Have a CL as a flagship and 4 DD in \nyour main fleet.</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>101,100,1</Get_2>
+		<Mat>60,60,0,30</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>104</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>103</Torigger>
+		<Name>Form a Six Ship Fleet!</Name>
+		<Details>Have 6 ships in your main fleet.</Details>
+		<Get_1>2,0,2</Get_1>
+		<Mat>70,0,70,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>105</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>103</Torigger>
+		<Name>Form a Squadron with Two Light Cruisers!</Name>
+		<Details>Have 2 CL in your main fleet.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Mat>80,80,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>106</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>104,105</Torigger>
+		<Name>Form a Heavy Cruiser Squadron!</Name>
+		<Details>Have 2 CA in your main fleet.</Details>
+		<Get_1>1,1,5</Get_1>
+		<Get_2>1,1,7</Get_2>
+		<Mat>0,100,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>107</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>106</Torigger>
+		<Name>Form a Carrier Task Force!</Name>
+		<Details>Have a CV/CVL as a flagship and 3 DD \nin your main fleet.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>1,1,7</Get_2>
+		<Mat>100,0,100,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>108</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>105</Torigger>
+		<Name>Form the Tenryuu-class!</Name>
+		<Details>Have Tenryuu, and Tatsuta in your \nmain fleet.</Details>
+		<Get_1>1,2,5</Get_1>
+		<Get_2>101,100,1</Get_2>
+		<Mat>100,100,100,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>109</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>304,238</Torigger>
+		<Name>Form the Sendai class!</Name>
+		<Details>Have Sendai, Jintsuu, and Naka in your \nmain fleet.</Details>
+		<Get_1>2,0,5</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>0,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>110</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>109</Torigger>
+		<Name>Form the Myoukou-class!</Name>
+		<Details>Have Myoukou, Nachi, Ashigara, and \nHaguro in your main fleet.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,1,6</Get_2>
+		<Mat>150,100,150,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>111</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>108</Torigger>
+		<Name>Form the Fusou-class!</Name>
+		<Details>Have Fusou and Yamashiro in your \nmain fleet.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,2,6</Get_2>
+		<Mat>200,200,200,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>112</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>111</Torigger>
+		<Name>Form the Ise-class!</Name>
+		<Details>Have Ise and Hyuuga in your \nmain fleet.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,2,6</Get_2>
+		<Mat>300,200,300,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>113</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>107</Torigger>
+		<Name>Form the Main Fleet with \na BB and CA!</Name>
+		<Details>Have a BB and 2 CA in your \nmain fleet.</Details>
+		<Get_1>1,2,5</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>0,200,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>114</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>113,118</Torigger>
+		<Name>Organize the Nagumo Task Force!</Name>
+		<Details>Have ONLY Akagi, Kaga, Hiryuu, and \nSouryuu in your main fleet.</Details>
+		<Get_1>2,0,8</Get_1>
+		<Get_2>101,1000,1</Get_2>
+		<Mat>300,300,300,700</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>115</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>104</Torigger>
+		<Name>Form the Second Fleet!</Name>
+		<Details>Have a flagship in your second fleet.</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>100,100,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>116</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>104</Torigger>
+		<Name>Ready a Seaplane Tender!</Name>
+		<Details>Have a Seaplane Tender in your \nmain fleet.</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>101,100,1</Get_2>
+		<Mat>0,0,0,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>117</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>215</Torigger>
+		<Name>Form a Carrier Task Force in the \nSecond Fleet!</Name>
+		<Details>Have a CV/CVL and 3 DD in your \nsecond fleet.</Details>
+		<Get_1>1,2,5</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>100,0,0,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>118</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>110,239</Torigger>
+		<Name>Form the Kongou-class!</Name>
+		<Details>Have Kongou, Hiei, Haruna, and \nKirishima in your main fleet.</Details>
+		<Get_1>2,0,7</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>0,0,400,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>119</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>113</Torigger>
+		<Name>Form the Mikawa Fleet!</Name>
+		<Details>Have Choukai, Aoba, Kako, Furutaka, \nTenryuu, and a FAST ship in your main fleet.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>400,0,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>120</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>116</Torigger>
+		<Name>Form the Destroyer Division 6!</Name>
+		<Details>Have ONLY Akatsuki, Hibiki, Inazuma, \nand Ikazuchi in your main fleet.</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>150,150,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>121</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>119</Torigger>
+		<Name>Form the Cruiser Division 4!</Name>
+		<Details>Have Atago, Takao, Choukai, and \nMaya in your main fleet.</Details>
+		<Get_1>1,4,7</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>300,150,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>122</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>121</Torigger>
+		<Name>Form the Nishimura Fleet!</Name>
+		<Details>Have Fusou, Yamashiro, Mogami, and \nShigure in your main fleet.</Details>
+		<Get_1>13,1,54</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>200,200,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>123</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>122</Torigger>
+		<Name>Form the Carrier Division 5!</Name>
+		<Details>Have Shoukaku, Zuikaku, and 2 DD \nin your main fleet.</Details>
+		<Get_1>13,1,63</Get_1>
+		<Get_2>101,700,1</Get_2>
+		<Mat>500,0,0,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>124</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>121</Torigger>
+		<Name>Form the New Mikawa Fleet!</Name>
+		<Details>Have Choukai, Aoba, Kinugasa, Kako, \nFurutaka, and Tenryuu in your main fleet.</Details>
+		<Get_1>13,1,54</Get_1>
+		<Get_2>101,450,1</Get_2>
+		<Mat>300,0,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>125</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>121</Torigger>
+		<Name>Form a Submarine Fleet!</Name>
+		<Details>Have 2 SS in your main fleet.</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>150,150,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>126</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>122</Torigger>
+		<Name>Form a Naval Aviation \nStrike Fleet!</Name>
+		<Details>Have 2 BBV and 2 CAV in your main fleet.</Details>
+		<Get_1>12,2,26</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>0,0,250,250</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>127</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>121</Torigger>
+		<Name>Form a Medium-Sized Submarine Fleet!</Name>
+		<Details>Have 3 SS in your main fleet.</Details>
+		<Get_1>13,1,59</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>150,150,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>128</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>120</Torigger>
+		<Name>Form the Cruiser Division 6!</Name>
+		<Details>Have Furutaka, Kako, Aoba, and Kinugasa \nin your main fleet.</Details>
+		<Get_1>13,1,59</Get_1>
+		<Get_2>101,350,1</Get_2>
+		<Mat>300,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>129</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>121</Torigger>
+		<Name>Form the 5th Fleet!</Name>
+		<Details>Have Nachi, Ashigara, Tama, and Kiso \nin your fleet.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,350,1</Get_2>
+		<Mat>350,0,350,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>130</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>129</Torigger>
+		<Name>Form the Torpedo Squadron 1!</Name>
+		<Details>Have Abukuma, Akebono, Ushio, Kasumi \nand Shiranui in your fleet.</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,350,1</Get_2>
+		<Mat>200,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>131</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>125</Torigger>
+		<Name>Form the Destroyer Division 8!</Name>
+		<Details>Have Asashio, Michishio, Ooshio, \nand Arashio in your fleet.</Details>
+		<Get_1>12,1,145</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>180,180,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>132</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>239</Torigger>
+		<Name>Form the Destroyer Division 18!</Name>
+		<Details>Have ONLY Kasumi, Arare, Kagerou, \nand Shiranui in your fleet.</Details>
+		<Get_1>12,1,145</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>180,180,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>133</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>131</Torigger>
+		<Name>Form the Destroyer Division 30 \n(First Generation)!</Name>
+		<Details>Have ONLY Mutsuki, Kisaragi, Yayoi, \nand Mochizuki in your fleet.</Details>
+		<Get_1>12,1,145</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>230,230,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>134</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>306</Torigger>
+		<Name>In Preparation of Love! \n(Part 3)</Name>
+		<Details>Have a level 90 to 99 ship as your \nflagship in your first fleet</Details>
+		<Get_1>3,1,12</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>88,88,88,88</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>135</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>245</Torigger>
+		<Name>A New Voyage!</Name>
+		<Details>Organize a fleet of 6 ships with your \nnewly bonded ship of Lv.100 or more as flagship!</Details>
+		<Get_1>12,1,43</Get_1>
+		<Mat>300,300,300,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>136</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>133</Torigger>
+		<Name>Form the 30th Destroyer Fleet \n(Second Generation).</Name>
+		<Details>Have only Mutsuki, Yayoi, Uzuki, \nand Mochizuki in your fleet.</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>230,230,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>137</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>248</Torigger>
+		<Name>Form the 5th Fleet!</Name>
+		<Details>Have Myoukou, Nachi, and Haguro in \nyour fleet.</Details>
+		<Get_1>1,4,7</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>0,350,350,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>138</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>128</Torigger>
+		<Name>Form the new 2nd Carrier Division!</Name>
+		<Details>Have Hiryuu Kai Ni as the flagship, \nSouryuu, and 2 DDs in \nyour fleet.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>101,700,1</Get_2>
+		<Mat>200,200,0,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>139</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>127</Torigger>
+		<Name>Form the 6th Submarine Fleet</Name>
+		<Details>Have a submarine tender and 4 \n(or more) submarines in your fleet.</Details>
+		<Get_1>13,1,59</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>250,250,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>140</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>137</Torigger>
+		<Name>Test the new RADAR!</Name>
+		<Details>Have Myoukou Kai-Ni as the flagship \nof your main fleet.</Details>
+		<Get_1>12,1,88</Get_1>
+		<Mat>300,0,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>141</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>250</Torigger>
+		<Name>Reorganise the Strengthened \n2nd Carrier Division.</Name>
+		<Details>Have Souryuu Kai-Ni as flagship \nwith Hiryuu Kai-Ni, and 2 \nDDs in your fleet.</Details>
+		<Get_1>1,4,7</Get_1>
+		<Get_2>101,800,1</Get_2>
+		<Mat>0,0,0,450</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>142</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>123</Torigger>
+		<Name>Deploy the New Unryuu-class \nAircraft Carriers</Name>
+		<Details>Have Unryuu, Amagi or Katsuragi in \nyour first fleet as flagship</Details>
+		<Get_1>1,2,5</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>100,100,100,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>143</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>132</Torigger>
+		<Name>Organise the Main Battleship Fleet: \nthe 2nd Squadron!</Name>
+		<Details>Have Nagato, Mutsu, Fusou, and \nYamashiro in your main fleet.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,800,1</Get_2>
+		<Mat>0,250,250,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>144</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>257</Torigger>
+		<Name>Organise a Surface Attack Fleet with \nBattleships</Name>
+		<Details>Have 3 BBs (Nagato-class, Ise-class, \nFusou-class, or Yamato-class) and 1 CL in a fleet</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>400,400,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>145</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>116,297</Torigger>
+		<Name>Prepare the Arsenal for Renovations.</Name>
+		<Details>Have Akashi as your flagship in \nyour main fleet.</Details>
+		<Get_1>1,5,8</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>100,0,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>146</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>137,224</Torigger>
+		<Name>Organise the Nishimura Fleet!</Name>
+		<Details>Have Fusou, Yamashiro, Mogami, Shigure, \nand Michishio in your main fleet.</Details>
+		<Get_1>1,3,8</Get_1>
+		<Get_2>101,600,1</Get_2>
+		<Mat>300,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>147</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>123</Torigger>
+		<Name>Organise the Counterattack Squadron!</Name>
+		<Details>Have Kasumi as the flagship, Ashigara, \n1 CL and 3 more DDs in your \nmain fleet.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>1,3,7</Get_2>
+		<Mat>250,250,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>148</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>132</Torigger>
+		<Name>Organise the 11th Destroyer Division!</Name>
+		<Details>Have the 4 Special-type destroyers: Fubuki, \nShirayuki, Hatsuyuki, and Murakumo in your \nmain fleet. \nOne of them should be the flagship.</Details>
+		<Get_1>12,1,145</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>110,110,110,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>149</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>266</Torigger>
+		<Name>Organise the 21st Destroyer Division!</Name>
+		<Details>Have only Hatsuharu, Nenohi, Wakaba, \nand Hatsushimo in your main fleet.</Details>
+		<Get_1>12,1,145</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>210,210,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>150</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>270</Torigger>
+		<Name>Organise the 22nd Destroyer Division!</Name>
+		<Details>Have only Satsuki, Fumizuki, Nagatsuki, \nand 1 more DD in your main fleet.</Details>
+		<Get_1>12,1,145</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>220,220,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>151</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>136,227</Torigger>
+		<Name>Organise the New Edition of the \nMikawa Fleet!</Name>
+		<Details>Have Choukai Kai-Ni as the flagship and \nany five of Aoba, Kinugasa, Kako, Furutaka, \nTenryuu, Yuubari in your main fleet.</Details>
+		<Get_1>13,1,54</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>300,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>152</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>111,273</Torigger>
+		<Name>Organize the 18th Squadron!</Name>
+		<Details>Have Tenryuu, Tatsuta, and 2 or more \nother ships in your fleet.</Details>
+		<Get_1>103,1,1</Get_1>
+		<Get_2>1,2,6</Get_2>
+		<Mat>180,180,0,180</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>153</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>227</Torigger>
+		<Name>Organize the surface attack fleet!</Name>
+		<Details>Have Hiei, Kirishima, Nagara, Akatsuki, \nIkazuchi, Inazuma in your fleet</Details>
+		<Get_1>12,1,43</Get_1>
+		<Get_2>101,550,1</Get_2>
+		<Mat>0,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>154</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>224</Torigger>
+		<Name>Organize the new 6th \nDestroyer Division!</Name>
+		<Details>Have Akatsuki Kai-Ni as Flagship with \nHibiki/Bep, Ikazuchi, Inazuma in \nyour fleet</Details>
+		<Get_1>12,1,74</Get_1>
+		<Mat>150,150,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>155</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>201,240</Torigger>
+		<Name>1st Torpedo Squadron, Prepare for \na Rush to the Northern Sea!</Name>
+		<Details>Have Abukuma as flagship with Hibiki/Вер, \nHatsushimo, Wakaba, Samidare and \nShimakaze in your main fleet</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>200,200,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>156</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>309</Torigger>
+		<Name>1st Torpedo Squadron, Prepare for \nAnother Rush to the Northern Sea!</Name>
+		<Details>Have Abukuma Kai-Ni as flagship with \nHibiki/Вер, Yuugumo, Naganami, Akigumo and \nShimakaze in your main fleet.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>300,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>157</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>999</Torigger>
+		<Name>Assign the KanOsamu Murata Corps to \nAkagi！</Name>
+		<Details>Have Akagi as your Secretary ship and \nasign the Murata Corps to her.</Details>
+		<Get_1>12,2,43</Get_1>
+		<Get_2>13,1,54</Get_2>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>158</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>999</Torigger>
+		<Name>Assign the KanOsamu Corps to \nShokaku!</Name>
+		<Details>Have Shokaku as your Secretary ship \nand asign the Murata Corps to her.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>1,3,8</Get_2>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>159</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>282</Torigger>
+		<Name>Organize the Third Fleet Task Force!</Name>
+		<Details>Form a fleet with Shokaku as Flagship \nalong with Zuikaku, and Zuihou.</Details>
+		<Get_1>1,4,8</Get_1>
+		<Get_2>101,1000,1</Get_2>
+		<Mat>300,300,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>160</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>263,123</Torigger>
+		<Name>Reorganize the 5th Carrier Division!</Name>
+		<Details>Have Shoukaku, Zuikaku, Oboro and \nAkigumo in your main fleet.</Details>
+		<Get_1>1,5,7</Get_1>
+		<Get_2>101,800,1</Get_2>
+		<Mat>300,0,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>161</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>151,262</Torigger>
+		<Name>Prepare the New 21st Squadron \nfor Sortie！</Name>
+		<Details>Have Nachi Kai-Ni, Ashigara Kai-Ni, \nTama and Kiso in your main fleet.</Details>
+		<Get_1>1,4,8</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>210,210,210,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>162</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>216,109</Torigger>
+		<Name>Organize the 16th Squadron!</Name>
+		<Details>Have Ashigara as flagship, \nKuma and Nagara in your fleet.</Details>
+		<Get_1>1,4,7</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>160,160,160,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>163</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>263,159</Torigger>
+		<Name>Organize the 3rd Carrier Division.</Name>
+		<Details>Have Zuikaku Kai as flagship, Zuihou, \nChitose, and Chiyoda (both as CVL, not AV) \nin your main fleet.</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>13,1,70</Get_2>
+		<Mat>600,600,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>164</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>292</Torigger>
+		<Name>Organize the 4th Carrier Division!</Name>
+		<Details>Have Ise Kai and Hyuuga Kai in your \nmain fleet.</Details>
+		<Get_1>12,1,79</Get_1>
+		<Get_2>1,3,8</Get_2>
+		<Mat>0,400,700,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>165</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>265,164</Torigger>
+		<Name>Organize Ozawa's Fleet!</Name>
+		<Details>Have Zuikaku Kai as flagship, Zuihou Kai, \nChitose and Chiyoda (both as CVL), \nIse Kai and Hyuuga Kai in your main fleet!</Details>
+		<Get_1>1,5,7</Get_1>
+		<Get_2>13,1,70</Get_2>
+		<Mat>0,800,0,600</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>166</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>293,625</Torigger>
+		<Name>Organize the New Carrier Division!</Name>
+		<Details>Have Zuikaku Kai Ni, Shoukaku Kai Ni \nand two DDs in your fleet.</Details>
+		<Get_1>13,2,59</Get_1>
+		<Get_2>13,1,70</Get_2>
+		<Mat>600,600,0,900</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>167</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>288</Torigger>
+		<Name>Organize the 16th Squadron \n(Second Generation)!</Name>
+		<Details>Have Natori as flagship, Isuzu and Kinu \nin your fleet.</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>1,3,6</Get_2>
+		<Mat>300,300,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>168</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>294,286</Torigger>
+		<Name>Organize the New Carrier Division!</Name>
+		<Details>Have 2 CV, 2 BBV/CAV and 2 DD \nin your fleet.</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>1,3,8</Get_2>
+		<Mat>0,800,0,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>169</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>295,147</Torigger>
+		<Name>Organise a Forced High-speed \nTransport Fleet!</Name>
+		<Details>Have Sendai Kai Ni as flagship, \nKawakaze Kai, Shigure Kai Ni and \ntwo other DDs in your fleet.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>12,3,145</Get_2>
+		<Mat>400,400,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>170</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>239,127</Torigger>
+		<Name>Organize a powerful \nSubmarine Fleet</Name>
+		<Details>Have a level 80 Submarine as flagship \nwith atleast 3 other lvl 40 \nSubmarines in any of your fleets</Details>
+		<Get_1>12,1,67</Get_1>
+		<Get_2>1,3,7</Get_2>
+		<Mat>400,400,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>171</Id>
+		<Category>1</Category>
+		<Type>1</Type>
+		<Torigger>296,164</Torigger>
+		<Name>Organize a powerful \nSubmarine Fleet</Name>
+		<Details>Have Ise Kai, Hyuga Kai, Fuso Kai-Ni, \nand 2 DDs in a fleet. </Details>
+		<Get_1>12,1,80</Get_1>
+		<Get_2>1,3,7</Get_2>
+		<Mat>300,0,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>201</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>204</Torigger>
+		<Name>Crush the Enemy Fleet!</Name>
+		<Details>Defeat an enemy fleet.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Mat>100,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>202</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>302</Torigger>
+		<Name>"First Sortie!"</Name>
+		<Details>Deploy your main fleet on a combat \nmission.</Details>
+		<Get_1>1,1,7</Get_1>
+		<Mat>30,30,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>203</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>202</Torigger>
+		<Name>Guard the Sea in Front of the \nNaval Base!</Name>
+		<Details>Deploy to World V1-1 in the \nNaval District Sea and clear the stage.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Mat>50,50,50,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>204</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>203</Torigger>
+		<Name>Guard the sea near Naval \nPrefecture!</Name>
+		<Details>Deploy to World V1-2 in the\nNaval District Sea and clear the stage</Details>
+		<Get_1>103,1,1</Get_1>
+		<Get_2>3,1,10</Get_2>
+		<Mat>100,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>205</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>204</Torigger>
+		<Name>Intercept Approaching Enemy \nVanguard Fleet!</Name>
+		<Details>Deploy to World V1-2 (again) in the\nNaval District Sea and clear the stage</Details>
+		<Get_1>11,1,11</Get_1>
+		<Get_2>12,1,44</Get_2>
+		<Mat>100,0,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>206</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>205</Torigger>
+		<Name>Deploy the Torpedo Squadron!</Name>
+		<Details>Deploy a fleet with a CL as flagship and \n3 DD as escorts.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>101,100,1</Get_2>
+		<Mat>70,70,0,70</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>207</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>206,106</Torigger>
+		<Name>Deploy a Heavy Cruiser!</Name>
+		<Details>Deploy a fleet with a CA as its \nflagship.</Details>
+		<Get_1>2,0,3</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>80,80,80,80</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>208</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>207</Torigger>
+		<Name>Deploy a Battleship!</Name>
+		<Details>Deploy a BB!</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>0,160,160,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>209</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>208</Torigger>
+		<Name>Deploy a Carrier Task Force!</Name>
+		<Details>"Deploy a fleet with CV(L) as flagship \nand 5 DD/CL/AV for the escorts.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>200,0,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>210</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>216</Torigger>
+		<Name>Ambush the Enemy Fleet With \nAll Your Might!</Name>
+		<Details>Sortie 8 times before the end of \nthe month</Details>
+		<Get_1>1,4,6</Get_1>
+		<Get_2>101,50,1</Get_2>
+		<Mat>250,250,250,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>211</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>201</Torigger>
+		<Name>Sink Enemy Carriers!</Name>
+		<Details>Sink 2 Enemy Carriers.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>150,150,150,450</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>212</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>201</Torigger>
+		<Name>Strike the Enemy Transport Group!</Name>
+		<Details>Sink 2 enemy Transport Ships in a \nmonth.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>0,600,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>213</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>216</Torigger>
+		<Name>Maritime Trade Disrupt Operation!</Name>
+		<Details>Sink 5 or more Enemy Transport Ships \nin a month.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>500,0,500,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>214</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>216</Torigger>
+		<Name>Operation A-gou!</Name>
+		<Details>Deploy your fleet several times and \ndefeat 10 to 12 Bosses in a month.</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>400,400,400,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>215</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>115</Torigger>
+		<Name>Second Fleet Sortie!</Name>
+		<Details>Deploy your 2nd Fleet on a combat \nmission.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>0,0,200,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>216</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>201</Torigger>
+		<Name>Ambush an Enemy Fleet!</Name>
+		<Details>Defeat an enemy fleet.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,2,6</Get_2>
+		<Mat>100,100,100,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>217</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>117</Torigger>
+		<Name>Crush The Enemy Task Force!</Name>
+		<Details>Sink an enemy aircraft carrier.</Details>
+		<Get_1>11,1,83</Get_1>
+		<Mat>0,0,0,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>218</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>210</Torigger>
+		<Name>Shred Enemy Supply lines!</Name>
+		<Details>Sink 3 enemy transport ships.</Details>
+		<Get_1>1,2,5</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>300,50,300,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>219</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>119</Torigger>
+		<Name>Deploy the Mikawa Fleet!</Name>
+		<Details>Deploy Choukai, Aoba, Kako, Furutaka, \nand Tenryuu, with one additional \nfast ship to any stage.</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>300,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>220</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>218</Torigger>
+		<Name>Operation I-gou!</Name>
+		<Details>Sink as many enemy carriers as you \ncan in a month.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>0,600,0,600</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>221</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>214</Torigger>
+		<Name>Operation Ro-gou!</Name>
+		<Details>Sink as many enemy transport ships \nas you can in a month.</Details>
+		<Get_1>1,3,5</Get_1>
+		<Get_2>101,250,1</Get_2>
+		<Mat>400,0,800,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>222</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>213</Torigger>
+		<Name>Deploy the 6th Destroyer Division!</Name>
+		<Details>Deploy a fleet with ONLY Akatsuki, \nHibiki/Вер, Inazuma, and Ikazuchi.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>200,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>223</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>121</Torigger>
+		<Name>Deploy the 4th Cruiser Division!</Name>
+		<Details>Deploy a fleet with Atago, Takao, Choukai, \nMaya and any 2 ships. Score a victory \nagainst the V1-4 Boss.</Details>
+		<Get_1>3,1,10</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>150,100,150,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>224</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>122</Torigger>
+		<Name>Deploy the Nishimura Fleet!</Name>
+		<Details>Deploy Fusou, Yamashiro, Mogami, Shigure, \nand 2 additional ships to the World V9-4 in /nthe Southern Connecting Sea and defeat the \nBoss with a B rank victory.</Details>
+		<Get_1>13,1,63</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>400,0,400,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>225</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>123</Torigger>
+		<Name>Deploy the 5th Carrier Division!</Name>
+		<Details>Deploy Shoukaku, Zuikaku, and 4 additional \nships to V11-4  in the Central Western Sea \nand defeat the Boss with an A rank victory.</Details>
+		<Get_1>3,1,12</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>200,200,0,700</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>226</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>218,235</Torigger>
+		<Name>Establish Naval Supremacy in \nthe Souther Waters!</Name>
+		<Details>Achieve 4 A Rank Boss battle victories \nin a month in the South Anchorage Sea.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>300,0,0,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>227</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>124</Torigger>
+		<Name>Deploy the New Mikawa Fleet!</Name>
+		<Details>Deploy Choukai, Furutaka, Kako, Aoba, \nKinugasa, and Tenryuu to \nSouth Anchorage Sea V7-2.</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,250,1</Get_2>
+		<Mat>100,150,100,150</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>228</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>220</Torigger>
+		<Name>Marine Escort Battle!</Name>
+		<Details>Sink 8 Submarines.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,2,8</Get_2>
+		<Mat>600,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>229</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>228</Torigger>
+		<Name>Defend the Anchorage</Name>
+		<Details>Defeat 3 Boss Nodes in \nWest Sea.</Details>
+		<Get_1>1,2,5</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>400,0,0,700</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>230</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>226</Torigger>
+		<Name>Suppress the Enemy Submarines!</Name>
+		<Details>Sink 4 enemy submarines in a month.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>101,100,1</Get_2>
+		<Mat>300,30,300,30</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>231</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>125</Torigger>
+		<Name>Deploy the Submarine Fleet!</Name>
+		<Details>Deploy a fleet with 2 or more SS. \nScore a B Rank victory against the \nWorld V11-2 Boss in the Central Western Sea.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>150,0,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>232</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>126</Torigger>
+		<Name>Deploy an Aviation Surface \nAttack Fleet!</Name>
+		<Details>Deploy 2 CAVs, 2 BBVs, and 2 additional \nships to World V8-4 in the North Anchorage Sea\nand Score an S rank victory against the Boss.</Details>
+		<Get_1>13,1,54</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>0,300,0,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>233</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>128</Torigger>
+		<Name>Deploy the 6th Cruiser Division!</Name>
+		<Details>Deploy Aoba, Furutaka, Kako, Kinugasa, and \n2 additional ships to World V11-3 in the \nCentral Western Sea and obtain an S-Rank \nat the Boss.</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>400,200,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>234</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>206,109</Torigger>
+		<Name>Patrol the Northern Strait!</Name>
+		<Details>Deploy to World V7-3 in the South \nAnchorage Sea and score 3 S rank \nvictories against the Boss. </Details>
+		<Get_1>12,1,28</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>300,0,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>235</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>207,237</Torigger>
+		<Name>Control South connecting sea zone!</Name>
+		<Details>Deploy to World V9-1 in the South \nConnecting Sea and Achieve B+ Rank at \nthe Boss Node.</Details>
+		<Get_1>12,1,46</Get_1>
+		<Get_2>103,2,1</Get_2>
+		<Mat>400,0,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>236</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>235,316</Torigger>
+		<Name>Anti Submarine Patrol Track \nAnchorage!</Name>
+		<Details>Deploy to World V9-1 in the South Connecting Sea and destroy \nenemy submarines.</Details>
+		<Get_1>11,1,89</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>300,300,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>237</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>103,205</Torigger>
+		<Name>Support the Defense Line!</Name>
+		<Details>Deploy to World V1-4 and Achieve a \nB+ Rank at the Boss Node.</Details>
+		<Get_1>11,1,123</Get_1>
+		<Get_2>103,1,1</Get_2>
+		<Mat>200,0,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>238</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>235</Torigger>
+		<Name>South Contact Waters Anti \nSub Patrol！</Name>
+		<Details>Deploy to World V9-2 in the South \nConnecting Sea and Achieve B+ Rank \nat the Boss Node.</Details>
+		<Get_1>2,0,4</Get_1>
+		<Get_2>103,2,1</Get_2>
+		<Mat>400,0,400,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>239</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>234</Torigger>
+		<Name>Advance to the Western Region of \nOrel Bay!</Name>
+		<Details>Deploy to World V11-2 in the \nCentral Western Sea and get at least \nan S rank on the Boss.</Details>
+		<Get_1>2,0,6</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>400,400,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>240</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>132,279</Torigger>
+		<Name>Deploy the "18th Destroyer Division"!</Name>
+		<Details>Deploy Arare, Kagerou, Kasumi, Shiranui, \nand 2 additional ships to World V3-1 in the Northern Sea \nand Score an S Rank Victory against the Boss.</Details>
+		<Get_1>3,1,12</Get_1>
+		<Get_2>1,2,7</Get_2>
+		<Mat>0,200,0,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>241</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>228</Torigger>
+		<Name>Eliminate Enemy Northern Fleet \nMain Force！</Name>
+		<Details>Deploy to World V3-3 and V3-4 in \nthe Northern Sea and defeat the Bosses.</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>1,3,8</Get_2>
+		<Mat>500,300,500,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>242</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>229,285</Torigger>
+		<Name>Destroy Enemy Eastern Fleet!</Name>
+		<Details>Deploy to World V4-4 in the \nWestern Sea and defeat the Boss \nwith at least an A Rank Victory.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,800,1</Get_2>
+		<Mat>800,0,800,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>243</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>258</Torigger>
+		<Name>Gain Air Superiority at the Coral \nIslands in the Southern Sea Region!</Name>
+		<Details>Deploy to World V5-2 in the \nSouthern Sea and defeat the Boss \ntwo times with an S Rank Victory.</Details>
+		<Get_1>1,5,7</Get_1>
+		<Get_2>1,5,8</Get_2>
+		<Mat>0,600,0,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>244</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>133,279</Torigger>
+		<Name>Deploy the Destroyer Division 30 \n(First Generation)!</Name>
+		<Details>Deploy a fleet that consists of Mutsuki, \nKisaragi, Yayoi, Mochizuki and up to 2 \nadditional DDs or 1 DD with 1 CL as flagship to World \nV3-2 in the Northern Sea and encounter the Boss. \nC rank or above is required.</Details>
+		<Get_1>13,1,54</Get_1>
+		<Mat>200,200,200,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>245</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>134</Torigger>
+		<Name>Prepare for the Ceremony Final!</Name>
+		<Details>Obtain S-rank victory at the Boss node \nof World V11-2 in the Central Western \nSea with a ship between Lv90 and 99 \nas the first fleet flagship.</Details>
+		<Get_1>13,1,55</Get_1>
+		<Mat>0,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>246</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>135,285</Torigger>
+		<Name>A Couple's First Quest!</Name>
+		<Details>Score an S rank victory over the Boss \nin the World V4-3 in the Western Sea with a \nlevel 100+ flagship in your first fleet.</Details>
+		<Get_1>14,1,183</Get_1>
+		<Mat>500,500,500,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>247</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>412,285</Torigger>
+		<Name>"Aviation Battleship" Weigh Anchor!</Name>
+		<Details>Have 2 BBV ships in your main fleet \nand score a victory against \nWorld V4-1 Boss in the Western Sea</Details>
+		<Get_1>1,4,6</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>0,500,500,900</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>248</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>136</Torigger>
+		<Name>"30th Destroyer Division" \nAnti-Submarine Patrol!</Name>
+		<Details>Deploy Mutsuki, Yayoi, Uzuki and \nMochizuki to World V7-1 in the South Anchorage Sea \nand achieve atleast an A Rank Victory \nagainst the Boss.</Details>
+		<Get_1>13,1,52</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>330,330,330,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>249</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>137</Torigger>
+		<Name>Deploy the "5th Squadron"!</Name>
+		<Details>Deploy Myoukou, Nachi, Haguro, \n+3 ships to World V11-4 in the Central Western Sea \nand achieve an S-rank the Boss node</Details>
+		<Get_1>1,5,7</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>550,550,550,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>250</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>138</Torigger>
+		<Name>Deploy the Newly-Formed \n"2nd Carrier Division"!</Name>
+		<Details>Deploy Hiryuu Kai Ni as the flagship, \nSouryuu and two DDs to World V5-2 in the Southern Sea. You may add 2 other ships. \nScore an S rank victory against the Boss.</Details>
+		<Get_1>13,1,54</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>0,800,0,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>251</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>141,285</Torigger>
+		<Name>Elite "2nd Carrier Division" \nWeigh Anchor!</Name>
+		<Details>Deploy Souryuu Kai Ni as the flagship, \nHiryuu Kai Ni and two DDs to World V4-3 \nin the Western Sea. You may add 2 other ships. \nScore an S rank victory against the Boss.</Details>
+		<Get_1>13,1,52</Get_1>
+		<Get_2>13,1,70</Get_2>
+		<Mat>800,0,800,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>252</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>142</Torigger>
+		<Name>Deploy the 601st Naval Air Group</Name>
+		<Details>Deploy Unryuu, Amagi or Katsuragi as \nflagship with 5 additional ships to the \nWorld 7-3 in the South Anchorage Sea and \nscore an S rank victory against the Boss！</Details>
+		<Get_1>12,1,108</Get_1>
+		<Get_2>13,1,70</Get_2>
+		<Mat>0,300,0,900</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>253</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>105</Torigger>
+		<Name>"Light Carrier Squadron", \nDeploy!</Name>
+		<Details>Deploy 1-2 CVLs, 1 CL, and 3-4 DDs \nto World V11-1 in the Central Western Sea \nand score an S rank victory \nover the Boss!</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>1,3,6</Get_2>
+		<Mat>0,300,0,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>254</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>206</Torigger>
+		<Name>The Torpedo Squadron Bashi \nIsland Emergency Deployment!</Name>
+		<Details>Deploy 1-2 CLs (with 1 as flagship) and \n4-5 DDs, and no ships from any other classes. \nObtain S-rank victory at the Boss node of \nWorld V11-1 in the Central Western Sea. </Details>
+		<Get_1>13,1,52</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>300,500,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>255</Id>
+		<Category>2</Category>
+		<Type>6</Type>
+		<Torigger>254</Torigger>
+		<Name>Deploy the "Submarine Fleet"!</Name>
+		<Details>Deploy a fleet with 3 or more Submarines \nto world V6-1 in the Central Sea \nand score an S rank at the Boss node \n3 times.</Details>
+		<Get_1>13,1,59</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>0,600,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>256</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>221</Torigger>
+		<Name>Torpedo Squadron, toward Southwest!</Name>
+		<Details>Deploy 1-3 CLs, with one as \nflagship, and 3-5 DDs to World V1-4 in \nthe Naval District Sea and \nobtain an S-Rank at the Boss</Details>
+		<Get_1>13,1,59</Get_1>
+		<Get_2>1,3,8</Get_2>
+		<Mat>500,0,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>257</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>143</Torigger>
+		<Name>"2nd Squadron" Weigh Anchor!</Name>
+		<Details>With a fleet consisting of  Nagato, \nMutsu, Fusou, and Yamashiro obtain an \nS-rank victory 2 times at the \nBoss node of World V4-1 in the Western Sea.</Details>
+		<Get_1>12,1,116</Get_1>
+		<Mat>0,800,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>258</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>144</Torigger>
+		<Name>"Surface Strike Fleet" to the S\nouth!</Name>
+		<Details>Deploy a fleet with only 3 of the following classes: \nYamato-class, Nagato-class, Ise-class and Fusou-class \nSlow Battleships, 1 CL and 2 additional ships \nto World V5-1 in the Southern Sea and defeat the Boss.</Details>
+		<Get_1>1,4,6</Get_1>
+		<Get_2>1,4,8</Get_2>
+		<Mat>400,400,800,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>259</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>258,279</Torigger>
+		<Name>"Battleship Squadron" Charge \ninto the Northern Sea Region!</Name>
+		<Details>With a fleet containg atleast 2 BBs and 1 CVL obtain an \nS-rank victory at the Boss node \nof World V3-3 in the Northern Sea.</Details>
+		<Get_1>12,1,116</Get_1>
+		<Get_2>1,4,7</Get_2>
+		<Mat>0,600,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>260</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>238</Torigger>
+		<Name>Ensure the South Contact Line.</Name>
+		<Details>Deploy to the World V9-4 in the Southern \nConnecting Sea and get at least \nan A rank at the Boss</Details>
+		<Get_1>103,2,1</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>400,400,400,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>261</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>146,224</Torigger>
+		<Name>Advance the "Nishimura Fleet" \nto the Southern Sea Region!</Name>
+		<Details> With Fusou, Yamashiro, Mogami, \nShigure, and Michishio and an additional \nship obtain S-rank victory at the \nBoss node of World V5-1 in the Southern Sea.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>1,5,8</Get_2>
+		<Mat>0,300,700,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>262</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>233</Torigger>
+		<Name>Deploy the 6th Squadron to the \nOrel Sea!</Name>
+		<Details>Deploy Furutaka, Kako, Aoba, Kinugasa, \nand up to two additional ships to World V11-3 in \nthe Central Western Sea and score an S rank \nvictory at the Boss node.</Details>
+		<Get_1>13,1,52</Get_1>
+		<Get_2>3,2,12</Get_2>
+		<Mat>600,600,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>263</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>221,239</Torigger>
+		<Name>Mobile Carrier Fleet to the West!</Name>
+		<Details>With 2 Carriers (CV, CVL, or Taihou) and 2 DD.\nYou may add 2 additional ships.\nObtain S-rank victory at the Boss node \nof World V4-1 in the Western Sea.</Details>
+		<Get_1>1,4,8</Get_1>
+		<Get_2>3,2,12</Get_2>
+		<Mat>0,0,800,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>264</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>260</Torigger>
+		<Name>Control the Sea Resources!</Name>
+		<Details>Deploy to the World V2-3 in the \nNansei Islands and clear it.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,600,1</Get_2>
+		<Mat>600,600,0,600</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>265</Id>
+		<Category>2</Category>
+		<Type>7</Type>
+		<Torigger>263,147</Torigger>
+		<Name>"Surface Counterattack Fleet" Charge!</Name>
+		<Details>Deploy 3 BB(V) + 1 CL + 2 ships to World V11-4 in \nthe Central Western Sea and score an \nS-rank the Boss node.</Details>
+		<Get_1>1,4,7</Get_1>
+		<Get_2>1,5,8</Get_2>
+		<Mat>300,600,0,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>266</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>148</Torigger>
+		<Name>Deploy the "11th Destroyer Division"!</Name>
+		<Details>With Fubuki, Shirayuki, Hatsuyuki and Murakumo \nobtain a A-rank or better result \nat the Boss node of World V11-1 in the \nCentral Western Sea.</Details>
+		<Get_1>13,1,54</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>0,300,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>267</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>264</Torigger>
+		<Name>Capture the SW Fortress!</Name>
+		<Details>Deploy to World V10-3 in the \nSouthwestern Sea and clear it.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,800,1</Get_2>
+		<Mat>800,800,400,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>268</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>149,279</Torigger>
+		<Name>Deploy the 21st Destroyer Division!</Name>
+		<Details>Deploy Hatsuharu, Hatsushimo, Nenohi, Wakaba \nand two additional ships to World V3-1 \nin the Northern Sea and score \nan S rank victory at the Boss node.</Details>
+		<Get_1>13,1,56</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>300,300,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>269</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>150</Torigger>
+		<Name>Deploy the "22nd Destroyer Division!</Name>
+		<Details>Deploy Satsuki, Fumizuki, Nagatsuki, 1 more DD \nand up to two additional ships to \nWorld V1-4 in the Naval District Sea and \nscore an S rank victory at the Boss node.</Details>
+		<Get_1>13,2,59</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>0,200,0,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>270</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>249,268</Torigger>
+		<Name>Weigh Anchor, "Nachi Squadron"!</Name>
+		<Details>With Nachi (as flagship), Hatsushimo, Kasumi, \nUshio, Akebono, and 1 other ship. \nObtain S-rank victory at the Boss node \nof World V11-1 in the Central Western Sea.</Details>
+		<Get_1>1,2,8</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>500,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>271</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>416</Torigger>
+		<Name>Deploy the Remodeled Anti-Air \nHeavy Cruiser!</Name>
+		<Details>Deploy Maya (Kai or Kai ni), and 3 DDs \n(you may add additional ships) to V7-2 in the \nSouth Anchorage Sea and obtain an S-Rank \nat the Boss.</Details>
+		<Get_1>12,1,35</Get_1>
+		<Get_2>12,1,40</Get_2>
+		<Mat>300,200,300,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>272</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>307</Torigger>
+		<Name>Newly-Formed "Mikawa Fleet" to \nthe Solomon Region!</Name>
+		<Details>ith Choukai Kai Ni (flagship) plus 5 ships \nfrom the following: Furutaka, Kako, Aoba, \nKinugasa, Yuubari and Tenryuu. Obtain S-rank \nvictory at the Boss node of World V5-1 in the \nSouthern Sea.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>1,6,7</Get_2>
+		<Mat>700,700,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>273</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>120,216</Torigger>
+		<Name>"6th Destroyer Division" \nAnti-Submarine Patrol!</Name>
+		<Details>Sortie Akatsuki, Hibiki/Вер, Ikazuchi, and \nInazuma to V9-3 in \nthe Southern Connecting Sea and obtain a \nC-Rank or better at the Boss, Akatsuki must \nbe flagship.</Details>
+		<Get_1>12,1,46</Get_1>
+		<Get_2>1,4,7</Get_2>
+		<Mat>200,200,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>274</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>152</Torigger>
+		<Name>Deploy the 18th Squadron!</Name>
+		<Details>Tenryuu, Tatsuta, and at least 2 \nother ships to World V9-1 in the Southern \nConnecting Sea and S-rank the Boss node.</Details>
+		<Get_1>13,1,52</Get_1>
+		<Get_2>1,4,6</Get_2>
+		<Mat>500,250,0,250</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>275</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>243,153</Torigger>
+		<Name>Sortie the surface attack fleet!</Name>
+		<Details>Sortie Hiei, Kirishima, Nagara, Akatsuki, \nIkazuchi, Inazuma to V5-3 in the \nSouthern Sea and clear the stage \nwith an S-rank.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,600,1</Get_2>
+		<Mat>500,0,500,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>276</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>273,154</Torigger>
+		<Name>"6th Destroyer Division" Thorough \nAnti-Submarine Patrol!</Name>
+		<Details>With Akatsuki Kai-Ni, Hibiki/Вер Ikazuchi, \nInazuma and two other ships, obtain A-rank \nat the Boss node of World V9-1 \nin the Southern Connecting Sea.</Details>
+		<Get_1>12,1,46</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>300,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>277</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>155,279</Torigger>
+		<Name>Deploy the [First Torpedo Squadron] \nfor operation K-Go!</Name>
+		<Details>Abukuma(flagship), Hibiki, Yuugumo, Naganami, \nAkigumo, and Shimakaze in the same fleet. \nGet at least an S rank at \nthe Boss of World V3-2 in the Northern Sea.</Details>
+		<Get_1>1,4,6</Get_1>
+		<Get_2>13,1,52</Get_2>
+		<Mat>300,300,0,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>278</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>156</Torigger>
+		<Name>[First Torpedo Squadron], advance \nagain to the Northern K-Go Operation</Name>
+		<Details>Abukuma(flagship), Hibiki, Yuugumo, Naganami, \nAkigumo, and Shimakaze in the same fleet. \nGet at least an S rank at the Boss \nof World V3-2 in the Northern Sea.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,400,1</Get_2>
+		<Mat>500,500,0,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>279</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>234</Torigger>
+		<Name>Patrol the Northern Sea!</Name>
+		<Details>Sortie to World V3-1 in the \nNorthern Sea and defeat the Boss.</Details>
+		<Get_1>1,3,6</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>300,300,0,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>280</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>279</Torigger>
+		<Name>Feint Maneuver, Excute operation AL!</Name>
+		<Details>Sortie to World V13-2 and V13-3 in \nthe AL Sea and Score S rank \nvictories against both Bosses.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,800,1</Get_2>
+		<Mat>600,600,0,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>281</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>280,267</Torigger>
+		<Name>Forward! Operation MI!</Name>
+		<Details>Sortie to all four stages of World V12 \nin the MI Sea and clear them \nwith atleast an A rank Victory on \neach Boss.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,2000,1</Get_2>
+		<Mat>880,880,880,880</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>282</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>281,285</Torigger>
+		<Name>The Western Dispatch Fleet Sorties！</Name>
+		<Details>Sortie to World V4 in the Western Sea \nand defeat all 4 Bosses with \natleast an A rank Victory.</Details>
+		<Get_1>3,3,12</Get_1>
+		<Get_2>101,1000,1</Get_2>
+		<Mat>880,880,880,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>283</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>281,290</Torigger>
+		<Name>Decisive Battle Operation FS!</Name>
+		<Details>Sortie to V14-4 in the FS Sea \nand defeat the Boss with atleast \na B rank victory.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,3000,1</Get_2>
+		<Mat>0,900,0,900</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>284</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>230,264</Torigger>
+		<Name>Crush Port Wine!</Name>
+		<Details>With a Carrier as your flagship deploy to \nWorld V2-4 in the Nansei Islands \nand score an A rank victory against the Boss.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>600,0,600,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>285</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>264</Torigger>
+		<Name>Calais Ocean Manuevers</Name>
+		<Details>Sortie to World V4-1 in the Western Sea \nand defeat the Boss node</Details>
+		<Get_1>1,5,7</Get_1>
+		<Get_2>101,1000,1</Get_2>
+		<Mat>750,750,0,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>286</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>160</Torigger>
+		<Name>Sortie the "5th Carrier Division \nto the South</Name>
+		<Details>Sortie Shoukaku, Zuikaku, Oboro, Akigumo \nand up to 2 additional ships to World V5-2 in the \nSouthern Sea and score an S-rank \nvictory at the Boss node.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>0,800,0,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>287</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>161</Torigger>
+		<Name>Sortie the New 21st Squadron \nto the North!</Name>
+		<Details>Sortie Nachi(Kai-2), Ashigara(Kai-2), Tama, \nKiso and up to 2 additional ships to \nV13-2 in the AL Sea and S-Rank the Boss.</Details>
+		<Get_1>13,1,56</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>500,500,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>288</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>162</Torigger>
+		<Name>Sortie the 16th Squadron!</Name>
+		<Details>Sortie Ashigara(Flagship), Kuma, Nagara \nand up to 3 additional ships to World 8-3 \nin the North Anchorage Sea and clear the stage.</Details>
+		<Get_1>12,1,129</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>500,0,500,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>289</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>131</Torigger>
+		<Name>Sortie the 8th Destroyer Squadron!</Name>
+		<Details>Sortie Asashio, Michishio, Oshio, Arashio and \nup to 2 additional ships to V11-2 in the \nCentral Western Sea and score an \nS-Rank victory against the Boss.</Details>
+		<Get_1>3,2,12</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>200,200,400,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>290</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>243,236</Torigger>
+		<Name>Beyond Iron Bottom Straight!</Name>
+		<Details>Sortie a fleet to World V5-4 in \nthe Southern Sea and defeat the Boss.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,1500,1</Get_2>
+		<Mat>900,900,900,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>291</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>283</Torigger>
+		<Name>Abyssal Canal Offensive!</Name>
+		<Details>Sortie to World V16-3 in the Deep Sea Canal \nand defeat the Boss.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,3000,1</Get_2>
+		<Mat>900,900,0,900</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>292</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>163</Torigger>
+		<Name>Sortie the Third Aeronautical Squadron!</Name>
+		<Details>Sortie Zuikaku Kai as flagship, Zuihou, \nChitose Carrier and Chiyoda Carrier \n(both as CVL and you can add 2 more ships) to \nV1-4 in the Naval District Sea and score an \nS-rank victory at the Boss.</Details>
+		<Get_1>1,4,6</Get_1>
+		<Get_2>13,3,59</Get_2>
+		<Mat>500,0,500,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>293</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>165</Torigger>
+		<Name>Sortie the Ozawa's fleet!</Name>
+		<Details>Sortie Zuikaku Kai as flagship, Zuihou Kai, \nChitose and Chiyoda (both as CVL), Ise Kai \nand Hyuuga Kai to World V11-4 in the Central \nWestern Sea and score an S-rank victory at the Boss.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,700,1</Get_2>
+		<Mat>400,400,400,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>294</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>167</Torigger>
+		<Name>Sortie the 16th Squadron \n(Second Generation)!</Name>
+		<Details>Sortie Natori as flagship, Isuzu, Kinu \nand up to 3 additional ships to World V4-2 in \nthe Western Sea and score an S-rank at the Boss.</Details>
+		<Get_1>13,2,54</Get_1>
+		<Get_2>3,2,12</Get_2>
+		<Mat>600,0,600,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>295</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>168</Torigger>
+		<Name>New Carrier Division, \nAdvance to the North!</Name>
+		<Details>Sortie 2CV, 2DD and 1BBV or 2CAV \nin the first fleet to world V3-4 in the \nNorthern Sea and beat the boss \nwith an S rank!</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,700,1</Get_2>
+		<Mat>0,700,0,700</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>296</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>264,169</Torigger>
+		<Name>Carry Out "Operation Rei-go"!</Name>
+		<Details> Kasumi (as flagship), Ashigara, Ooyodo, \nAsashimo, and Kiyoshimo. You may add 1 other ship. \nObtain an S-rank victory at the Boss \nnode of World V11-2 in the Central Western Sea.</Details>
+		<Get_1>13,1,57</Get_1>
+		<Get_2>101,700,1</Get_2>
+		<Mat>800,800,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>297</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>236,109</Torigger>
+		<Name>Truk Anchorage Patrol</Name>
+		<Details>Sortie to Southern Harbor V7-2 in \nthe South Anchorage Sea and clear it</Details>
+		<Get_1>11,1,182</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>0,500,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>298</Id>
+		<Category>2</Category>
+		<Type>1</Type>
+		<Torigger>144,281</Torigger>
+		<Name>The Battleship Yamato Sorties!</Name>
+		<Details>Sortie Yamato as flagship and 5 additional \nships to V12-3 in the MI Sea and \ndefeat the Boss</Details>
+		<Get_1>12,1,128</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>0,800,800,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>301</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>101</Torigger>
+		<Name>Your First "Exercise"!</Name>
+		<Details>Do the Fleet Movement Exercise</Details>
+		<Get_1>102,0,2</Get_1>
+		<Get_2>1,1,7</Get_2>
+		<Mat>30,30,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>302</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>301</Torigger>
+		<Name>Carry Out the Shelling Exercise!</Name>
+		<Details>Do the Shelling Exercise</Details>
+		<Get_1>102,0,3</Get_1>
+		<Mat>0,70,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>303</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>302</Torigger>
+		<Name>Carry Out the Torpedo Exercise!</Name>
+		<Details>Do the Torpedo Exercise</Details>
+		<Get_1>12,1,15</Get_1>
+		<Mat>80,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>304</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>302</Torigger>
+		<Name>Continue Carrying Out the \nShelling Exercise!</Name>
+		<Details>Do the Shelling Excercise 3 times</Details>
+		<Get_1>12,1,63</Get_1>
+		<Mat>0,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>305</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>303,304</Torigger>
+		<Name>Carry out an Exercise to Increase \nNight Battle Proficiency!</Name>
+		<Details>Do Fleet Movement Exercise three times and \nTorpedo Exercise three times</Details>
+		<Get_1>12,1,129</Get_1>
+		<Get_2>102,0,4</Get_2>
+		<Mat>100,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>306</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>611,317</Torigger>
+		<Name>Prepare for the Ceremony! \n(Part 2)</Name>
+		<Details>Do 5 battles in Rival Exercises in a month</Details>
+		<Get_1>1,2,7</Get_1>
+		<Mat>0,0,88,88</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>307</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>151,317</Torigger>
+		<Name>Improve Fleet discipline \nbefore maneuvers</Name>
+		<Details>Perform Opposition Training 3 times \nin a month</Details>
+		<Get_1>1,2,6</Get_1>
+		<Mat>0,0,300,300</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>308</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>418,317</Torigger>
+		<Name>Strengthen fleet discipline</Name>
+		<Details>Continue opposition practice 4 or \nmore times times this month</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>1,1,8</Get_2>
+		<Mat>0,300,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>309</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>277,305</Torigger>
+		<Name>Preparing to retake the north, \nimprove fleet discipline!</Name>
+		<Details>Do fleet movement exercise 3 times.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>1,2,8</Get_2>
+		<Mat>300,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>310</Id>
+		<Category>3</Category>
+		<Type>6</Type>
+		<Torigger>305</Torigger>
+		<Name>Carry Out the Shelling Exercise!</Name>
+		<Details>Carry Out the Shelling Exercise \n5 times!</Details>
+		<Get_1>1,2,7</Get_1>
+		<Mat>0,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>311</Id>
+		<Category>3</Category>
+		<Type>6</Type>
+		<Torigger>310,305</Torigger>
+		<Name>Strive to Increase the Fleet's \nNight Battle Proficiency!</Name>
+		<Details>Do both Movement and Torpedo \nexercises 5 times each.</Details>
+		<Get_1>1,2,6</Get_1>
+		<Mat>100,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>312</Id>
+		<Category>3</Category>
+		<Type>6</Type>
+		<Torigger>310,316</Torigger>
+		<Name>Intensify the Anti-Submarine \nWarfare Excercise!</Name>
+		<Details>Do the Anti-Submarine Warfare Exercise \nthree times</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>103,1,1</Get_2>
+		<Mat>200,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>313</Id>
+		<Category>3</Category>
+		<Type>6</Type>
+		<Torigger>311,319</Torigger>
+		<Name>Strive for proficiency!</Name>
+		<Details>Perform 3 comprehensive fleet \nexercises</Details>
+		<Get_1>1,1,6</Get_1>
+		<Get_2>12,1,145</Get_2>
+		<Mat>0,200,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>314</Id>
+		<Category>3</Category>
+		<Type>6</Type>
+		<Torigger>312</Torigger>
+		<Name>Intensify the Aerial \nBattle Exercise!</Name>
+		<Details>Do the Aerial Battle Exercise \nthree times</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>12,1,145</Get_2>
+		<Mat>0,0,0,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>315</Id>
+		<Category>3</Category>
+		<Type>6</Type>
+		<Torigger>310</Torigger>
+		<Name>Carry Out a Rival Exercise \nAmong Friends!</Name>
+		<Details>Do Rival Exercises 5 times</Details>
+		<Get_1>1,2,8</Get_1>
+		<Get_2>12,1,145</Get_2>
+		<Mat>200,200,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>316</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>311</Torigger>
+		<Name>Carry Out the Anti-Submarine \nWarfare Exercise!</Name>
+		<Details>Do the Anti-Submarine Warfare \nExercise</Details>
+		<Get_1>12,1,44</Get_1>
+		<Get_2>102,0,5</Get_2>
+		<Mat>80,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>317</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>104</Torigger>
+		<Name>Carry Out the Rival Exercise!</Name>
+		<Details>Do the Rival Exercise!</Details>
+		<Get_1>1,1,5</Get_1>
+		<Get_2>1,1,6</Get_2>
+		<Mat>0,0,80,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>318</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>316,317</Torigger>
+		<Name>Carry Out the Aerial Battle \nExercise!</Name>
+		<Details>Do the Aerial Battle Exercise!!</Details>
+		<Get_1>12,1,96</Get_1>
+		<Get_2>102,0,6</Get_2>
+		<Mat>0,0,0,80</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>319</Id>
+		<Category>3</Category>
+		<Type>1</Type>
+		<Torigger>318</Torigger>
+		<Name>Carry Out the All-Rounded \nExercise!</Name>
+		<Details>Do the All-Rounded Exercise</Details>
+		<Get_1>12,1,36</Get_1>
+		<Get_2>1,2,7</Get_2>
+		<Mat>100,100,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>401</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>105,602</Torigger>
+		<Name>Your First "Expedition"</Name>
+		<Details>Send a fleet on an expedition.</Details>
+		<Get_1>3,1,10</Get_1>
+		<Get_2>103,1,1</Get_2>
+		<Mat>50,50,50,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>402</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>401</Torigger>
+		<Name>Fleet Expedition implementation</Name>
+		<Details>Perform 3 successful expeditions \nby the end of the month</Details>
+		<Get_1>3,1,10</Get_1>
+		<Get_2>1,2,7</Get_2>
+		<Mat>100,100,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>403</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>402</Torigger>
+		<Name>Fleet Expedition implementation 2</Name>
+		<Details>Perform 10 successful expeditions \nby the end of the month！</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>103,1,1</Get_2>
+		<Mat>200,200,200,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>404</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>401</Torigger>
+		<Name>Strengthen southern transport \noperations</Name>
+		<Details>Do 12 successful transport fleet \nexpeditions in Southern Connecting Sea \nduring the same month </Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>13,1,52</Get_2>
+		<Mat>300,100,400,200</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>405</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>127</Torigger>
+		<Name>Submarine Dispatch Operations</Name>
+		<Details>Complete the fourth expedition \n[Submarine Voyage] in the Southwestern Sea</Details>
+		<Get_1>12,1,42</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>0,0,20,20</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>406</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>405</Torigger>
+		<Name>2nd Submarine dispatch Operations</Name>
+		<Details>Complete the fourth expedition \n[Submarine Voyage] in the Southwestern Sea \none more time</Details>
+		<Get_1>12,1,64</Get_1>
+		<Get_2>1,3,7</Get_2>
+		<Mat>0,0,20,20</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>407</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>403</Torigger>
+		<Name>Strengthen maritime escort \nanti submarine operations</Name>
+		<Details>Perform the maritime escort and anti-submarine expeditions！</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>12,1,42</Get_2>
+		<Mat>300,150,0,150</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>408</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>406</Torigger>
+		<Name>Obtain Technology through \nSubmarine Dispatch Operations</Name>
+		<Details>Complete the fourth expedition \n[Submarine Voyage]in the Southwestern Sea \ntwo more times</Details>
+		<Get_1>12,1,64</Get_1>
+		<Get_2>1,4,8</Get_2>
+		<Mat>0,0,0,800</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>409</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>408</Torigger>
+		<Name>Contact Foreign Ship through \nSubmarine Dispatch</Name>
+		<Details>Complete the third expedition \n[Submarine Voyage Drill] in the Southwestern \nSea</Details>
+		<Get_1>11,1,174</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>150,150,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>410</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>130</Torigger>
+		<Name>Carry out a [Tokyo Express] \nto the southern sea!</Name>
+		<Details>Send a fleet of a CL as core \nand destroyers with drum canisters for \n[Tokyo Express] expedition in the Southern Sea</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>3,1,12</Get_2>
+		<Mat>100,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>411</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>410</Torigger>
+		<Name>Name - Continue the [Tokyo Express] \nto the southern sea!</Name>
+		<Details>Carry out the [Tokyo Express] \nmissions of  the Southern Sea and \nclear them 6 times.</Details>
+		<Get_1>103,1,1</Get_1>
+		<Get_2>1,2,8</Get_2>
+		<Mat>400,400,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>412</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>239</Torigger>
+		<Name>Operation Hoku-Gou!</Name>
+		<Details>Send a fleet with 2 BBVs as \nits core and DDs to the 4th expedition \nof the Nansei Islands</Details>
+		<Get_1>12,1,79</Get_1>
+		<Get_2>101,500,1</Get_2>
+		<Mat>100,100,0,150</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>413</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>412</Torigger>
+		<Name>Strengthen Operation Hoku-Gou!</Name>
+		<Details>Send a fleet with 2 BBVs as \nits core and DDs to the 4th \nexpedition of the Nansei Islands \nand clear it 3 times.</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,2,8</Get_2>
+		<Mat>150,150,100,250</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>414</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>139</Torigger>
+		<Name>Central Western sea submarine patrol</Name>
+		<Details>Send a fleet of 3 submarines to \nthe 4th expedition [Submarine Patrol] of \nthe Central Western Sea</Details>
+		<Get_1>12,1,95</Get_1>
+		<Mat>100,100,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>415</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>414</Torigger>
+		<Name>Carry Out Distant Ocean \nSubmarine Operation!</Name>
+		<Details>Carry out "Distant Ocean Submarine Operation" \nto increase the submarine fleet's \nexperience and reduce the enemy fleet!</Details>
+		<Get_1>12,1,95</Get_1>
+		<Mat>150,150,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>416</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>207</Torigger>
+		<Name>Perform the Air Defense Exercises!</Name>
+		<Details>Complete the 4th Naval Base \nExpedition [Anti-aircraft Drill] 2 times</Details>
+		<Get_1>12,1,39</Get_1>
+		<Get_2>1,2,7</Get_2>
+		<Mat>0,150,0,150</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>417</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>271</Torigger>
+		<Name>Decoy Mobile Fleet Support \nOperation!!</Name>
+		<Details> Dispatch a fleet for the 6th expedition \n[Decoy Mobile Fleet Support Operations] \nof the South Connecting Sea!</Details>
+		<Get_1>12,1,120</Get_1>
+		<Get_2>1,2,7</Get_2>
+		<Mat>300,300,0,500</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>418</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>137</Torigger>
+		<Name>Perform the Fleet Review \nRehearsal!</Name>
+		<Details>Prepare a fleet for the 5th expedition \n[Fleet Review Rehearsal] of the Naval District \nSea and and clear it 2 times!</Details>
+		<Get_1>1,3,7</Get_1>
+		<Mat>200,0,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>419</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>308</Torigger>
+		<Name>Perform the Fleet Review!</Name>
+		<Details>Sortie a fleet for the 6th expedition \n[Fleet Review] of the Naval District Sea \nand clear it!</Details>
+		<Get_1>13,1,63</Get_1>
+		<Get_2>1,3,8</Get_2>
+		<Mat>200,0,800,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>420</Id>
+		<Category>4</Category>
+		<Type>6</Type>
+		<Torigger>410,286</Torigger>
+		<Name>Actively Manage the Aircraft \nCarrier Division!</Name>
+		<Details>Sortie fleets for the 4th expedition \n[Operation MO] of the Southern Sea and 2nd expedition \n[Airstrike Operation Against Enemy Homeport] \nin the Western Sea!</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>1,2,8</Get_2>
+		<Mat>200,300,0,400</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>421</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>409,414</Torigger>
+		<Name>Strengthen the technology available \nby submarine dispatch! </Name>
+		<Details>Sortie a fleet for the 4th expedition \n[Submarine Voyage] of the Southwest Sea and clear it 10 times!</Details>
+		<Get_1>12,1,79</Get_1>
+		<Get_2>101,150,1</Get_2>
+		<Mat>50,50,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>422</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>160,421</Torigger>
+		<Name>Overseas ship relief by submarine \ndispatch operations!</Name>
+		<Details>Sortie a fleet for the 3rd expedition \n[Contacting Foreign Ship] of the Western Sea and clear it 5 times!</Details>
+		<Get_1>11,1,441</Get_1>
+		<Get_2>101,200,1</Get_2>
+		<Mat>200,200,200,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>423</Id>
+		<Category>4</Category>
+		<Type>1</Type>
+		<Torigger>419</Torigger>
+		<Name>Carry out the Overseas \nPractice Voyage!</Name>
+		<Details>Sortie fleets for 4th expedition \n[Cross-Oceanic Training Trip] of the Central Sea \nand the 4th expedition [South-East Asian \nCross-Oceanic Training Trip] of FS Sea!</Details>
+		<Get_1>11,1,465</Get_1>
+		<Mat>0,400,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>501</Id>
+		<Category>5</Category>
+		<Type>1</Type>
+		<Torigger>203</Torigger>
+		<Name>Your First "Resupply"!</Name>
+		<Details>Resupply a Ship.</Details>
+		<Get_1>1,1,6</Get_1>
+		<Mat>50,50,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>502</Id>
+		<Category>5</Category>
+		<Type>1</Type>
+		<Torigger>204,501</Torigger>
+		<Name>"First Docking"</Name>
+		<Details>Repair a Ship.</Details>
+		<Get_1>1,1,6</Get_1>
+		<Get_2>1,1,7</Get_2>
+		<Mat>0,0,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>503</Id>
+		<Category>5</Category>
+		<Type>6</Type>
+		<Torigger>502</Torigger>
+		<Name>The Fleet's Large Maintenance</Name>
+		<Details>Repair 10 Ships</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,2,6</Get_2>
+		<Mat>200,100,300,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>504</Id>
+		<Category>5</Category>
+		<Type>6</Type>
+		<Torigger>503</Torigger>
+		<Name>Fleet Bartender's Festival!</Name>
+		<Details>Perform resupply to 30 or more ships!</Details>
+		<Get_1>1,2,6</Get_1>
+		<Get_2>1,2,5</Get_2>
+		<Mat>200,300,100,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>601</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Name>Your First "Construction"!</Name>
+		<Details>Construct one Ship</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>1,2,5</Get_2>
+		<Mat>50,50,50,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>602</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>203</Torigger>
+		<Name>Your First "Development"!</Name>
+		<Details>Develop one piece of equipment</Details>
+		<Get_1>1,3,7</Get_1>
+		<Mat>100,100,100,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>603</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>205,602</Torigger>
+		<Name>Your First "Dismantling"!</Name>
+		<Details>Dismantle a ship you don't need \nat the factory!</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>103,1,1</Get_2>
+		<Mat>60,60,60,60</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>604</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>207,603</Torigger>
+		<Name>The First Scrapping</Name>
+		<Details>Scrap a piece of equipment</Details>
+		<Get_1>1,2,7</Get_1>
+		<Get_2>1,1,6</Get_2>
+		<Mat>80,80,80,80</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>605</Id>
+		<Category>6</Category>
+		<Type>3</Type>
+		<Torigger>999</Torigger>
+		<Name>Instructions to Develop \nNew Equipment</Name>
+		<Details>Craft a piece of equipment</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>1,1,5</Get_2>
+		<Mat>0,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>606</Id>
+		<Category>6</Category>
+		<Type>3</Type>
+		<Torigger>999</Torigger>
+		<Name>New Ship "Construction" \nOrder</Name>
+		<Details>Construct a new ship girl today \nat the factory!</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>1,1,6</Get_2>
+		<Mat>0,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>607</Id>
+		<Category>6</Category>
+		<Type>6</Type>
+		<Torigger>216,604</Torigger>
+		<Name>Intensify the Concentration \nin Developing Equipment</Name>
+		<Details>Craft 5 pieces of equipment (Failures are OK)</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>1,2,6</Get_2>
+		<Mat>80,80,100,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>608</Id>
+		<Category>6</Category>
+		<Type>6</Type>
+		<Torigger>210,607</Torigger>
+		<Name>Strengthen the Fleet by \nConstructing Ship Girls</Name>
+		<Details>Construct 5 ships</Details>
+		<Get_1>1,2,5</Get_1>
+		<Get_2>103,1,1</Get_2>
+		<Mat>200,200,300,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>609</Id>
+		<Category>6</Category>
+		<Type>6</Type>
+		<Torigger>221,608</Torigger>
+		<Name>Response to Disarmament Treaty</Name>
+		<Details>Scrap 2 ships</Details>
+		<Get_1>1,1,7</Get_1>
+		<Get_2>103,2,1</Get_2>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>610</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>704</Torigger>
+		<Name>Preparation for Large Ship \nConstruction!(Part 2)</Name>
+		<Details>Scrap 5 pieces of equipment</Details>
+		<Get_1>4,0,0</Get_1>
+		<Get_2>101,700,1</Get_2>
+		<Mat>500,500,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>611</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>118</Torigger>
+		<Name>Preparation for the Ceremony \n(Part I)</Name>
+		<Details>Scrap 3 pieces of equipment</Details>
+		<Get_1>1,1,7</Get_1>
+		<Mat>88,88,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>612</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>105</Torigger>
+		<Name>Preparing Drum Canisters for \nTransportation</Name>
+		<Details>Scrap 3 pieces of equipment</Details>
+		<Get_1>12,3,75</Get_1>
+		<Mat>0,0,30,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>613</Id>
+		<Category>6</Category>
+		<Type>6</Type>
+		<Torigger>228</Torigger>
+		<Name>Recycling Resources</Name>
+		<Details>Scrap 20 pieces of equipment</Details>
+		<Get_1>12,1,75</Get_1>
+		<Get_2>1,1,7</Get_2>
+		<Mat>0,0,120,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>614</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>250</Torigger>
+		<Name>Model Conversion \n(Tomonaga Squadron to Tenzan)</Name>
+		<Details>Have flagship equipped with Type 97 \nTorpedo Bomber (Tomonaga Squadron), \nthen scrap 2 Tenzan.</Details>
+		<Get_1>15,1,1</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>615</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>250</Torigger>
+		<Name>Model Conversion \n(Egusa Squadron to Suisei)</Name>
+		<Details>Have flagship equipped with Type 99 \nDive Bomber (Egusa Squadron), \nthen scrap 2 Suisei.</Details>
+		<Get_1>15,1,2</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>616</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>252</Torigger>
+		<Name>Model Conversion \n(601 Air Group to Reppuu)</Name>
+		<Details>Have flagship equipped with Zero Fighter \nType 52 Type C (601 Air Group), \nthen scrap 2 Reppuu</Details>
+		<Get_1>15,1,3</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>617</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>608</Torigger>
+		<Name>Preparation for Irako</Name>
+		<Details>Scrap equipment 10 times</Details>
+		<Get_1>13,4,59</Get_1>
+		<Get_2>101,300,1</Get_2>
+		<Mat>100,0,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>618</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>145</Torigger>
+		<Name>The First Equipment \nImprovement</Name>
+		<Details>Do equipment modernization 1 time</Details>
+		<Get_1>1,7,8</Get_1>
+		<Mat>0,0,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>619</Id>
+		<Category>6</Category>
+		<Type>6</Type>
+		<Torigger>608,618</Torigger>
+		<Name>Reinforce Equipment \nImprovement</Name>
+		<Details>Do equipment modernization 1 time</Details>
+		<Get_1>1,2,8</Get_1>
+		<Mat>0,50,0,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>620</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>163,621</Torigger>
+		<Name>Model Conversion: \nType 97 Torpedo Bomber</Name>
+		<Details>Have a Skilled Crew Member in your item page \nand Equip a rank 7 Type 97 Torpedo Bomber on a \nCarrier Secretary in your first fleet, \nthen scrap 2 Type 97 Torpedo Bomber.</Details>
+		<Get_1>15,1,4</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>621</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>211,625</Torigger>
+		<Name>Model Conversion: \nType 99 Dive Bomber</Name>
+		<Details>Have a Skilled Crew Member in your item page \nand Equip a rank 7 Type 99 Dive Bomber on a \nCarrier Secretary in your first fleet, \nthen scrap 2 Type 99 Dive Bomber.</Details>
+		<Get_1>15,1,5</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>622</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>220,623</Torigger>
+		<Name>Model Conversion \n(Murata Squadron to Tenzan)</Name>
+		<Details>Have Shoukaku equipped with Type 97 \nTorpedo Bomber (Murata Squadron) as \nflagship and then scrap 2 Tenzan \n(Heavenly Mountain)</Details>
+		<Get_1>15,1,6</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>623</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>286</Torigger>
+		<Name>Organize the Elite Type 97 \nTorpedo Bomber Force</Name>
+		<Details>Have Shoukaku or Akagi as flagship \nand then scrap 3 Type 97 Torpedo Bomber</Details>
+		<Get_1>12,1,143</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>624</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>999</Torigger>
+		<Name>Preparation of the \nPrototype Equipment</Name>
+		<Details>Scrap equipment 7 times</Details>
+		<Get_1>13,1,59</Get_1>
+		<Mat>0,0,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>625</Id>
+		<Category>6</Category>
+		<Type>7</Type>
+		<Torigger>159,216</Torigger>
+		<Name>Organize the New Elite \nFighter Force</Name>
+		<Details>Have Skilled Crew Member, Equip Rank 7 \nType 0 Fighter Model 21 on Houshou Secretary, \nthen scrap 2 Type 0 Fighter Model 21 \nand a Type 96 Fighter</Details>
+		<Get_1>15,1,7</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>626</Id>
+		<Category>6</Category>
+		<Type>7</Type>
+		<Torigger>163,625</Torigger>
+		<Name>Model Conversion: Type 0 Fighter \nModel 21 (Skilled)</Name>
+		<Details>Equip a Type 0 Fighter Model 21 (Skilled) \non a Carrier secretary, then scrap 2 \nType 0 Fighter Model 52"</Details>
+		<Get_1>15,1,8</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>627</Id>
+		<Category>6</Category>
+		<Type>7</Type>
+		<Torigger>243,622</Torigger>
+		<Name>Model Conversion: Reppuu \n(Strong Gale)</Name>
+		<Details>Equip a rank 7 Reppuu (Strong Gale) on a \nCarrier secretary in your first fleet, \nthen scrap 1 Reppuu (Strong Gale) and \n1 Type 0 Fighter Model 52</Details>
+		<Get_1>15,1,9</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>628</Id>
+		<Category>6</Category>
+		<Type>1</Type>
+		<Torigger>626,171</Torigger>
+		<Name>Organize the elite New-Type \nZuiun squad!</Name>
+		<Details>Equip a rank 7(max) Zuiun(634 Air Group) \nto secretary ship (BBV or CAV) and \nscrap a Zuiun Model 12 and 2 Zuiun.</Details>
+		<Get_1>15,1,10</Get_1>
+		<Mat>0,0,0,50</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>701</Id>
+		<Category>7</Category>
+		<Type>1</Type>
+		<Torigger>204,401</Torigger>
+		<Name>The First Modernization</Name>
+		<Details>Perform a successful modernization</Details>
+		<Get_1>1,1,7</Get_1>
+		<Mat>0,0,60,30</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>702</Id>
+		<Category>7</Category>
+		<Type>6</Type>
+		<Torigger>701</Torigger>
+		<Name>Carry Out Ship Modernizations</Name>
+		<Details>Perform 2 successful modernizations \nby the end of the month</Details>
+		<Get_1>1,2,7</Get_1>
+		<Mat>50,50,100,0</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>703</Id>
+		<Category>7</Category>
+		<Type>6</Type>
+		<Torigger>702</Torigger>
+		<Name>Proceed with Modernization, \nand Prepare for War</Name>
+		<Details>Perform 10 successful modernizations \nby the end of the month</Details>
+		<Get_1>1,3,7</Get_1>
+		<Get_2>1,2,5</Get_2>
+		<Mat>200,200,300,100</Mat>
+	</mst_quest>
+	<mst_quest>
+		<Id>704</Id>
+		<Category>7</Category>
+		<Type>1</Type>
+		<Torigger>109</Torigger>
+		<Name>Preparation for Large Ship Construction \n(Part I)</Name>
+		<Details>Perform 4 successful modernizations</Details>
+		<Get_1>1,3,7</Get_1>
+		<Mat>0,0,300,300</Mat>
+	</mst_quest>
 </mst_quest_data>
