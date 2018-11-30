@@ -32,19 +32,19 @@ def ships(lang='en'): # translate all ship names
 			#continue
 
 		# 544 装甲空母鬼 = Armored Carrier Demon
-		if item['Name'] == "装甲空母鬼":
+		if item['Name'] == u"装甲空母鬼":
 			item['Name'] = 'Armored Carrier Demon'
 			print(item['Id'], item['Name'])
 			continue
 
 		# 545 装甲空母姫 = Armored Carrier Priness
-		if item['Name'] == "装甲空母姫":
+		if item['Name'] == u"装甲空母姫":
 			item['Name'] = 'Armored Carrier Princess'
 			print(item['Id'], item['Name'])
 			continue
 
 		# 650 運河棲姫 = Canal Princess, unique to Vita
-		if item['Name'] == "運河棲姫":
+		if item['Name'] == u"運河棲姫":
 			item['Name'] = 'Canal Princess'
 			print(item['Id'], item['Name'])
 			continue
@@ -52,11 +52,11 @@ def ships(lang='en'): # translate all ship names
 		try:
 			# render Kai and Ni to romaji with space separation
 			# also render 甲 (corresponds to https://en.wikipedia.org/wiki/Celestial_stem ) as A... (in the future 乙: B, 丙: C, 丁: D)
-			item['Name'] = item['Name'].replace('改', ' Kai').replace('二', ' Ni').replace('甲', ' A')
+			item['Name'] = item['Name'].replace(u'改', ' Kai').replace(u'二', ' Ni').replace(u'甲', ' A')
 			
 			# since event specifics only start from ID 901, only start checking if it is greater than this
 			if int(item['Id']) >= 901:
-				events = {"年末": "Year-end", "正月": "New_Year", "梅雨": "Rainy_Season", "夏": "Summer", "秋": "Autumn", "Valentine": "Valentine", "Xmas": "Xmas"} # underscore as scaffolding
+				events = {u"年末": "Year-end", u"正月": "New_Year", u"梅雨": "Rainy_Season", u"夏": "Summer", u"秋": "Autumn", "Valentine": "Valentine", "Xmas": "Xmas"} # underscore as scaffolding
 				for event in events.keys():
 					if item['Name'].find(event) != -1:
 						processed = item['Name'].replace(event, event + " ")
@@ -85,16 +85,9 @@ def ships(lang='en'): # translate all ship names
 
 	# save changes to file
 	print("Saving changes shown above to :", os.path.join(lang, xml_dir, 'mst_ship.xml'))
-	with open(os.path.join(lang, xml_dir, 'mst_ship.xml'), 'w') as f:
-		f.write(xmltodict.unparse(shipxml, pretty=True))
-	
-	# open file again and convert `<Yomi></Yomi>` to `<Yomi />`, which the program expects apparently
-	with open(os.path.join(lang, xml_dir, 'mst_ship.xml'), 'r') as f:
-		filedata = f.read()
-	
+	filedata = xmltodict.unparse(shipxml, pretty=True).encode('UTF-8')
 	filedata = filedata.replace('<Yomi></Yomi>', '<Yomi />') # in memory but should be small
-
-	with open(os.path.join(lang, xml_dir, 'mst_ship.xml'), 'w') as f:
+	with open(os.path.join(lang, xml_dir, 'mst_ship.xml'), 'wb') as f:
 		f.write(filedata)
 
 def slot_items(lang='en'):
@@ -254,7 +247,7 @@ def quotes(lang='en'):
 	with open(os.path.join(lang, xml_dir, xml_fname), 'wb') as f:
 		f.write(filedata)
 
-#ships()
+ships()
 #slot_items()
 #quests()
 #quest_hash()
