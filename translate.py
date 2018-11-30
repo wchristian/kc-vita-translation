@@ -139,39 +139,47 @@ def quest_hash(lang='en'):
 
 	# get KC3 JSON, name as key, id as value
 	list_fname = 'quests.json'
-	jp_datalist = json.load(open(os.path.join(kc3_trans_dir, lang, list_fname), 'r'))
+	jp_datalist = json.load(open(os.path.join(kc3_jp_dir, list_fname), 'r'))
 	name_hash = {}
 	desc_hash = {}
 	for key in jp_datalist.keys():
 		name_hash[jp_datalist[key]['name']] = key
 		desc_hash[jp_datalist[key]['desc']] = key
 	
-	list_fname = 'quests.json'
-	datalist = json.load(open(os.path.join(kc3_en_dir, list_fname), 'r'))
+	datalist = json.load(open(os.path.join(kc3_trans_dir, lang, list_fname), 'r'))
 	
 	# replace all names with corresponding unicode string
 	for item in xml['mst_quest_data']['mst_quest']:
 		# take kanji name (without trailing words) and match to translation
-		try: # first search for name
+		try: # first search for description
 			# replace weird characters
-			orig_id = name_hash[item['Name'].replace('第１次', '第一次').replace('第２次', '第二次').replace('１', '1').replace('２', '2').replace('３', '3').replace('４', '4')]
-			
-			if item['Name'] == '機種転換':
-				print('KC:', orig_id, 'KCV:', item['Id'], '\n', item['Name'], '\n', item['Details'], '\n', datalist[item['Id']]['name'], '\n', datalist[item['Id']]['desc'])
-				continue
-			
-			print('KC:', orig_id, 'KCV:', item['Id'], '\n', item['Name'], '\n', item['Details'], '\n', datalist[orig_id]['name'], '\n', datalist[orig_id]['desc'])
+			desc = item['Details'].replace(u'１', '1').replace(u'２', '2').replace(u'３', '3').replace(u'４', '4')
+			orig_id = desc_hash[desc]
+			translation = datalist[orig_id]
+			item['Name'] = translation['name']
+			item['Details'] = translation['desc']
 		except KeyError:
-			try: # second search for details
-				orig_id = desc_hash[item['Details'].replace('１', '1').replace('２', '2').replace('３', '3').replace('４', '4')]
-				print('KC:', orig_id, 'KCV:', item['Id'], '\n', item['Name'], '\n', item['Details'], '\n', datalist[orig_id]['name'], '\n', datalist[orig_id]['desc'])
+			try: # first search for description
+				# replace weird characters
+				desc = item['Details'].replace(u'構', u'編')
+				orig_id = desc_hash[desc]
+				translation = datalist[orig_id]
+				item['Name'] = translation['name']
+				item['Details'] = translation['desc']
 			except KeyError:
-				print('KCV:', item['Id'], '\n', item['Name'], '\n', item['Details'])
+				try: # second search for name
+					name = item['Name'].replace(u'第１次', u'第一次').replace(u'第２次', u'第二次').replace(u'１', '1').replace(u'２', '2').replace(u'３', '3').replace(u'４', '4')
+					orig_id = name_hash[name]
+					translation = datalist[orig_id]
+					item['Name'] = translation['name']
+					item['Details'] = translation['desc']
+				except KeyError:
+					print('KCV:', item['Id'], '\n', item['Name'], '\n', item['Details'])
 	
 	# save changes to file
 	print("Saving changes shown above to :", os.path.join(lang, xml_dir, xml_fname))
-	#with open(os.path.join(lang, xml_dir, xml_fname), 'w') as f:
-	#	f.write(xmltodict.unparse(xml, pretty=True))
+	with open(os.path.join(lang, xml_dir, xml_fname), 'wb') as f:
+		f.write(xmltodict.unparse(xml, pretty=True).encode('UTF-8'))
 	#print(xmltodict.unparse(xml, pretty=True))
 
 def stype(lang='en'):
@@ -250,7 +258,7 @@ def quotes(lang='en'):
 ships()
 slot_items()
 #quests()
-#quest_hash()
+quest_hash()
 #stype()
 quotes()
 print("Changes compiled. To start over, replace the `Xml/` folder in `en/` with the one from `jp/`.")
