@@ -105,8 +105,8 @@ def slot_items(lang='en'):
 	
 	# save changes to file
 	print("Saving changes shown above to :", en_xml_dir + 'mst_slotitem.xml')
-	with open(os.path.join(lang, xml_dir, 'mst_slotitem.xml'), 'w') as f:
-		f.write(xmltodict.unparse(itemxml, pretty=True))
+	with open(os.path.join(lang, xml_dir, 'mst_slotitem.xml'), 'wb') as f:
+		f.write(xmltodict.unparse(itemxml, pretty=True).encode('UTF-8'))
 
 # needs to parse from wiki: 
 #def quests(lang='en'):
@@ -248,7 +248,7 @@ def quotes(lang='en'):
 		f.write(filedata)
 
 ships()
-#slot_items()
+slot_items()
 #quests()
 #quest_hash()
 #stype()

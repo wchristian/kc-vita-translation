@@ -25,7 +25,7 @@
 	<mst_slotitem>
 		<Id>2</Id>
 		<Sortno>2</Sortno>
-		<Name>12.7cm Single Gun Mount</Name>
+		<Name>12.7cm Twin Gun Mount</Name>
 		<Types>1,1,1,1</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
@@ -1587,7 +1587,7 @@
 	<mst_slotitem>
 		<Id>73</Id>
 		<Sortno>73</Sortno>
-		<Name>Anti-torpedo Bulge (Large)</Name>
+		<Name>Anti-Torpedo Bulge (Large)</Name>
 		<Types>6,17,28,23</Types>
 		<Taik>0</Taik>
 		<Souk>9</Souk>
@@ -1631,7 +1631,7 @@
 	<mst_slotitem>
 		<Id>75</Id>
 		<Sortno>75</Sortno>
-		<Name>Drum Canister (Transport Use)</Name>
+		<Name>Drum Canister</Name>
 		<Types>9,19,30,25</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
@@ -2093,7 +2093,7 @@
 	<mst_slotitem>
 		<Id>96</Id>
 		<Sortno>96</Sortno>
-		<Name>Type 0 Fighter Model 21 (Skilled)</Name>
+		<Name>Type 21 Zero Fighter (Skilled)</Name>
 		<Types>3,5,6,6</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
@@ -2533,7 +2533,7 @@
 	<mst_slotitem>
 		<Id>116</Id>
 		<Sortno>116</Sortno>
-		<Name>Type 1 Armor Piercing Shell</Name>
+		<Name>Type 1 AP Shell</Name>
 		<Types>4,25,19,13</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
@@ -2665,7 +2665,7 @@
 	<mst_slotitem>
 		<Id>122</Id>
 		<Sortno>122</Sortno>
-		<Name>10cm Twin High-angle Gun Mount + AACI</Name>
+		<Name>10cm Twin High-angle Gun Mount + Anti-Aircraft Fire Director</Name>
 		<Types>1,1,1,16</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
@@ -2841,7 +2841,7 @@
 	<mst_slotitem>
 		<Id>130</Id>
 		<Sortno>130</Sortno>
-		<Name>12.7cm High-angle Gun + AAFD</Name>
+		<Name>12.7cm High-angle Gun + Anti-Aircraft Fire Director</Name>
 		<Types>1,2,4,16</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
@@ -3017,7 +3017,7 @@
 	<mst_slotitem>
 		<Id>138</Id>
 		<Sortno>138</Sortno>
-		<Name>Type 2 Large Flying Boat</Name>
+		<Name>Type 2 Large-sized Flying Boat</Name>
 		<Types>17,33,41,33</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
@@ -3105,7 +3105,7 @@
 	<mst_slotitem>
 		<Id>142</Id>
 		<Sortno>142</Sortno>
-		<Name>15m Duplex Rangefinder + Type 21 Radar Kai Ni</Name>
+		<Name>15m Duplex Rangefinder + Type 21 Air Radar Kai Ni</Name>
 		<Types>5,8,13,11</Types>
 		<Taik>0</Taik>
 		<Souk>1</Souk>
@@ -3860,7 +3860,7 @@
 	<mst_slotitem>
 		<Id>516</Id>
 		<Sortno>0</Sortno>
-		<Name>Abyssal Torpedo</Name>
+		<Name>Abyssal Torpedo Bomber</Name>
 		<Types>3,5,8,8</Types>
 		<Taik>0</Taik>
 		<Souk>0</Souk>
