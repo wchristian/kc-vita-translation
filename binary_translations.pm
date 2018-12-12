@@ -25,10 +25,6 @@ sub data {
         "予想獲得資源" => { tr => "Resource Gain", desc => "Fuel, Ammo, Steel, Bauxite per map hex" },
         "海上護衛艦隊" => { tr => "Escort Fleet", desc => "Maritime Escort Fleet" },
 
-        "配備輸送船数" => { tr => "Cargo ships at sea", },
-        "予想獲得資源" => { tr => "Expected Gain", },
-        "海上護衛艦隊" => { tr => "Escort Fleet", },
-
         "回航中"          => { tr => "At Sea", desc => "map screen, tankers at sea, apparently, but also used elsewhere" },
         "未配備"          => { tr => "No Escort", desc => "Undeployed - one char too long, really need to add glyph aliasing here too" },
 
