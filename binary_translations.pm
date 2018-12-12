@@ -10,9 +10,9 @@ sub data {
         "戦略へ"                                  => { tr => "Strategy", },
         "戦略へ	"                                 => { tr => "Strategy", },
         "決定"                                     => { tr => "Choose", },
-        "戻る"                                     => { tr => "Return", },
-        "戻る　　決定"                         => { tr => "Return  Choose", },
-        "選択　　戻る　　決定"             => { tr => "Select  Return  Choose", },
+        "戻る"                                     => { tr => "Back", },
+        "戻る　　決定"                         => { tr => "Back  Choose", },
+        "選択　　戻る　　決定"             => { tr => "Select  Back  Choose", },
         "作戦難易度を選択してください" => { tr => "Please select strategy difficulty level", },
         "提督名入力"                            => { tr => "Admiral Name", desc => "(this had to be shortened)", },
 
@@ -20,9 +20,15 @@ sub data {
             tr => "Please choose your Admiral's name.\n(Up to 12 characters can be entered.)",
             ok => 'level5/level5_00004.-6 196'
         },
+
         "配備輸送船数" => { tr => "Transport ships", desc => "Number of deployed shipping vessels, Cargo ships in area" },
         "予想獲得資源" => { tr => "Resource Gain", desc => "Fuel, Ammo, Steel, Bauxite per map hex" },
         "海上護衛艦隊" => { tr => "Escort Fleet", desc => "Maritime Escort Fleet" },
+
+        "配備輸送船数" => { tr => "Cargo ships at sea", },
+        "予想獲得資源" => { tr => "Expected Gain", },
+        "海上護衛艦隊" => { tr => "Escort Fleet", },
+
         "回航中"          => { tr => "At Sea", desc => "map screen, tankers at sea, apparently, but also used elsewhere" },
         "未配備"          => { tr => "No Escort", desc => "Undeployed - one char too long, really need to add glyph aliasing here too" },
 
