@@ -28,15 +28,15 @@ sub data {
 
         # 艦隊   状態   艦種   艦船名    Lv    耐久   火力   対空   速カ
         # ship table headers
-        "艦隊" => { tr => "Fleet", desc => "Fleet Number. Defines which fleet the ship is assigned to." },
+        "艦隊" => { tr => "Fleet", desc => "Fleet Number. Defines which fleet the ship is assigned to. try with adding space at begin for formatting. further adjustements pending results." },
         "状態" => { tr => "State", desc => "Status/Condition of current fleet (red is has acted, blue is on expedition, blue is (maybe) 'on deployment', and blue is at sea again)" },
-        "艦種" => { tr => "Type", desc => "Ship Class - maybe 'Hull'" },
-        "艦船名" => { tr => "Name", desc => "Ship Name - go with Name" },
+        "艦種" => { tr => "Class", desc => "Ship Class - maybe 'Hull'" },
+        "艦船名" => { tr => "Ship Name", desc => prefer "Ship Name" over "name" - requires font substitution. },
         # Lv - Obviously no need to translate
-        "耐久" => { tr => "HP", desc => "Hit Points or Health I definitely prefer not to use generic HP for clarity" },
+        "耐久" => { tr => "Health", desc => "Use Health for clarity as it is already used in other locations. is easier to use "Health" if we can resize it slightly than it would be for changing all the previous uses." },
         "火力" => { tr => "ATK", desc => "Firepower or ATK, I am still shying from FP or ATK though - Seriosuly this should be easy. The Kanji is literally Fire and Power" },
         "対空" => { tr => "AA", desc => "Anti-air or Air Defense" },
-        "速力" => { tr => "SPD", desc => "Speed" },
+        "速力" => { tr => "Speed", desc => "Try Speed instead of SPD as I would like to check table formatting." },
         #[1:06 AM] Knofbep: the damage shows up 2nd to last column
         #[1:06 AM] Knofbep: next to the heart lock
         # https://cdn.discordapp.com/attachments/235919493686231051/522193240510693396/2018-12-11-182050.png
@@ -66,29 +66,29 @@ sub data {
         "単縦陣" => { tr => "LineAhead", desc => "and another one that needs font replacement" },
         
         
-        # 獲得可能資材
-        # 残り輸送船数
-        # 必要輸送船数
+        # 獲得可能資材 - "Materials Available" [OC] that means out of context and i reserve the right to edit later.
+        # 残り輸送船数 - "Ships Remaining" [OC]
+        # 必要輸送船数 - "Required Number of Ships" [OC]
         
-        # ここっ
-        # はやくはやくー！
+        # ここっ - "Here!" but with exertion.
+        # はやくはやくー！ - "Hurry! Hury!" - i may localize it a little better.
         # Missing one in the middle here, just not fast enough to confirm and screenshot
-        # とまれ一つ
-        # えー？らしんばん、まわすのー？
+        # とまれ一つ - "" i will come back to this one. more context needed.
+        # えー？らしんばん、まわすのー？ - "Please Spin The Compass!" or "Spin The Compass Please"
         # https://cdn.discordapp.com/attachments/235919493686231051/523021829737283585/2018-12-14-010344.png
         # https://cdn.discordapp.com/attachments/235919493686231051/523021901270876172/2018-12-14-010056.png
         
-        # 艦隊の針路を選択できます。
-        # 提督、どちらの針路を選択しますか？
+        # 艦隊の針路を選択できます。 - "Plot the fleets course."
+        # 提督、どちらの針路を選択しますか？ - "Admiral, pick a course?" could be "Admiral, which course do you prefer?"
 
-        # この艦隊で出撃しますか？
-        # ※艦娘保有数が上限に近いため、新しい艦娘と邂逅できない可能性があります。
+        # この艦隊で出撃しますか？ - "Sortie this fleet?"
+        # ※艦娘保有数が上限に近いため、新しい艦娘と邂逅できない可能性があります。 - "If you have too many Shipgirls, there is a possibility of not getting a Shipgirl reward."
         # Example: https://i.imgur.com/Z6yQfbF.png
         
         # https://cdn.discordapp.com/attachments/235919493686231051/523030725616992267/2018-12-14-005011.png
-        # 補給してよろしいですか？
-        # 必要燃料数
-        # 必要弾薬数
+        # 補給してよろしいですか？ - "Resupply with the following?" - this is more localized.
+        # 必要燃料数 - "Fuel needed" [OC] - maybe required?
+        # 必要弾薬数 - "Ammunition needed" [OC]  - maybe required.
         
         # 接近            - Approach
         # 離脱            - Escape or Retreat
