@@ -75,10 +75,10 @@ sub data {
         # えいえいえーいっ - "" I need to see it in use for flavour. Knofbath translation does not feel right at this time.
         # とまれ一つ - "And Another One" i will come back to this one. more context needed.
         # えー？らしんばん、まわすのー？ - "Please Spin The Compass!" or "Spin The Compass Please" - this is extremely localized. for a more literal use, "What? Spin the compass." or maybe, "What? Spin The Compass Already."
-        # 。。。ん。         -  "Huh?" - Literally "....n." - Maybe use "Wha?" [t intentioanlly omitted]
         # 。。。。。。あい    -  "Yes" - Literally "...ai" - Or, maybe she is just making a sound. Hard to tell OC, really need to get it in game to know.
-        # https://cdn.discordapp.com/attachments/235919493686231051/523021829737283585/2018-12-14-010344.png
+        # 。。。ん。         -  "Huh?" - Literally "....n." - Maybe use "Wha?" [t intentioanlly omitted]
         # https://cdn.discordapp.com/attachments/235919493686231051/523021901270876172/2018-12-14-010056.png
+        # https://cdn.discordapp.com/attachments/235919493686231051/523021829737283585/2018-12-14-010344.png
         
         # 艦隊の針路を選択できます。 - "Plot the fleets course."
         # 提督、どちらの針路を選択しますか？ - "Admiral, pick a course?" could be "Admiral, which course do you prefer?"
