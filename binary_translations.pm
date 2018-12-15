@@ -82,11 +82,11 @@ sub data {
         # とまれ一つ - "And Another One" i will come back to this one. more context needed.
         # Compass fairy who is sleepy
         # https://cdn.discordapp.com/attachments/235919493686231051/523259716009328658/2018-12-14-010022.png
-        # えー？らしんばん、まわすのー？ - "Please Spin The Compass!" or "Spin The Compass Please" - this is extremely localized. for a more literal use, "What? Spin the compass." or maybe, "What? Spin The Compass Already."
+        # えー？らしんばん、まわすのー？ - "Uh? You want me to spin the compass?" or "Spin The Compass Please" - this is extremely localized. for a more literal use, "What? Spin the compass." or maybe, "What? Spin The Compass Already."
         # https://cdn.discordapp.com/attachments/235919493686231051/523021829737283585/2018-12-14-010344.png
         # 。。。ん。         -  "...un!" - grunt like sound - [Previous is Depriciated - and context matters : "Huh?" -  Literally "....n." - Maybe use "Wha?" [t intentioanlly omitted]]
         # https://cdn.discordapp.com/attachments/235919493686231051/523021901270876172/2018-12-14-010056.png
-        # 。。。。。。あい    -  "...aww" - Literally "...ai" - Or, maybe she is just making a sound. I am going to play with this some.
+        # 。。。。。。あい    -  "...huhn." - Literally "...ai" - Or, maybe she is just making a sound. I am going to play with this some.
         
         # 艦隊の針路を選択できます。 - "Plot the fleets course."
         # 提督、どちらの針路を選択しますか？ - "Admiral, pick a course?" could be "Admiral, which course do you prefer?"
