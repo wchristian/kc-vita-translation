@@ -296,6 +296,8 @@ sub data {
         "[000000][0055aa]輸送船[-]の配備について" => {},    #"About deployment of Transports" alternate "About Transport deployment"
         "工廠[-]での輸送船建造や、" => {},                  #"Factory[-]Building a Transport ship at," alternate "Building a Transport ship at the Factory" color codes missing from string would go around Factory
         "[66ccff]全艦種出撃可能[-]です。"=>{},              #"All ship types can sortie." alternate with color codes "[66ccff]All ship types[-] can sortie."
+        #"のみ[66ccff]出撃可能[-]です" => {},              #"Only listed ship types can sortie."  literal "Only sortie is possible."
+        #"は[missing color red]出撃不可[-]です" => {},     #"These ship types unable to sortie." literal "Sortie is impossible."
         "ボタンで戦略コマンドを\n開き、ターンを終了せよ！"=>{ok=> 'resources/resources_01107.-10 199'},
         #"Open the strategy command with the button, and end the turn!"
         "迎撃戦は、[0055aa]連合艦隊[-]で出撃可能です。\n[0055aa]連合艦隊[-]は、\r\n" => {},
