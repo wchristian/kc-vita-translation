@@ -192,10 +192,10 @@ sub data {
 
         "[E2E2E2][12c112]旗艦提督室[-]への移動[-]" => { desc => 'flagship admirals |map screen tutorial' },
         "      ボタンで\n旗艦提督室へ移動せよ！" => { tr => "      Press button to move\nto the Admiral's Room!", desc => "map screen tutorial | I prefer Admiral's Office, but Admiral's Room is already established in 0.4 and previous." },
-        "戦略コマンド"         => { tr => "Strategy Command",      desc => 'Command|map screen circle' },
-        "艦隊情報"               => { tr => "Fleet Information",      desc => 'Information|map screen triangle' },
-        "艦隊選択"               => { tr => "Fleet Selection",      desc => 'Selection|map screen left right d-pad' },
-        "海域選択"               => { tr => "Region Selection",      desc => 'Sea Area Selection | Selection|map screen right stick' },
+        "戦略コマンド"         => { tr => "Strategy Cmd",      desc => 'Command|map screen circle' },
+        "艦隊情報"               => { tr => "Fleet Info",      desc => 'Information|map screen triangle' },
+        "艦隊選択"               => { tr => "Fleet Select",      desc => 'Selection|map screen left right d-pad' },
+        "海域選択"               => { tr => "Region Select",      desc => 'Sea Area Selection | Selection|map screen right stick' },
         "○○○○艦隊旗艦\n" => { tr => "○○○○Fleet Flagship",      desc => 'Fleet |map screen fleet name, no idea if the circles can be touched' },
 
         # "第1艦隊旗艦" => { desc => 'map screen fleet name, the first char is gonna be a bit tricky to identify, leaving as is for now' },
