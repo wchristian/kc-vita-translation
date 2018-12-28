@@ -193,9 +193,9 @@ sub data {
         "艦隊情報"               => { tr => "Fleet Information",      desc => 'Information|map screen triangle' },
         "艦隊選択"               => { tr => "Fleet Selection",      desc => 'Selection|map screen left right d-pad' },
         "海域選択"               => { tr => "Region Selection",      desc => 'Sea Area Selection | Selection|map screen right stick' },
-        "○○○○艦隊旗艦\n" => { tr => "○○○○Fleet Flagship",      desc => 'Fleet |map screen fleet name, no idea if the circles can be touched' },
+        "○○○○艦隊旗艦\n" => { tr => "○○○○Fleet Flagship",      desc => 'Fleet | not sure where exactly it shows up, dig with unity tools, map screen fleet name, no idea if the circles can be touched' },
 
-        # "第1艦隊旗艦" => { desc => 'map screen fleet name, the first char is gonna be a bit tricky to identify, leaving as is for now' },
+        # "第1艦隊旗艦" => { tr => "1st Fleet Flagship", desc => 'map screen fleet name, the first char is gonna be a bit tricky to identify, leaving as is for now' },
         "[E2E2E2]はじめての[12c112]任務[-]！[-]" => { tr => "First Mission\x{200B}\x{200B}\x{200B}",      desc => 'admiral room tutorial for factory' },
         "[e2e2e2]はじめての[12c112]配備[-][-]" =>
           { tr => "First Deployment",      desc => 'tutorial text found via text matching, the achievements indicate this should have an exclamation mark' },
