@@ -263,8 +263,8 @@ sub data {
         "任務内容確認"                          => { desc => 'quests' },
         "設定"                                      => { desc => 'settings', ok => 'a-csharp 4851256' },
         "操作ガイド"                             => { desc => 'settings' },
-        "残り"                                      => { desc => 'factory time cost' },
-        "日数"                                      => { desc => 'factory time cost' },
+        "残り"                                      => { tr => "days left",                  desc => 'factory time cost' },
+        "日数"                                      => { tr => "days left",                  desc => 'factory time cost' },
         "ロック"                                   => { desc => 'ship list', ok => 'a-csharp 4532088' },
         "ソート"                                   => { desc => 'ship list', ok => 'a-csharp 4519060' },
 
