@@ -2,7 +2,6 @@
 
 # -*- coding: utf-8 -*-
 
-import fileinput
 import os
 import shutil
 import ast
@@ -82,7 +81,7 @@ def stems_zerlegen(stemstring):
 				ebene = ebene_pairs.pop(0)
 			if len(stem_parts) == 2:
 				positionen_roh = stem_parts[1].split()
-				positionen = map(list,zip(*[iter(positionen_roh)]*2))
+				positionen = list(map(list,zip(*[iter(positionen_roh)]*2)))
 				ausgabe += [[ebene, positionen]]
 			else:
 				ausgabe += [[ebene]]
@@ -133,14 +132,16 @@ class Schrift:
 	def __del__(self):
 		self.props_schliessen()
 	
+	# Read and write the SFD files as latin-1 without newline translation, because that passes
+	# every byte through unchanged, as Python 2's binary mode did.
 	def props_oeffnen(self):
 		if not self.props:
-			with open(self.ordner + "/font.props", "rb") as propsdatei:
+			with open(self.ordner + "/font.props", encoding="latin-1", newline="") as propsdatei:
 				self.props = propsdatei.readlines()
 	
 	def props_schliessen(self):
 		if self.props:
-			with open(self.ordner + "/font.props", "wb") as propsdatei:
+			with open(self.ordner + "/font.props", "w", encoding="latin-1", newline="") as propsdatei:
 				propsdatei.writelines(self.props)
 
 	def ersetzen_durch_Kompositglyph(self, ziel, teil1, teil2):
@@ -195,7 +196,7 @@ class Schrift:
 				j = None
 
 		for i,teil in enumerate(teile):
-			for zeile in open(self.ordner + "/" + glyph_nach_datei(teil), "rb"):
+			for zeile in open(self.ordner + "/" + glyph_nach_datei(teil), encoding="latin-1", newline=""):
 				if zeile.startswith("Width:"):
 					breiten += [int(zeile.split()[1])]
 				elif zeile.startswith("Encoding:"):
@@ -237,33 +238,37 @@ class Schrift:
 					for i in (0,2):
 						dstem[0][i] = str(string_auswerten(dstem[0][i]) + verschiebung)
 		
-		for zeile in fileinput.input (self.ordner + "/" + zieldatei, inplace=1):
-			if (
-					   zeile.startswith("StartChar:")
-					or zeile.startswith("Encoding:")
-					or zeile.startswith("VWidth:")
-					or zeile.startswith("GlyphClass:")
-					or zeile.startswith("Flags:")
-					or zeile.startswith("EndChar")
-				):
-				print zeile,
-			elif zeile.startswith("Fore"):
-				print zeile,
-				for j,teil in enumerate(teile):
-					print "Refer: %s %s N 1 0 0 1 %s 0 2" % (encodings[j][1], encodings[j][0], verschiebungen[j])
-			elif zeile.startswith("Width:"):
-				print "Width: %i" % (sum(map(int, breiten))+kerning)
-			elif zeile.startswith("LayerCount:"):
-				print zeile,
-				
-				stemstring = stems_nach_string(stems_vereinen(hstems))
-				if stemstring:
-					print "HStem: " + stems_nach_string(stems_vereinen(hstems))
-					
-				stemstring = stems_nach_string(stems_vereinen(vstems))
-				if stemstring:
-					print "VStem: " + stems_nach_string(stems_vereinen(vstems))
-					
-				stemstring = stems_nach_string(stems_vereinen(dstems))
-				if stemstring:
-					print "DStem2: " + stems_nach_string(stems_vereinen(dstems))
+		zielpfad = self.ordner + "/" + zieldatei
+		with open(zielpfad, encoding="latin-1", newline="") as datei:
+			zeilen = datei.readlines()
+		with open(zielpfad, "w", encoding="latin-1", newline="") as datei:
+			for zeile in zeilen:
+				if (
+						   zeile.startswith("StartChar:")
+						or zeile.startswith("Encoding:")
+						or zeile.startswith("VWidth:")
+						or zeile.startswith("GlyphClass:")
+						or zeile.startswith("Flags:")
+						or zeile.startswith("EndChar")
+					):
+					datei.write(zeile)
+				elif zeile.startswith("Fore"):
+					datei.write(zeile)
+					for j,teil in enumerate(teile):
+						datei.write("Refer: %s %s N 1 0 0 1 %s 0 2\n" % (encodings[j][1], encodings[j][0], verschiebungen[j]))
+				elif zeile.startswith("Width:"):
+					datei.write("Width: %i\n" % (sum(map(int, breiten))+kerning))
+				elif zeile.startswith("LayerCount:"):
+					datei.write(zeile)
+
+					stemstring = stems_nach_string(stems_vereinen(hstems))
+					if stemstring:
+						datei.write("HStem: " + stems_nach_string(stems_vereinen(hstems)) + "\n")
+
+					stemstring = stems_nach_string(stems_vereinen(vstems))
+					if stemstring:
+						datei.write("VStem: " + stems_nach_string(stems_vereinen(vstems)) + "\n")
+
+					stemstring = stems_nach_string(stems_vereinen(dstems))
+					if stemstring:
+						datei.write("DStem2: " + stems_nach_string(stems_vereinen(dstems)) + "\n")

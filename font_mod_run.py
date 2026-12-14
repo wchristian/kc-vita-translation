@@ -19,3 +19,7 @@ for pair in pairs:
     name = "uni%X" % unicode_point_int
     M20._ersetzen_durch_Kompositglyph(name, list(pair))
     unicode_point_int = unicode_point_int + 1
+
+# Drop the font now, so that its __del__ writes font.props here, because Python 3 doesn't
+# promise to run __del__ cleanly at interpreter shutdown.
+del M20
