@@ -1,2 +1,5 @@
 *.pyc
 *.mo
+labelprops.cache
+measures.cache
+report_string_dimensions
