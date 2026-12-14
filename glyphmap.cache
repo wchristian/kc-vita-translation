@@ -39,6 +39,12 @@
       "  Instant3Build" : {
          "$  |$Instant|3|$Build" : 1
       },
+      " Flagship" : {
+         " |$Flagship" : 1
+      },
+      " Flagship\n" : {
+         " |$Flagship|\n" : 1
+      },
       " Flagship " : {
          " |$Fl|$ag|$ship " : 1
       },

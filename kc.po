@@ -44104,13 +44104,19 @@ msgctxt "mst_mapenemy2_21.xml|53"
 msgid "方面艦隊前線司令部"
 msgstr "----------"
 
+# Claude 2026-12-14: added a leading space, because the ending's ship list joins it to the
+# fleet name (EndingShipView.SetLabel)
+# (was "Flagship")
 msgctxt "Assembly-CSharp.dll|4512780"
 msgid "旗艦"
-msgstr "Flagship"
+msgstr " Flagship"
 
+# Claude 2026-12-14: added a leading space, because the strategy map's fleet info joins it to
+# the fleet name (StrategyBottomInfo)
+# (was "Flagship\n")
 msgctxt "Assembly-CSharp.dll|4571525"
 msgid "旗艦\n"
-msgstr "Flagship\n"
+msgstr " Flagship\n"
 
 msgctxt "Assembly-CSharp.dll|4571517"
 msgid "旗艦 "
