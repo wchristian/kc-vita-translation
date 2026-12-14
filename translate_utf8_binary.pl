@@ -1056,6 +1056,8 @@ sub run {
     Locale::PO->save_file_fromarray( $pofile, \@po_write, "UTF-8" );
     my $po_contents = io($pofile)->all;
     $po_contents =~ s/\r?\n$//;
+    # Write CRLF line ends, as kc.po has in git, also where Perl writes LF (Cygwin).
+    $po_contents =~ s/\r?\n/\r\n/g;
     io($pofile)->print($po_contents);
 
     store_cache $label_prop_file, $label_properties;
