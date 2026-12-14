@@ -69865,9 +69865,12 @@ msgid "隻"
 msgstr "Ships"
 
 # main screen transport ship count
+# Claude 2026-12-15: U+F380, an icon of three ships (font_mod_icons/F380.txt), because "Ships"
+# doesn't fit the 16 px box of 隻 next to the number; transform_mods.cache has a fallback with text
+# (was " Ships")
 msgctxt "level4_00076.-15|-1"
 msgid "隻"
-msgstr " Ships"
+msgstr ""
 
 # transport ship deployment screen
 msgctxt "level4_00160.-15|-1"
@@ -69875,9 +69878,12 @@ msgid "隻"
 msgstr "    Ships"
 
 # main screen combat ship at sea count
+# Claude 2026-12-15: U+F380, an icon of three ships (font_mod_icons/F380.txt), because "Ships"
+# doesn't fit the 16 px box of 隻 next to the number; transform_mods.cache has a fallback with text
+# (was " Ships")
 msgctxt "level4_00319.-15|-1"
 msgid "隻"
-msgstr " Ships"
+msgstr ""
 
 msgctxt "resources_00361.-10|-1"
 msgid "隻"

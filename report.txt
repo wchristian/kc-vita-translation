@@ -30085,9 +30085,9 @@
 ============================================================================================================== [障子デラックス] =====================================================================================================================================================================================================================================================================================================
 |    '../kc_original/repatch/PCSG00684/Media/StreamingAssets/Xml/tables/master/mst_furniture.xml' -         89 - 'Deluxe Shoji'
 ============================================================================================================== [隻] ===========================================================================================================================================================================================================================================================================================================
-|    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level4/level4_00076.-15' -          0 - ' Ships'
+|    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level4/level4_00076.-15' -          0 - ''
 |    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level4/level4_00160.-15' -          0 - '    Ships'
-|    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level4/level4_00319.-15' -          0 - ' Ships'
+|    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level4/level4_00319.-15' -          0 - ''
 |    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/resources/resources_00361.-10' -          0 - 'Ships'
 |    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets5/sharedassets5_00295.-4' -          0 - ' Ships'
 |    '../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets5/sharedassets5_00306.-4' -          0 - '   Ships '
