@@ -12073,9 +12073,12 @@ msgctxt "mst_ship.xml|355"
 msgid "のわき"
 msgstr "----------"
 
+# Claude 2026-12-14: added a leading space, because the strategy map's date joins it to the
+# year (StrategyUpperInfo.UpdateDayLabel)
+# (was "Year")
 msgctxt "Assembly-CSharp.dll|4571813"
 msgid "の年"
-msgstr "Year"
+msgstr " Year"
 
 msgctxt "Assembly-CSharp.dll|4571819"
 msgid "の年 "
