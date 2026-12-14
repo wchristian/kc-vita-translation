@@ -985,7 +985,7 @@ sub run {
 
     say "sorting file list and deleting unnecessary files";
     @list = sort { lc $a->{fileid} cmp lc $b->{fileid} } @list;
-    io($_)->unlink for grep !/\.(tex|ttf)$/, io("../kc_original_unpack_modded/repatch/PCSG00684/Media")->All_Files;
+    io($_)->unlink for grep !/\.(tex|ttf)$/, io("../kc_original_unpack_modded/repatch/PCSG00684/Media")->mkpath->All_Files;
 
     say "preparing processing";
     my ( %found, %unmatched, %hit, %untranslated, %ignored );
