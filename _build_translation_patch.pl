@@ -29,7 +29,8 @@ It runs all build steps without asking anything, each with its own log in F<../b
 and stops at the first step that fails, showing the end of its log. It also prints an estimate
 of the time left, based on how long each step took in the build before.
 
-The result is in F<../kc_translation_mod_candidate/repatch/PCSG00684>. When
+The result is in F<../kc_translation_mod_candidate/repatch/PCSG00684>. F<report_label_overflow>
+lists the translated UI labels whose text doesn't fit them in the game. When
 F<../kc_original_unpack> doesn't exist yet, the build first unpacks the game into it, which
 takes several minutes.
 
@@ -79,6 +80,7 @@ sub run {
     io->dir($LOGS)->mkpath;
     my @steps = (
         translate_utf8_binary   => local_step( "translate_utf8_binary", @ARGV ),
+        report_label_overflow   => local_step("report_label_overflow"),
         modify_fonts_and_inject => local_step("modify_fonts_and_inject"),
         mod_textures            => local_step("mod_textures"),
         copy_unmodded_files     => local_step("copy_unmodded_files"),
