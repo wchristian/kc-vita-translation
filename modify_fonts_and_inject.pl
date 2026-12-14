@@ -4,12 +4,13 @@ use IO::All -binary;
 use Capture::Tiny 'capture';
 use Digest::SHA1 'sha1_hex';
 use File::Which 'which';
+use File::Path 'remove_tree';
 
 run();
 
 sub _clean_and_report {
     my ( $out, $err, $res, $target ) = @_;
-    -d $target ? io($target)->rmtree : io($target)->unlink;
+    remove_tree $target;
     return "error:\nout:\n$out\nerr:\n$err\nres: $res\n";
 }
 
