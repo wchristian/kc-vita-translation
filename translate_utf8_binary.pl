@@ -47,6 +47,10 @@ my $label_prop_file     = "labelprops.cache";
 my $label_properties;
 my $label_prop_mods;
 my $label_prop_mods_file = "labelprop_mods.cache";
+# The full translations of the UTF-16 strings in Assembly-CSharp.dll, by file offset, before
+# tr_in_enc squeezes them into the byte length of the Japanese, for grow_dll_strings.pl.
+my $dll_strings_file = "dll_strings.cache";
+my %dll_strings;
 
 run();
 
@@ -653,6 +657,7 @@ sub try_replace_csharp {    # return values of this function aren't used
     $new_length = length $new_text;
     die "new text doesn't match $new_length != $length" if $new_length != $length;
     substr( $content_ref->$*, $offset, $length ) = $new_text;
+    $dll_strings{$offset} = { ja => $text, en => ctxt_tr( $tr, $file, $offset ) } if $enc eq "UTF-16LE" and not $do_blank;
     saynl sprintf "binary parse result '%-26s' %10s : '%-60s' -> '%-60s'", $file->{filename}, $offset, $text, ctxt_tr( $tr, $file, $offset ) if $report_matches;
     return;
 }
@@ -1006,6 +1011,7 @@ sub run {
     };
     say "processing csharp";
     $handle_file->( shift @list );
+    store_cache $dll_strings_file, \%dll_strings;
     say "\nprocessing other files";
     my $ctd2 = countdown->new( total => scalar @list );
     for (@list) { $handle_file->($_); $ctd2->update; }

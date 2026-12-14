@@ -21,6 +21,7 @@ _build_translation_patch.pl - build the translation patch, and install it if ask
       --remote-share DIR   the same folder as seen from here, through a network share
       --ssh PATH           the ssh program (default: ssh)
       --vita3k-ux0 DIR     install the build into Vita3K, whose ux0 folder this is
+      --vita3k-patch DIR   Vita3K's patch folder, needed with --vita3k-ux0
       --vita DIR           copy the build onto a Vita, into the game's rePatch folder,
                            for example E:/rePatch/PCSG00684
       --help               show this
@@ -51,6 +52,11 @@ C<--vita3k-ux0> copies the build over the game there. Before that, it copies the
 from F<../kc_original/repatch/PCSG00684> over it, which undoes the build installed before. To
 get the untouched game back, copy only those. Vita3K must not be running during the build.
 
+In Vita3K, the C# strings of F<Assembly-CSharp.dll> also get their full translations instead of
+the squeezed ones the Vita patch has: F<grow_dll_strings.pl> appends them to the installed DLL
+and writes F<PCSG00684_kc-vita-translation.txt> into Vita3K's patch folder (C<--vita3k-patch>),
+which points the game's code at them. To get the untouched game back, delete that file too.
+
 =cut
 
 sub timestamp;
@@ -67,12 +73,15 @@ sub run {
         [ "remote-share=s", "the same folder as seen from here, through a network share" ],
         [ "ssh=s",          "the ssh program", { default => "ssh" } ],
         [ "vita3k-ux0=s",   "install the build into Vita3K, whose ux0 folder this is" ],
+        [ "vita3k-patch=s", "Vita3K's patch folder, needed with --vita3k-ux0" ],
         [ "vita=s",         "copy the build onto a Vita, into the game's rePatch folder" ],
         [ "help",           "show this", { shortcircuit => 1 } ],
     );
     print( $usage->text ), exit if $OPT->help;
     die "--remote-host needs --remote-dir and --remote-share\n"
       if $OPT->remote_host and not( $OPT->remote_dir and $OPT->remote_share );
+    die "--vita3k-ux0 needs --vita3k-patch\n"
+      if $OPT->vita3k_ux0 and not $OPT->vita3k_patch;
     assert_vita3k_closed() if $OPT->vita3k_ux0;
 
     chdir $Bin;
@@ -163,6 +172,10 @@ sub install_into_vita3k ($log) {
     robocopy( $log, win_path("../kc_original/repatch/PCSG00684"), win_path($game), "/E" );
     robocopy( $log, win_path("../kc_translation_mod_candidate/repatch/PCSG00684"),
         win_path($game), "/E" );
+    io->dir( $OPT->vita3k_patch )->mkpath;
+    run_or_die( $log, "perl", "grow_dll_strings.pl", "--dll",
+        "$game/Media/Managed/Assembly-CSharp.dll",
+        "--patch-file", $OPT->vita3k_patch . "/PCSG00684_kc-vita-translation.txt" );
     return;
 }
 
