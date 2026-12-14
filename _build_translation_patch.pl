@@ -96,6 +96,7 @@ sub run {
         import_files_to_assets  => unityex_step(
             "import_files_to_assets", "kc_original_unpack_modded" => "kc_translation_mod_candidate"
         ),
+        move_transforms => local_step("move_transforms"),
     );
     unshift @steps,
       unpack_original_files => unityex_step( "unpack_original_files", undef, "kc_original_unpack" )

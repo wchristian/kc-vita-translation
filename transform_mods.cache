@@ -1,0 +1,19 @@
+{
+   # Local positions for move_transforms.pl, per asset file and per path ID of the element's
+   # GameObject.
+   #
+   # Fallback for the ship counters at the top left of the strategy map (StrategyTaskManager,
+   # UpperInfo), in case the ship icon (font_mod_icons/F380.txt) turns out to be a problem: put
+   # "Ships" into kc.po for level4_00076 and level4_00319, and use the moves below. The numbers are
+   # right-aligned at x 7 and 隻 is centered at 20.97 next to them; with the moves, "Ships" (34 px
+   # at font 16) starts 4 px after its number, and the At Sea number moves left to make room
+   # before the divider at x 35 of UpperMovingTanker.
+   #
+   # "level4" : {
+   #    # UpperNoMoveTanker: Label_seki
+   #    "340" : { "x" : 28 },
+   #    # UpperMovingTanker: UpperMovingTankerNum, Label_seki
+   #    "1352" : { "x" : -8 },
+   #    "1494" : { "x" : 13 },
+   # },
+}
