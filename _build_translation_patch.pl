@@ -1,38 +1,200 @@
 use 5.020;
 use strictures 2;
+use experimental qw( signatures postderef );
+use FindBin '$Bin';
+use Getopt::Long::Descriptive;
+use IO::All -binary;
+use IPC::Run3 'run3';
+use List::Util qw( pairs pairkeys sum0 );
+use POSIX qw( ceil strftime );
 
-$|++;
+=head1 NAME
+
+_build_translation_patch.pl - build the translation patch, and install it if asked
+
+=head1 SYNOPSIS
+
+    perl _build_translation_patch.pl [options] [-- translate_utf8_binary.pl options]
+
+      --remote-host HOST   run the UnityEX steps on this Windows machine over SSH
+      --remote-dir DIR     the build folder there, as that machine sees it
+      --remote-share DIR   the same folder as seen from here, through a network share
+      --ssh PATH           the ssh program (default: ssh)
+      --vita3k-ux0 DIR     install the build into Vita3K, whose ux0 folder this is
+      --vita DIR           copy the build onto a Vita, into the game's rePatch folder,
+                           for example E:/rePatch/PCSG00684
+      --help               show this
+
+It runs all build steps without asking anything, each with its own log in F<../build_logs/>,
+and stops at the first step that fails, showing the end of its log. It also prints an estimate
+of the time left, based on how long each step took in the build before.
+
+The result is in F<../kc_translation_mod_candidate/repatch/PCSG00684>. When
+F<../kc_original_unpack> doesn't exist yet, the build first unpacks the game into it, which
+takes several minutes.
+
+=head2 Running UnityEX on another machine
+
+The steps that unpack and import asset files run UnityEX, which opens a window for each asset
+file. To keep those windows off your desktop, they can run on another Windows machine over
+SSH instead. Its build folder (C<--remote-dir>, such as C<D:/kc-build>) must hold
+F<kc_original/> and F<unity_tools/> as the folder above this checkout does, and Perl with the
+modules from the F<cpanfile> must be on its PATH. The build mirrors each step's input and output
+through a network share of that folder (C<--remote-share>, such as C<//buildbox/D/kc-build>)
+with robocopy, and copies the step's script into a F<kc-vita-translation/> folder there.
+
+=head2 Installing into Vita3K
+
+Vita3K maps the game folder straight to F<ux0/app/PCSG00684> and ignores F<ux0/patch>, so
+C<--vita3k-ux0> copies the build over the game there. Before that, it copies the untouched files
+from F<../kc_original/repatch/PCSG00684> over it, which undoes the build installed before. To
+get the untouched game back, copy only those. Vita3K must not be running during the build.
+
+=cut
+
+sub timestamp;
+
+my ( $OPT, $LOGS );
+
 run();
 
-sub call {
-    my ($script) = @_;
-    system qq[perl $script] and exit;
-}
-
 sub run {
-    $|++;
-    say "you might want to run this to enable kanji: chcp 65001";
-    say "your terminal's font will need to support kanji too (e.g. MS Gothic, MS Mincho)\n";
+    ( $OPT, my $usage ) = describe_options(
+        "perl _build_translation_patch.pl %o",
+        [ "remote-host=s",  "run the UnityEX steps on this Windows machine over SSH" ],
+        [ "remote-dir=s",   "the build folder there, as that machine sees it" ],
+        [ "remote-share=s", "the same folder as seen from here, through a network share" ],
+        [ "ssh=s",          "the ssh program", { default => "ssh" } ],
+        [ "vita3k-ux0=s",   "install the build into Vita3K, whose ux0 folder this is" ],
+        [ "vita=s",         "copy the build onto a Vita, into the game's rePatch folder" ],
+        [ "help",           "show this", { shortcircuit => 1 } ],
+    );
+    print( $usage->text ), exit if $OPT->help;
+    die "--remote-host needs --remote-dir and --remote-share\n"
+      if $OPT->remote_host and not( $OPT->remote_dir and $OPT->remote_share );
+    assert_vita3k_closed() if $OPT->vita3k_ux0;
 
-    my @opt = @ARGV;
-    @ARGV = ();
-    call "translate_utf8_binary.pl @opt";
-    call "modify_fonts_and_inject.pl";
-    call "mod_textures.pl";
-    call "copy_unmodded_files.pl";
-    call "import_files_to_assets.pl";
-    try_copy();
+    chdir $Bin;
+    $LOGS = "../build_logs";
+    io->dir($LOGS)->mkpath;
+    my @steps = (
+        translate_utf8_binary   => local_step( "translate_utf8_binary", @ARGV ),
+        modify_fonts_and_inject => local_step("modify_fonts_and_inject"),
+        mod_textures            => local_step("mod_textures"),
+        copy_unmodded_files     => local_step("copy_unmodded_files"),
+        import_files_to_assets  => unityex_step(
+            "import_files_to_assets", "kc_original_unpack_modded" => "kc_translation_mod_candidate"
+        ),
+    );
+    unshift @steps,
+      unpack_original_files => unityex_step( "unpack_original_files", undef, "kc_original_unpack" )
+      if not -d "../kc_original_unpack";
+    push @steps, install_into_vita3k => \&install_into_vita3k                 if $OPT->vita3k_ux0;
+    push @steps, vita_copy           => local_step( "vita_copy", $OPT->vita ) if $OPT->vita;
 
-    say "all done";
+    my $start = time;
+    run_steps(@steps);
+    say timestamp(), " build done in ", minutes( time - $start );
     return;
 }
 
-sub try_copy {
-    print "WARNING: \7 This will delete all unknown files in ux0:/rePatch/PCSG00684/Media, backup if you have anything there.\nReady to copy? [y]";
-    my $in .= <>;    # i have no idea why i need to do this twice
-    $in .= <>;
-    $in =~ s/[\r\n]//g;
-    return if $in and $in !~ /^y/;
-    call "vita_copy.pl";
+sub assert_vita3k_closed {
+    run3 [ "tasklist", "/FI", "IMAGENAME eq Vita3K.exe", "/NH" ], \undef, \my $tasks;
+    die "Vita3K is running. Close it before installing the build into it.\n"
+      if $tasks =~ /Vita3K\.exe/i;
     return;
+}
+
+# Runs the steps, given as name => sub pairs, with a fresh log per step, and prints an estimate
+# of the time left, based on how long each step took in the build before.
+sub run_steps (@steps) {
+    my $timings_file = "$LOGS/timings.txt";
+    my %seconds      = map split(/\t/), -e $timings_file ? io($timings_file)->chomp->slurp : ();
+    my @left         = pairkeys @steps;
+    for my $step ( pairs @steps ) {
+        my ( $name, $action ) = $step->@*;
+        say timestamp(), " $name", estimate( map $seconds{$_}, @left );
+        my $log = "$LOGS/$name.log";
+        io($log)->print("");
+        my $start = time;
+        $action->($log);
+        $seconds{$name} = time - $start;
+        shift @left;
+        io($timings_file)->print( map "$_\t$seconds{$_}\n", sort keys %seconds );
+    }
+    return;
+}
+
+sub estimate (@seconds) {
+    return " (no time estimate before the first full build)" if grep !defined, @seconds;
+    my $total = sum0 @seconds;
+    return sprintf " (about %s left, done around %s)", minutes($total),
+      strftime( "%H:%M", localtime time + $total );
+}
+
+sub minutes ($seconds) { ceil( $seconds / 60 ) . " min" }
+
+sub timestamp { strftime "%H:%M:%S", localtime }
+
+sub unityex_step ( $script, $input, $output ) {
+    return local_step($script) if not $OPT->remote_host;
+    return sub ($log) {
+        robocopy( $log, win_path("../$input"), remote_path($input), "/MIR" ) if $input;
+        robocopy( $log, win_path("."), remote_path("kc-vita-translation"),
+            "$script.pl", "countdown.pm" );
+        my $dir = ( $OPT->remote_dir . "/kc-vita-translation" ) =~ tr{/}{\\}r;
+        run_or_die( $log, $OPT->ssh, "-o", "BatchMode=yes", $OPT->remote_host,
+            qq[cmd /c "cd /d $dir && perl $script.pl"] );
+        robocopy( $log, remote_path($output), win_path("../$output"), "/MIR" );
+        return;
+    };
+}
+
+sub local_step ( $script, @options ) {
+    sub ($log) { run_or_die( $log, "perl", "$script.pl", @options ) }
+}
+
+sub install_into_vita3k ($log) {
+    assert_vita3k_closed();
+    my $game = $OPT->vita3k_ux0 . "/app/PCSG00684";
+    die "$game doesn't exist. Install the game in Vita3K first.\n" if not -d $game;
+    robocopy( $log, win_path("../kc_original/repatch/PCSG00684"), win_path($game), "/E" );
+    robocopy( $log, win_path("../kc_translation_mod_candidate/repatch/PCSG00684"),
+        win_path($game), "/E" );
+    return;
+}
+
+sub win_path ($path) {
+    $path = io($path)->absolute->pathname;
+    $path = Cygwin::posix_to_win_path($path) if $^O eq "cygwin";
+    return $path =~ tr{/}{\\}r;
+}
+
+sub remote_path ($relative) { ( $OPT->remote_share . "/$relative" ) =~ tr{/}{\\}r }
+
+# robocopy's exit codes below 8 mean success: they say whether files were copied or deleted.
+sub robocopy ( $log, $from, $to, @options ) {
+    my $exit =
+      run_logged( $log, "robocopy", $from, $to, @options, qw( /R:2 /W:2 /MT:8 /NP /NFL /NDL ) );
+    die failure( $log, "robocopy from $from to $to failed with exit code $exit" ) if $exit >= 8;
+    return;
+}
+
+sub run_or_die ( $log, @command ) {
+    my $exit = run_logged( $log, @command );
+    die failure( $log, "'@command' failed with exit code $exit" ) if $exit;
+    return;
+}
+
+sub run_logged ( $log, @command ) {
+    die "can't open $log: $!" unless    #
+      open my $log_handle, ">>", $log;
+    run3 \@command, \undef, $log_handle, $log_handle;
+    return $? >> 8;
+}
+
+sub failure ( $log, $message ) {
+    my @lines = io($log)->slurp;
+    my $tail  = join "", @lines[ ( @lines > 20 ? -20 : -@lines ) .. -1 ];
+    return "\n$message. End of $log:\n\n$tail\n";
 }

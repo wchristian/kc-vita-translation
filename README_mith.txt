@@ -81,14 +81,18 @@ in the taskbar but not actually visible, click on that and hit esc once.
 
 The following stuff doesn't need to be done everytime, it's just preparation.
 
+- install Perl 5.20 or newer (Strawberry Perl or Cygwin's) and the modules from
+  the cpanfile: cpanm --installdeps .
+  (Imager needs FreeType for Imager::Font::FT2.)
+- install Python 3, so that it runs as "python", and FontForge, which the build
+  finds through the FONTFORGE environment variable, PATH or its default install
+  folders
 - put unityex in ../unity_tools
 - put the decrypted game in ../kc_original/repatch/PCSG00684
   - decrypt on console: https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-vitashell-decryption-on-console
   - decrypt on pc: https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-psvpfstools-decryption-on-pc
-- # perl unpack_original_files.pl
-- note that this deletes many files in kc_original_unpack that aren't needed now
-  and slow things down
-- OPTIONAL (only necessary if you need or want to inspect the source code)
+- OPTIONAL (only necessary if you need or want to inspect the source code), after
+  the first build, which creates ../kc_original_unpack:
   open ../kc_original\Media\Managed\Assembly-CSharp.dll in JetBrains dotPeek
   - right-click Assembly-CSharp, export to project (might need two clicks (???))
   - ..\kc_original_unpack\Media\Managed\
@@ -102,8 +106,21 @@ The following stuff doesn't need to be done everytime, it's just preparation.
   builder will pick them up on its own
 
 - # perl _build_translation_patch.pl
+  - "perl _build_translation_patch.pl --help" lists its options, and its POD
+    has the details. It runs without asking anything, writes a log per step
+    into ../build_logs, and stops at the first step that fails.
+  - --vita3k-ux0 installs the result into the Vita3K emulator, and --vita copies
+    it onto a Vita, for example --vita E:/rePatch/PCSG00684. Users reported that
+    rePatch 3.0 works, while 2.71 froze at the loading screen.
+  - UnityEX opens a window for each asset file it unpacks or imports. To keep
+    those off your desktop, the --remote-* options run these steps on another
+    Windows machine over SSH.
 
 This script then will do all of this:
+
+If ../kc_original_unpack doesn't exist yet, it first unpacks the game's asset
+files there. This deletes many files in kc_original_unpack that aren't needed
+and would slow things down.
 
 It attempts to replace strings in unpacked binary files from the units asset
 files.
@@ -131,8 +148,9 @@ rebuilt.)
 Then it injects the fonts and other asset files from the directory
 kc_original_unpack_modded into asset files in kc_translation_mod_candidate.
 
-And lastly it copies everything onto the vita mounted at E: and warns about
-extraneous files there.
+And lastly, if asked to, it installs the result into Vita3K, or copies it onto a
+Vita, where it deletes files in the game's Media folder that the build didn't
+produce.
 
 =head1 BUILDING A PATCH UPDATER
 
