@@ -4,8 +4,7 @@ use IO::All -binary;
 use List::Util qw' sum uniq min max ';
 use Encode qw' decode encode ';
 use JSON::MaybeXS qw' decode_json encode_json ';
-use Tk;
-use Tk::Font;
+use Imager;
 use utf8;
 use Array::Split 'split_into';
 use Getopt::Long::Descriptive;
@@ -899,15 +898,16 @@ sub run {
     };
 
     say "prepping translation size measurement";
-    my ( $mw, $font_name ) = ( MainWindow->new, "Ume P Gothic S4" );
-    my $font = $mw->fontCreate( "test", -family => $font_name, -size => 18 );
-    my %what = $font->actual;
-    die "didn't create right font, but: $what{-family}" if $what{-family} ne $font_name;
+    my $font = Imager::Font->new( file => "fonts/ume-pgs4.ttf", type => "ft2", size => 24 )
+      or die Imager->errstr;
+    # Measure without hinting, because FreeType rejects the hinting bytecode of the Ume fonts
+    # ("invalid opcode") and then returns no bounding box at all.
+    $font->hinting( hints => 0 );
 
     say "measuring translation sizes";
     my $measure_cache_file = "measures.cache";
     my %measure_cache      = load_cache $measure_cache_file;
-    my $measure            = sub { $measure_cache{ $_[0] } //= $font->measure( $_[0] ) };
+    my $measure            = sub { $measure_cache{ $_[0] } //= $font->bounding_box( string => $_[0] )->advance_width };
     my $ctd                = countdown->new( total => scalar @tr_keys );
     for my $jp (@tr_keys) {
         for my $ctxt ( keys $tr{$jp}{ctxt_tr}->%* ) {
