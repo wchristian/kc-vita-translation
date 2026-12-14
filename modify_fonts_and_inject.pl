@@ -3,6 +3,7 @@ use strictures 2;
 use IO::All -binary;
 use Capture::Tiny 'capture';
 use Digest::SHA1 'sha1_hex';
+use File::Which 'which';
 
 run();
 
@@ -83,7 +84,9 @@ sub mod_font {
 }
 
 sub run {
-    my $ff        = "C:/Program Files (x86)/FontForgeBuilds/bin/fontforge.exe";
+    my ($ff) = grep +( defined and -e ), $ENV{FONTFORGE}, which("fontforge"),
+      map "C:/Program Files$_/FontForgeBuilds/bin/fontforge.exe", "", " (x86)";
+    die "FontForge not found, set FONTFORGE to the path of its fontforge.exe\n" if not $ff;
     my $t_body    = "Media/Unity_Assets_Files";
     my $t_root    = "../kc_original_unpack_modded/repatch/PCSG00684/$t_body";
     my $font_root = "../kc_original_unpack/repatch/PCSG00684/$t_body";
