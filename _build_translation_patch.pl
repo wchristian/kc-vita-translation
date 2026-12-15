@@ -31,7 +31,8 @@ and stops at the first step that fails, showing the end of its log. It also prin
 of the time left, based on how long each step took in the build before.
 
 The result is in F<../kc_translation_mod_candidate/repatch/PCSG00684>. F<report_label_overflow>
-lists the translated UI labels whose text doesn't fit them in the game. When
+lists the translated UI labels whose text doesn't fit them in the game, and the build ends with
+its summary line. When
 F<../kc_original_unpack> doesn't exist yet, the build first unpacks the game into it, which
 takes several minutes.
 
@@ -106,6 +107,7 @@ sub run {
 
     my $start = time;
     run_steps(@steps);
+    print timestamp(), " ", io("$LOGS/report_label_overflow.log")->all;
     say timestamp(), " build done in ", minutes( time - $start );
     return;
 }
