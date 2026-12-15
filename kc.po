@@ -44123,6 +44123,7 @@ msgstr " Flagship"
 # Claude 2026-12-14: added a leading space, because the strategy map's fleet info joins it to
 # the fleet name (StrategyBottomInfo)
 # (was "Flagship\n")
+# Claude 2026-12-15: seen in Vita3K, strategy map (Mithaldu's screenshot of 2026-12-14)
 msgctxt "Assembly-CSharp.dll|4571525"
 msgid "旗艦\n"
 msgstr " Flagship\n"
@@ -69878,6 +69879,7 @@ msgstr "Ships"
 # Claude 2026-12-15: U+F380, an icon of three ships (font_mod_icons/F380.txt), because "Ships"
 # doesn't fit the 16 px box of 隻 next to the number; transform_mods.cache has a fallback with text
 # (was " Ships")
+# Claude 2026-12-15: seen in Vita3K, strategy map
 msgctxt "level4_00076.-15|-1"
 msgid "隻"
 msgstr ""
@@ -69891,6 +69893,7 @@ msgstr "    Ships"
 # Claude 2026-12-15: U+F380, an icon of three ships (font_mod_icons/F380.txt), because "Ships"
 # doesn't fit the 16 px box of 隻 next to the number; transform_mods.cache has a fallback with text
 # (was " Ships")
+# Claude 2026-12-15: seen in Vita3K, strategy map
 msgctxt "level4_00319.-15|-1"
 msgid "隻"
 msgstr ""
