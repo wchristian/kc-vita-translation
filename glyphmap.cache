@@ -51,6 +51,9 @@
       " Ships" : {
          " |$Ships" : 1
       },
+      " Transport Ship(s)" : {
+         " |$Transport| |$Ship|(s)" : 1
+      },
       " Year" : {
          " |$Year" : 1
       },

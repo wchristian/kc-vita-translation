@@ -65519,9 +65519,13 @@ msgid "輸送船が不足しています"
 msgstr ""
 
 # を is not translated | Arsenal.ArsenalTankerDialog
+# Claude 2026-12-15: the arsenal's dialog joins it, the count and 隻入手しました, so the two
+# halves now read "Got 3 Transport Ship(s)"; the count can be 1, and the Vita patch's glyphs
+# leave no room for more
+# (was "Transport Ship")
 msgctxt "Assembly-CSharp.dll|4516784"
 msgid "輸送船を"
-msgstr "Transport Ship"
+msgstr "Got "
 
 msgctxt "███ generic translation ███"
 msgid "輸送船を1隻入手しました"
@@ -69911,9 +69915,11 @@ msgid "隻"
 msgstr " Ships"
 
 # 隻 is a counter for ships. this could be very different, | Arsenal.ArsenalTankerDialog
+# Claude 2026-12-15: second half of "Got 3 Transport Ship(s)", see 輸送船を
+# (was "Ships Acquired")
 msgctxt "Assembly-CSharp.dll|4516794"
 msgid "隻入手しました"
-msgstr "Ships Acquired"
+msgstr " Transport Ship(s)"
 
 # light carrier
 msgctxt "███ generic translation ███"
