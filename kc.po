@@ -12076,6 +12076,7 @@ msgstr "----------"
 # Claude 2026-12-14: added a leading space, because the strategy map's date joins it to the
 # year (StrategyUpperInfo.UpdateDayLabel)
 # (was "Year")
+# Claude 2026-12-15: seen in Vita3K, strategy map ("0 Year Dec 8日")
 msgctxt "Assembly-CSharp.dll|4571813"
 msgid "の年"
 msgstr " Year"
@@ -12083,6 +12084,8 @@ msgstr " Year"
 # Claude 2026-12-15: added a leading space, because the strategy map's day change animation
 # joins it to the year (DayAnimation.StartDayAnimation)
 # (was "Year ")
+# Claude 2026-12-15: seen in Vita3K, strategy map's day change animation after Turn End
+#   ("0 Year Dec 9日")
 msgctxt "Assembly-CSharp.dll|4571819"
 msgid "の年 "
 msgstr " Year "
@@ -65524,6 +65527,8 @@ msgstr ""
 # halves now read "Got 3 Transport Ship(s)"; the count can be 1, and the Vita patch's glyphs
 # leave no room for more
 # (was "Transport Ship")
+# Claude 2026-12-15: seen in Vita3K, arsenal after a transport construction ("Got 1 Transport
+#   Ship(s)")
 msgctxt "Assembly-CSharp.dll|4516784"
 msgid "輸送船を"
 msgstr "Got "
@@ -69920,6 +69925,8 @@ msgstr " Ships"
 # 隻 is a counter for ships. this could be very different, | Arsenal.ArsenalTankerDialog
 # Claude 2026-12-15: second half of "Got 3 Transport Ship(s)", see 輸送船を
 # (was "Ships Acquired")
+# Claude 2026-12-15: seen in Vita3K, arsenal after a transport construction ("Got 1 Transport
+#   Ship(s)")
 msgctxt "Assembly-CSharp.dll|4516794"
 msgid "隻入手しました"
 msgstr " Transport Ship(s)"
