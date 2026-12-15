@@ -68,6 +68,12 @@ Sadly due to the strings being in UTF16 and binary modding not allowing changes
 to the byte length, it's necessary to mod the fonts in order to show more
 characters per byte than usually possible.
 
+Each string of the dll is shown by every place in the code that uses the same
+text, and the code often joins strings with numbers or names, so a translation
+that fits one screen can break another. Before changing the translation of a
+dll string, run find_dll_string_uses.pl, which lists the places in decompiled
+source that use it; its POD says which decompiles to give it.
+
 A-OTF-ShinGoPro-Regular.ttf in assets 2, used for quest name texts, ship greetings, ...
 A-OTF-UDShinGoPro-Regular.ttf in assets 3, used for the popup button guide at the bottom, ...
 (there's more fonts)
