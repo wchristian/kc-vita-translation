@@ -12080,13 +12080,19 @@ msgctxt "Assembly-CSharp.dll|4571813"
 msgid "の年"
 msgstr " Year"
 
+# Claude 2026-12-15: added a leading space, because the strategy map's day change animation
+# joins it to the year (DayAnimation.StartDayAnimation)
+# (was "Year ")
 msgctxt "Assembly-CSharp.dll|4571819"
 msgid "の年 "
-msgstr "Year "
+msgstr " Year "
 
+# Claude 2026-12-15: added a leading space, because the expedition screen's header joins it to
+# the year (UIMissionHeader.Refresh)
+# (was "Year　")
 msgctxt "Assembly-CSharp.dll|4609037"
 msgid "の年　"
-msgstr "Year　"
+msgstr " Year　"
 
 # literal 'No Sortie Is.'
 msgctxt "███ generic translation ███"
