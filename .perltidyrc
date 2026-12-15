@@ -1,0 +1,10 @@
+--indent-columns=4
+--maximum-line-length=100
+--noblanks-before-comments
+--blank-lines-before-packages=0
+--converge
+--backup-and-modify-in-place
+--backup-file-extension='/'
+--paren-tightness=1
+--preserve-line-endings
+--valign-exclusion-list='q'
