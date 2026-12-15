@@ -8,16 +8,16 @@ use utf8;
 use lib ".";
 use IO::All;
 use JSON::MaybeXS;
-use List::Util qw( first max min pairs );
+use List::Util qw( first max min pairs sum0 );
 use Encode qw( decode );
 use Imager;
-use Imager::Font::Wrap;
 use label;
 
 # All 7 fonts of the game are replaced with the same one, made from fonts/ume-pgs4.ttf. Measure in
 # that one rather than in fonts/ume-pgs4.ttf, because it also has the icons of font_mod_icons/.
 my $FONT = "../kc_original_unpack_modded/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets3"
   . "/A-OTF-UDShinGoPro-Regular.ttf";
+my %ADVANCE;
 
 run();
 
@@ -98,66 +98,104 @@ sub judge_resize_height ( $font, $label, $ja, $en ) {
       sprintf( "grows to %d lines instead of %d", $en_lines, $ja_lines );
 }
 
-# NGUI shrinks a label's font size step by step until its text fits the box without breaking a
-# word that isn't Japanese, so this returns the size that NGUI ends up with.
+# The rules below follow UILabel.ProcessText and NGUIText in the game's Assembly-CSharp.dll.
+
+# NGUI shrinks a label's font size two steps at a time until its text fits the box without breaking
+# a word, and keeps the smallest size it tried if nothing fits.
 sub shrunk_size ( $font, $label, $text ) {
-    return ( first { fits( $font, $label, $text, $_ ) } reverse 1 .. $label->font_size ) // 1;
+    my @sizes = grep +( ( $label->font_size - $_ ) % 2 == 0 ), reverse 1 .. $label->font_size;
+    return ( first { fits( $font, $label, $text, $_ ) } @sizes ) // $sizes[-1];
 }
 
 sub fits ( $font, $label, $text, $size ) {
-    return (  line_count( $font, $label, $text, $size ) <= max_lines( $label, $size )
-          and longest_word( $font, $label, $text, $size ) <= $label->width );
+    my ( $lines, $unbroken ) = wrap( $font, $label, $text, $size );
+    return ( $unbroken and $lines <= max_lines( $label, $size ) );
 }
 
 # NGUI fits as many lines as the box's height holds, and no more than max_line_count, if set.
 sub max_lines ( $label, $size ) {
-    my $fitting = int( $label->height / ( $size + $label->spacing_y ) + 0.01 );
+    my $fitting = int( $label->height / drawn( $label, $size )->{line_height} + 0.01 );
     return $label->max_line_count ? min( $label->max_line_count, $fitting ) : $fitting;
 }
 
-sub line_count ( $font, $label, $text, $size ) {
-    my ( $visible, $width ) = ( visible_text( $label, $text ), $label->width );
-    return narrow_line_count( $font, $visible, $size, $width ) if 2 * $size >= $width;
-    my @box = Imager::Font::Wrap->wrap_text(
-        font   => $font,
-        size   => $size,
-        width  => $width,
-        string => $visible,
-    );
-    die sprintf "can't wrap '%s' at size %d into %d px: %s\n", $text, $size, $width, Imager->errstr
-      if not @box;
-    my $line_height = $font->bounding_box( string => "M", size => $size )->font_height;
-    return sprintf "%.0f", $box[3] / $line_height;
+# Labels that keep crisp when shrunk render the font at the size they shrink to. The others render
+# it at their full size and scale the letters and the spacing down.
+sub drawn ( $label, $size ) {
+    my $render_size = $label->keep_crisp_when_shrunk ? $size : $label->font_size;
+    my $scale       = $size / $render_size;
+    return {
+        render_size => $render_size,
+        scale       => $scale,
+        spacing_x   => $label->spacing_x * $scale,
+        line_height => ( $render_size + $label->spacing_y ) * $scale,
+    };
 }
 
-# Imager::Font::Wrap refuses boxes narrower than two em, so this counts the lines in those by
-# starting a new line at each character that doesn't fit, as there's no room for whole words.
-sub narrow_line_count ( $font, $text, $size, $width ) {
-    my $lines = 0;
-    for my $paragraph ( split /\n/, $text ) {
-        my $line = "";
-        $lines++;
-        for my $char ( split //, $paragraph ) {
-            $line .= $char;
-            next if length $line == 1 or width_of( $font, $line, $size ) <= $width;
+sub line_count ( $font, $label, $text, $size ) { ( wrap( $font, $label, $text, $size ) )[0] }
+
+# NGUIText.WrapText without a line limit: returns how many lines the text takes in the label's
+# width, and whether it got there without breaking a word. NGUI starts a new line at the last
+# space that fits, but from the first character above U+2FFF on, such as Japanese or an icon, at
+# any character, and it breaks a word that is too long for a line where the line ends.
+sub wrap ( $font, $label, $text, $size ) {
+    my $drawn = drawn( $label, $size );
+    my @chars = split //, visible_text( $label, $text );
+    my ( $width, $lines, $unbroken, $breaks_anywhere ) = ( $label->width, 1, 1, 0 );
+    my ( $room, $word_start, $can_wrap ) = ( $width, 0, 0 );
+    for ( my $i = 0 ; $i < @chars ; $i++ ) {
+        my $char = $chars[$i];
+        $breaks_anywhere = 1 if ord $char > 0x2FFF;
+        if ( $char eq "\n" ) {
+            ( $room, $word_start, $can_wrap ) = ( $width, $i + 1, 0 );
             $lines++;
-            $line = $char;
+            next;
         }
+        next unless    #
+          my $glyph = glyph_width( $font, $drawn, $char );
+        my $advance = $drawn->{spacing_x} + $glyph;
+        $room -= $advance;
+        if ( is_space($char) and not $breaks_anywhere and $word_start < $i ) {
+            ( $word_start, $can_wrap ) = ( $i + 1, 1 );
+        }
+        next if sprintf( "%.0f", $room ) >= 0;
+        $lines++;
+        if ($can_wrap) {
+            # Go back to the start of the word that didn't fit, to lay it out on the new line.
+            ( $room, $can_wrap, $i ) = ( $width, 0, $word_start - 1 );
+            next;
+        }
+        $unbroken = 0 if not is_space($char) and not $breaks_anywhere;
+        ( $word_start, $room ) = is_space($char) ? ( $i + 1, $width ) : ( $i, $width - $advance );
     }
-    return $lines;
+    return $lines, $unbroken;
 }
 
-sub width_of ( $font, $text, $size )    #
-{ $font->bounding_box( string => $text, size => $size )->advance_width }
+# Unity gives a glyph's advance in whole pixels at the size it renders the font, and NGUI skips
+# characters that the font doesn't have.
+sub glyph_width ( $font, $drawn, $char ) {
+    my $size = $drawn->{render_size};
+    $ADVANCE{"$size $char"} //= advance( $font, $size, $char );
+    return $ADVANCE{"$size $char"} * $drawn->{scale};
+}
 
+sub advance ( $font, $size, $char ) {
+    my ($exists) = $font->has_chars( string => $char );
+    return 0 if not $exists;
+    return sprintf "%.0f", $font->bounding_box( string => $char, size => $size )->advance_width;
+}
+
+sub is_space ($char) { $char =~ /[\x{20}\x{2009}\x{200A}\x{200B}]/ }
+
+# NGUIText.CalculatePrintedSize, for a label that grows freely: the widest line, with the spacing
+# after each letter.
 sub widest_line ( $font, $label, $text, $size ) {
-    return max map width_of( $font, $_, $size ), split /\n/, visible_text( $label, $text );
+    my $drawn = drawn( $label, $size );
+    return max 0, map line_width( $font, $drawn, $_ ), split /\n/, visible_text( $label, $text );
 }
 
-# NGUI breaks lines between any two Japanese characters, but other words only at spaces.
-sub longest_word ( $font, $label, $text, $size ) {
-    return max 0, map width_of( $font, $_, $size ),
-      visible_text( $label, $text ) =~ /[^\s\x{3000}-\x{FFFF}]+/g;
+sub line_width ( $font, $drawn, $line ) {
+    return sum0 map $_ + $drawn->{spacing_x}, grep $_, map glyph_width( $font, $drawn, $_ ),
+      split //, $line;
 }
 
 # Labels with encoding on hide NGUI's markup, such as colors ([ff0000] ... [-]) and bold ([b]).
@@ -186,10 +224,10 @@ sub report_header ($placeholders) {
 Translated UI labels whose text doesn't fit them, written by report_label_overflow.pl.
 
 Widths are in pixels at the label's font size, measured in the font that the patch gives the
-game, made from fonts/ume-pgs4.ttf. Spacing between letters is not counted. Icons from
-font_mod_icons/ are shown as <U+F380> and the like. Each label is named by its msgctxt in kc.po,
-where a translation for only that label can replace the generic one. Labels with the same text
-and box in several scenes are listed together.
+game, made from fonts/ume-pgs4.ttf, and lines are broken and fonts shrunk by the rules of the
+game's own NGUI code. Icons from font_mod_icons/ are shown as <U+F380> and the like. Each label is
+named by its msgctxt in kc.po, where a translation for only that label can replace the generic
+one. Labels with the same text and box in several scenes are listed together.
 
 $placeholders labels are left out, because their Japanese text is a placeholder that repeats a word,
 such as 装備名装備名装備名. The game replaces their text while it runs, and so it probably does
