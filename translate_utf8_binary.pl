@@ -47,6 +47,10 @@ my $label_prop_file     = "labelprops.cache";
 my $label_properties;
 my $label_prop_mods;
 my $label_prop_mods_file = "labelprop_mods.cache";
+# The label settings that labelprop_mods.cache can change, to make a translation fit its label.
+# overflow is what happens to text that is too long: 0 shrinks it, 1 cuts it off, 2 grows the
+# label, 3 grows only its height.
+my @modifiable_label_props = qw( width height font_size font_style alignment overflow max_line_count spacing_x spacing_y );
 # The full translations of the UTF-16 strings in Assembly-CSharp.dll, by file offset, before
 # tr_in_enc squeezes them into the byte length of the Japanese, for grow_dll_strings.pl.
 my $dll_strings_file = "dll_strings.cache";
@@ -441,16 +445,8 @@ sub value_pairs_for_type {
     my ( $type, $file ) = @_;
     my $obj = $file->{obj} ||= $type->new( $file->{file} );
     if ( $type eq "label" ) {
-        my @props = qw( width height font_size font_style text shrink_to_fit multi_line );
-        $label_properties->{ $file->{file} } ||= { map +( $_, $_ eq "text" ? decode "UTF-8", $obj->$_ : $obj->$_ ), @props };
-        if ( $label_prop_mods->{ $file->{file} } ) {
-            for my $prop (@props) {
-                next unless    #
-                  my $val = $label_prop_mods->{ $file->{file} }{$prop};
-                $obj->${ \"Set$prop" }($val);
-                store_file_as_modded $file, 1, $file->{obj}->dump;
-            }
-        }
+        $label_properties->{ $file->{file} } ||= { map +( $_, $_ eq "text" ? decode "UTF-8", $obj->$_ : $obj->$_ ), "text", @modifiable_label_props };
+        modify_label( $file, $obj, $label_prop_mods->{ $file->{file} } ) if $label_prop_mods->{ $file->{file} };
     }
     return
         $type eq "motionlist" ? map [ name => $_ ], $obj->field_children("motionship")
@@ -459,6 +455,18 @@ sub value_pairs_for_type {
       : $type eq "presetdeck" ? map [ $_, $obj ], map presetdeck_meths( $_, $obj ), 1 .. $obj->obj_count
       : $type eq "label" ? [ text => $obj ]
       :                    die "unknown type $type";
+}
+
+# Applies a label's changes from labelprop_mods.cache. A value of 0 is applied too, because some
+# settings use it, such as overflow 0 (shrink).
+sub modify_label {
+    my ( $file, $obj, $mods ) = @_;
+    my %modifiable = map +( $_ => 1 ), @modifiable_label_props;
+    my @unknown    = grep !$modifiable{$_}, sort keys $mods->%*;
+    die "labelprop_mods.cache: unknown setting @unknown for $file->{file}. Known settings: @modifiable_label_props\n" if @unknown;
+    $obj->${ \"Set$_" }( $mods->{$_} ) for grep defined $mods->{$_}, sort keys $mods->%*;
+    store_file_as_modded $file, 1, $obj->dump;
+    return;
 }
 
 sub handle_file_as_type {
