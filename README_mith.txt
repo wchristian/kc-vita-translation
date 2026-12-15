@@ -140,12 +140,6 @@ file until it stops complaining. Tuples can probably be very long. The
 translation will be padded if more bytes are necessary. However shorter tuples
 might be useful for reusing things. (Then again we have 5000 glyphs available.)
 
-Then it writes report_label_overflow, which lists the translated UI labels whose
-text doesn't fit them in the game: text that is cut off, shrunk to a smaller
-font than the Japanese text, or makes its label grow past the Japanese text's
-size. It measures in the font that the patch gives the game, and judges each
-label by what the game does with its text when it is too long.
-
 Then it sets up the fonts to prepare them for injecting character tuples:
 
 - Directories are created with copies of the fonts that contain 5000+
@@ -158,6 +152,12 @@ Then it sets up the fonts to prepare them for injecting character tuples:
 (The script caches font directories in ../fonts to speed things up. If you
 suspect something went wrong, deleting either of them will cause them to be
 rebuilt.)
+
+Then it writes report_label_overflow, which lists the translated UI labels whose
+text doesn't fit them in the game: text that is cut off, shrunk to a smaller
+font than the Japanese text, or makes its label grow past the Japanese text's
+size. It measures in the font that the patch gives the game, icons included,
+and judges each label by what the game does with its text when it is too long.
 
 Then it injects the fonts and other asset files from the directory
 kc_original_unpack_modded into asset files in kc_translation_mod_candidate, and

@@ -1,6 +1,7 @@
 # Reports the translated UI labels whose text doesn't fit them in the game, into
 # report_label_overflow. Run it after translate_utf8_binary.pl, which writes the translated labels
-# into ../kc_original_unpack_modded and lists all labels in labelprops.cache.
+# into ../kc_original_unpack_modded and lists all labels in labelprops.cache, and after
+# modify_fonts_and_inject.pl, which puts the font that the patch gives the game there.
 use strictures 2;
 use experimental qw( signatures postderef );
 use utf8;
@@ -13,12 +14,18 @@ use Imager;
 use Imager::Font::Wrap;
 use label;
 
+# All 7 fonts of the game are replaced with the same one, made from fonts/ume-pgs4.ttf. Measure in
+# that one rather than in fonts/ume-pgs4.ttf, because it also has the icons of font_mod_icons/.
+my $FONT = "../kc_original_unpack_modded/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets3"
+  . "/A-OTF-UDShinGoPro-Regular.ttf";
+
 run();
 
 sub run {
     binmode $_, ":encoding(UTF-8)" for *STDOUT, *STDERR;
+    die "$FONT doesn't exist, run modify_fonts_and_inject.pl first\n" if not -e $FONT;
     die Imager->errstr unless    #
-      my $font = Imager::Font->new( file => "fonts/ume-pgs4.ttf", type => "ft2" );
+      my $font = Imager::Font->new( file => $FONT, type => "ft2" );
     # Measure without hinting, because FreeType rejects the hinting bytecode of the Ume fonts.
     $font->hinting( hints => 0 );
     my @translated   = translated_labels();
@@ -178,10 +185,11 @@ sub report_header ($placeholders) {
     return <<"END";
 Translated UI labels whose text doesn't fit them, written by report_label_overflow.pl.
 
-Widths are in pixels at the label's font size, measured in fonts/ume-pgs4.ttf, the font that the
-patch gives the game. Spacing between letters is not counted. Each label is named by its msgctxt
-in kc.po, where a translation for only that label can replace the generic one. Labels with the
-same text and box in several scenes are listed together.
+Widths are in pixels at the label's font size, measured in the font that the patch gives the
+game, made from fonts/ume-pgs4.ttf. Spacing between letters is not counted. Icons from
+font_mod_icons/ are shown as <U+F380> and the like. Each label is named by its msgctxt in kc.po,
+where a translation for only that label can replace the generic one. Labels with the same text
+and box in several scenes are listed together.
 
 $placeholders labels are left out, because their Japanese text is a placeholder that repeats a word,
 such as 装備名装備名装備名. The game replaces their text while it runs, and so it probably does
@@ -208,11 +216,14 @@ sub finding_key ($finding) {
 
 sub report_group (@same) {
     my ( $finding, $label ) = ( $same[0], $same[0]{label} );
-    my %shown = map +( $_ => $finding->{$_} =~ s/\n/\\n/gr ), qw( ja en );
+    my %shown = map +( $_ => shown_text( $finding->{$_} ) ), qw( ja en );
     return sprintf "%s: %s, box %d x %d, font %d\n  ja: %s\n  en: %s\n",
       join( ", ", map label_ctxt($_), @same ), $finding->{what},
       ( map $label->$_, qw( width height font_size ) ), @shown{qw( ja en )};
 }
+
+# Icons sit in the Private Use Area, whose characters show as nothing or a box in an editor.
+sub shown_text ($text) { $text =~ s/\n/\\n/gr =~ s/(\p{Co})/sprintf "<U+%04X>", ord $1/ger }
 
 # The msgctxt that translate_utf8_binary.pl gives a label in kc.po.
 sub label_ctxt ($finding) { ( $finding->{file} =~ m@([^/]+)$@ )[0] . "|-1" }

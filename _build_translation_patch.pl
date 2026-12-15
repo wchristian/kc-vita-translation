@@ -91,8 +91,8 @@ sub run {
     io->dir($LOGS)->mkpath;
     my @steps = (
         translate_utf8_binary   => local_step( "translate_utf8_binary", @ARGV ),
-        report_label_overflow   => local_step("report_label_overflow"),
         modify_fonts_and_inject => local_step("modify_fonts_and_inject"),
+        report_label_overflow   => local_step("report_label_overflow"),
         mod_textures            => local_step("mod_textures"),
         copy_unmodded_files     => local_step("copy_unmodded_files"),
         import_files_to_assets  => unityex_step(
