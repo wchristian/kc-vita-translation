@@ -5,7 +5,7 @@ use FindBin '$Bin';
 use Getopt::Long::Descriptive;
 use IO::All -binary;
 use IPC::Run3 'run3';
-use List::Util qw( pairs pairkeys sum0 );
+use List::Util qw( max pairs pairkeys sum0 );
 use POSIX qw( ceil strftime );
 
 =head1 NAME
@@ -28,7 +28,8 @@ _build_translation_patch.pl - build the translation patch, and install it if ask
 
 It runs all build steps without asking anything, each with its own log in F<../build_logs/>,
 and stops at the first step that fails, showing the end of its log. It also prints an estimate
-of the time left, based on how long each step took in the build before.
+of the time left, based on how long each step took in the build before, and on the longest each
+step has taken, because the font and texture steps skip their work when nothing changed.
 
 The result is in F<../kc_translation_mod_candidate/repatch/PCSG00684>. F<report_label_overflow>
 lists the translated UI labels whose text doesn't fit them in the game, and the build ends with
@@ -120,31 +121,49 @@ sub assert_vita3k_closed {
 }
 
 # Runs the steps, given as name => sub pairs, with a fresh log per step, and prints an estimate
-# of the time left, based on how long each step took in the build before.
+# of the time left. timings.txt keeps the last and the longest duration of each step, because
+# the font and texture steps skip their work when their input hasn't changed, so a build that
+# has to redo it takes longer than the one before.
 sub run_steps (@steps) {
     my $timings_file = "$LOGS/timings.txt";
-    my %seconds      = map split(/\t/), -e $timings_file ? io($timings_file)->chomp->slurp : ();
+    my %timings      = map timing($_), -e $timings_file ? io($timings_file)->chomp->slurp : ();
     my @left         = pairkeys @steps;
     for my $step ( pairs @steps ) {
         my ( $name, $action ) = $step->@*;
-        say timestamp(), " $name", estimate( map $seconds{$_}, @left );
+        say timestamp(), " $name", estimate( map $timings{$_}, @left );
         my $log = "$LOGS/$name.log";
         io($log)->print("");
         my $start = time;
         $action->($log);
-        $seconds{$name} = time - $start;
+        my $seconds = time - $start;
+        $timings{$name} = [ $seconds, max $seconds, ( $timings{$name} // [] )->[-1] // 0 ];
         shift @left;
-        io($timings_file)->print( map "$_\t$seconds{$_}\n", sort keys %seconds );
+        io($timings_file)->print( timings_text(%timings) );
     }
     return;
 }
 
-sub estimate (@seconds) {
-    return " (no time estimate before the first full build)" if grep !defined, @seconds;
-    my $total = sum0 @seconds;
-    return sprintf " (about %s left, done around %s)", minutes($total),
-      strftime( "%H:%M", localtime time + $total );
+# A line of timings.txt: the step's name, how long it took last time, and the longest it took.
+sub timing ($line) {
+    my ( $name, @seconds ) = split /\t/, $line;
+    return $name => \@seconds;
 }
+
+sub estimate (@timings) {
+    return " (no time estimate before the first full build)" if grep !defined, @timings;
+    my $last    = sum0 map $_->[0], @timings;
+    my $longest = sum0 map $_->[1] // $_->[0], @timings;
+    my $text    = sprintf "about %s left, done around %s", minutes($last), clock($last);
+    $text .= sprintf "; up to %s, around %s, if fonts or textures have to be rebuilt",
+      minutes($longest), clock($longest)
+      if minutes($longest) ne minutes($last);
+    return " ($text)";
+}
+
+sub clock ($seconds) { strftime "%H:%M", localtime time + $seconds }
+
+sub timings_text (%timings)    #
+{ join "", map join( "\t", $_, $timings{$_}->@* ) . "\n", sort keys %timings }
 
 sub minutes ($seconds) { ceil( $seconds / 60 ) . " min" }
 
