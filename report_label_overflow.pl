@@ -192,9 +192,13 @@ END
 sub report_kind ( $heading, @findings ) {
     my %same;
     push $same{ finding_key($_) }->@*, $_ for @findings;
-    my @worst_first = sort { $b->[0]{score} <=> $a->[0]{score} } values %same;
+    # Sort groups with equal scores by name, because they come from a hash, so that the report only
+    # changes where the findings do.
+    my @worst_first =
+      sort { $b->[0]{score} <=> $a->[0]{score} or label_ctxt( $a->[0] ) cmp label_ctxt( $b->[0] ) }
+      map [ sort { label_ctxt($a) cmp label_ctxt($b) } $_->@* ], values %same;
     return join "\n", sprintf( "== %s: %d ==\n", $heading, scalar @findings ),
-      map report_group( sort { label_ctxt($a) cmp label_ctxt($b) } $_->@* ), @worst_first;
+      map report_group( $_->@* ), @worst_first;
 }
 
 sub finding_key ($finding) {
