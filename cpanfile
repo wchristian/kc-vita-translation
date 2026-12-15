@@ -18,3 +18,7 @@ requires 'Parse::Binary';
 requires 'XML::LibXML';
 requires 'experimental';
 requires 'strictures', '2';
+
+on test => sub {
+    requires 'Test2::V0';
+};
