@@ -2,7 +2,9 @@
 # -*- coding: utf-8 -*-
 
 from font_manipulator import *
+import glob
 import itertools
+import os
 import sys
 
 start_unicode = "0xE000"
@@ -19,6 +21,10 @@ for pair in pairs:
     name = "uni%X" % unicode_point_int
     M20._ersetzen_durch_Kompositglyph(name, list(pair))
     unicode_point_int = unicode_point_int + 1
+
+for icon in sorted(glob.glob('font_mod_icons/*.txt')):
+    rows = [line.rstrip('\n') for line in open(icon, encoding='utf-8') if not line.startswith('#')]
+    M20.ersetzen_durch_Pixelbild("uni" + os.path.basename(icon)[:-4], rows)
 
 # Drop the font now, so that its __del__ writes font.props here, because Python 3 doesn't
 # promise to run __del__ cleanly at interpreter shutdown.

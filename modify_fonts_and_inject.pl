@@ -5,6 +5,7 @@ use Capture::Tiny 'capture';
 use Digest::SHA1 'sha1_hex';
 use File::Which 'which';
 use File::Path 'remove_tree';
+use List::Util 'max';
 
 run();
 
@@ -36,6 +37,8 @@ sub _age ($) {
     eval { ( stat $_[0] )[9] } || 0;
 }
 
+sub _mods_age { max map _age $_, "font_mod_character_pairs", "font_mod_icons", glob "font_mod_icons/*" }
+
 sub make_font {
     my ( $ff, %font ) = @_;
 
@@ -45,7 +48,7 @@ sub make_font {
     prep_font $ff, $prepped_path, %font if !-e $prepped_path;
 
     my $temp_target = "$work_base.otf";
-    return $temp_target if _age $temp_target > _age "font_mod_character_pairs";
+    return $temp_target if _age $temp_target > _mods_age;
 
     say "modding font with multi-glyphs";
     my $mod_dir = "$work_base\_mod.sfdir";
@@ -67,8 +70,8 @@ sub mod_font {
     say "processing font '$font{name}'";
 
     my $target_body = "$font{target_path}/$font{name}";
-    if ( _age "$target_body.ttf" > _age "font_mod_character_pairs" ) {
-        say "font was generated after last change to char tuples, skipping\n";
+    if ( _age "$target_body.ttf" > _mods_age ) {
+        say "font was generated after last change to char tuples and icons, skipping\n";
         return;
     }
 

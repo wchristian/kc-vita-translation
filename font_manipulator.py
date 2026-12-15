@@ -3,6 +3,7 @@
 # -*- coding: utf-8 -*-
 
 import os
+import re
 import shutil
 import ast
 
@@ -143,6 +144,33 @@ class Schrift:
 		if self.props:
 			with open(self.ordner + "/font.props", "w", encoding="latin-1", newline="") as propsdatei:
 				propsdatei.writelines(self.props)
+
+	# Draws the glyph from pixel rows, X filled, one rectangle per run of X in a row. A pixel is
+	# 1/16 of the em, so the picture is sharp at font size 16, and the 16 rows span the em from
+	# the ascent down to the descent. Each side gets one empty pixel.
+	def ersetzen_durch_Pixelbild(self, ziel, zeilen):
+		self.props_oeffnen()
+		aufstieg = next(int(zeile.split()[1]) for zeile in self.props if zeile.startswith("Ascent:"))
+		abstieg = next(int(zeile.split()[1]) for zeile in self.props if zeile.startswith("Descent:"))
+		pixel = (aufstieg + abstieg) // 16
+		konturen = []
+		for zeile_nr, zeile in enumerate(zeilen):
+			oben = aufstieg - zeile_nr * pixel
+			for lauf in re.finditer("X+", zeile):
+				links, rechts = (lauf.start() + 1) * pixel, (lauf.end() + 1) * pixel
+				konturen += ["%d %d m 1\n" % (links, oben - pixel), " %d %d l 1\n" % (links, oben),
+					" %d %d l 1\n" % (rechts, oben), " %d %d l 1\n" % (rechts, oben - pixel),
+					" %d %d l 1\n" % (links, oben - pixel)]
+		breite = (max(map(len, zeilen)) + 2) * pixel
+
+		zielpfad = self.ordner + "/" + glyph_nach_datei(ziel)
+		with open(zielpfad, encoding="latin-1", newline="") as datei:
+			kopf = [zeile for zeile in datei if zeile.startswith(("StartChar:", "Encoding:"))]
+		with open(zielpfad, "w", encoding="latin-1", newline="") as datei:
+			datei.writelines(kopf)
+			datei.write("Width: %d\nFlags: W\nLayerCount: 2\nFore\nSplineSet\n" % breite)
+			datei.writelines(konturen)
+			datei.write("EndSplineSet\nEndChar\n")
 
 	def ersetzen_durch_Kompositglyph(self, ziel, teil1, teil2):
 		teile = (teil1,teil2)
