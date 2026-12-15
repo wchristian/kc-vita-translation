@@ -118,6 +118,8 @@ The following stuff doesn't need to be done everytime, it's just preparation.
   - --vita3k-ux0 installs the result into the Vita3K emulator, and --vita copies
     it onto a Vita, for example --vita E:/rePatch/PCSG00684. Users reported that
     rePatch 3.0 works, while 2.71 froze at the loading screen.
+  - --vita3k-ux0 needs --vita3k-patch as well, Vita3K's patch folder (next to
+    its fs folder). See "THE VITA3K BUILD" below for what goes there.
   - UnityEX opens a window for each asset file it unpacks or imports. To keep
     those off your desktop, the --remote-* options run these steps on another
     Windows machine over SSH.
@@ -158,11 +160,42 @@ suspect something went wrong, deleting either of them will cause them to be
 rebuilt.)
 
 Then it injects the fonts and other asset files from the directory
-kc_original_unpack_modded into asset files in kc_translation_mod_candidate.
+kc_original_unpack_modded into asset files in kc_translation_mod_candidate, and
+moves the UI elements that transform_mods.cache lists, by patching their
+positions in those asset files.
 
 And lastly, if asked to, it installs the result into Vita3K, or copies it onto a
 Vita, where it deletes files in the game's Media folder that the build didn't
 produce.
+
+=head2 THE VITA3K BUILD
+
+Vita3K-Plus maps the game folder straight to ux0/app/PCSG00684 and ignores
+ux0/patch, so --vita3k-ux0 copies the untouched game from
+../kc_original/repatch/PCSG00684 over that folder first, to undo the build
+installed before, and then copies the build over it. Vita3K must not be running
+meanwhile.
+
+The Vita3K install also gets longer C# strings than the Vita patch. The game's
+C# code is compiled ahead of time into eboot.bin, which finds the strings of
+Assembly-CSharp.dll by their offset, so on the Vita every translated string has
+to fit into the byte length of its Japanese original, with glyphs that hold two
+letters each (see font_mod_character_pairs). The Vita patch keeps these squeezed
+strings. For Vita3K, grow_dll_strings.pl appends the full translations to the
+installed DLL and writes PCSG00684_kc-vita-translation.txt into Vita3K's patch
+folder, which points the eboot's entries for those strings at them. This works
+for the strings listed in eboot_string_entries.tsv; the others keep their
+squeezed versions.
+
+eboot_string_entries.tsv comes from find_eboot_string_entries.pl, which reads a
+decrypted eboot. To get one, tick "ELF Dumping" in Vita3K's settings (Debug tab)
+and start the game from the game list; Vita3K then writes every loaded module
+to elfdumps/PCSG00684/ in its folder. The list only changes with a new game
+version, so this is only needed once.
+
+To get the untouched game back in Vita3K, copy ../kc_original/repatch/PCSG00684
+over ux0/app/PCSG00684 again, and delete PCSG00684_kc-vita-translation.txt from
+the patch folder.
 
 =head1 BUILDING A PATCH UPDATER
 
