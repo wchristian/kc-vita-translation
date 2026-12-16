@@ -33314,6 +33314,8 @@ msgstr "Construction"
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
 #   (was "Construction ")
+# Claude 2026-12-16: seen in Vita3K, arsenal header for Ship Construction, at full length and
+#   squeezed (patch file moved aside), with the header's letter spacing of todo/06
 msgctxt "Assembly-CSharp.dll|4517710"
 msgid "建造"
 msgstr "Construction"
@@ -65882,6 +65884,8 @@ msgstr ""
 # Claude 2026-12-16: added "Ship", as in the Japanese, which also fills the Vita patch's five
 #   glyphs without padding
 #   (was "Transport Construction")
+# Claude 2026-12-16: seen in Vita3K, arsenal header for the transport ship recipe, at full length
+#   and squeezed (patch file moved aside), with the header's letter spacing of todo/06
 msgctxt "Assembly-CSharp.dll|4517774"
 msgid "輸送船建造"
 msgstr "Transport Ship Construction"
