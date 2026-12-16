@@ -55,7 +55,7 @@ from F<../kc_original/repatch/PCSG00684> over it, which undoes the build install
 get the untouched game back, copy only those. Vita3K must not be running during the build.
 
 In Vita3K, the C# strings of F<Assembly-CSharp.dll> also get their full translations instead of
-the squeezed ones the Vita patch has: F<grow_dll_strings.pl> appends them to the installed DLL
+the squeezed ones the Vita patch has: F<grow_dll_strings.pl> writes them into the installed DLL
 and writes F<PCSG00684_kc-vita-translation.txt> into Vita3K's patch folder (C<--vita3k-patch>),
 which points the game's code at them. To get the untouched game back, delete that file too.
 

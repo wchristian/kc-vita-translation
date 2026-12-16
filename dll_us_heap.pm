@@ -1,5 +1,5 @@
-# Reads and grows the user string heap (#US) of a .NET assembly such as Assembly-CSharp.dll, the
-# heap that holds the strings the game's C# code uses.
+# Reads the user string heap (#US) of a .NET assembly such as Assembly-CSharp.dll, the heap that
+# holds the strings the game's C# code uses, and adds strings to it.
 package dll_us_heap;
 use strictures 2;
 use experimental qw( signatures postderef );
@@ -7,7 +7,7 @@ use Exporter 'import';
 use Encode qw( decode encode );
 use List::Util 'first';
 
-our @EXPORT_OK = qw( metadata_layout us_entries grow_us_heap );
+our @EXPORT_OK = qw( metadata_layout us_entries grow_us_heap fill_unused_us_slots );
 
 =head1 FUNCTIONS
 
@@ -144,6 +144,47 @@ sub grow_us_heap ( $bytes, @texts ) {
       for @after_us;
     set_u32( \$bytes, $layout->{cli} + 12, $layout->{metadata_size} + $growth );
     return ( move_later_sections( $bytes, $layout, $growth ), @offsets );
+}
+
+=head2 fill_unused_us_slots
+
+    my ( $new_dll_bytes, @offsets ) = fill_unused_us_slots( $dll_bytes, \@unused, @texts );
+
+Writes the texts into the room of #US strings that no code loads, given by their heap offsets in
+C<@unused>, and returns the new assembly and the heap offsets of the texts, or undef for each text
+that didn't fit. This is for strings whose references in the game's code hold their heap offset in
+2 bytes and so can't point at C<grow_us_heap>'s strings, so the texts only go to offsets below
+0x4000. Neighbouring unused strings are joined into one room, and its bytes after the last text
+become empty strings. Nothing else in the assembly changes.
+
+=cut
+
+sub fill_unused_us_slots ( $bytes, $unused, @texts ) {
+    my $layout = metadata_layout($bytes);
+    my $heap   = $layout->{metadata} + $layout->{streams}{"#US"}{offset};
+    my @rooms  = unused_rooms( $bytes, $heap, $unused );
+    my @offsets;
+    for my $entry ( map us_entry($_), @texts ) {
+        my $room = first { $_->{free} < 0x4000 and $_->{end} - $_->{free} >= length $entry } @rooms;
+        push @offsets, $room ? $room->{free} : undef;
+        next if not $room;
+        substr( $bytes, $heap + $room->{free}, length $entry ) = $entry;
+        $room->{free} += length $entry;
+    }
+    substr( $bytes, $heap + $_->{free}, $_->{end} - $_->{free} ) = "\0" x ( $_->{end} - $_->{free} )
+      for grep $_->{free} != $_->{start}, @rooms;
+    return ( $bytes, @offsets );
+}
+
+sub unused_rooms ( $bytes, $heap, $unused ) {
+    my @rooms;
+    for my $offset ( sort { $a <=> $b } $unused->@* ) {
+        my ( $length, $prefix ) = blob_length( $bytes, $heap + $offset );
+        my $end = $offset + $prefix + $length;
+        if ( @rooms and $rooms[-1]{end} == $offset ) { $rooms[-1]{end} = $end }
+        else { push @rooms, { start => $offset, free => $offset, end => $end } }
+    }
+    return @rooms;
 }
 
 # A user string: its byte length, the UTF-16 text, and a flag byte that says whether the text has

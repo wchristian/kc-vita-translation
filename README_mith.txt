@@ -181,17 +181,18 @@ C# code is compiled ahead of time into eboot.bin, which finds the strings of
 Assembly-CSharp.dll by their offset, so on the Vita every translated string has
 to fit into the byte length of its Japanese original, with glyphs that hold two
 letters each (see font_mod_character_pairs). The Vita patch keeps these squeezed
-strings. For Vita3K, grow_dll_strings.pl appends the full translations to the
+strings. For Vita3K, grow_dll_strings.pl writes the full translations into the
 installed DLL and writes PCSG00684_kc-vita-translation.txt into Vita3K's patch
 folder, which points the eboot's entries for those strings at them. This works
 for the strings listed in eboot_string_entries.tsv; the others keep their
 squeezed versions.
 
-eboot_string_entries.tsv comes from find_eboot_string_entries.pl, which reads a
-decrypted eboot. To get one, tick "ELF Dumping" in Vita3K's settings (Debug tab)
-and start the game from the game list; Vita3K then writes every loaded module
-to elfdumps/PCSG00684/ in its folder. The list only changes with a new game
-version, so this is only needed once.
+eboot_string_entries.tsv and eboot_unused_strings.tsv come from
+find_eboot_string_entries.pl, which reads a decrypted eboot. To get one, tick
+"ELF Dumping" in Vita3K's settings (Debug tab) and start the game from the game
+list; Vita3K then writes every loaded module to elfdumps/PCSG00684/ in its
+folder. The lists only change with a new game version, so this is only needed
+once.
 
 To get the untouched game back in Vita3K, copy ../kc_original/repatch/PCSG00684
 over ux0/app/PCSG00684 again, and delete PCSG00684_kc-vita-translation.txt from

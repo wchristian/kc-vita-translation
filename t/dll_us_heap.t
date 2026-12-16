@@ -7,7 +7,7 @@ use utf8;
 use lib ".";
 use Encode 'encode';
 use IO::All -binary;
-use dll_us_heap qw( metadata_layout us_entries grow_us_heap );
+use dll_us_heap qw( metadata_layout us_entries grow_us_heap fill_unused_us_slots );
 
 run();
 done_testing;
@@ -19,6 +19,8 @@ sub run {
     test_small_growth( $dll, $layout );
     test_growth_that_moves_sections( $dll, $layout );
     test_refusing_other_layouts( $dll, $layout );
+    test_filling_unused_slots( $dll, $layout );
+    test_filling_one_slot( $dll, $layout );
     return;
 }
 
@@ -77,6 +79,27 @@ sub test_refusing_other_layouts ( $dll, $layout ) {
     substr( $dll, $text->{header} + 8, 4 ) = pack "V", $text->{vsize} + 4;
     like dies { grow_us_heap( $dll, "Hello" ) }, qr/the metadata doesn't end the first section/,
       "a DLL with more after the metadata in its first section is refused";
+    return;
+}
+
+# The sample's two strings sit next to each other, at offsets 1 and 13, and take 28 bytes together.
+sub test_filling_unused_slots ( $dll, $layout ) {
+    my ( $filled, @offsets ) = fill_unused_us_slots( $dll, [ 13, 1 ], "Hi", "x" x 20, "Hello" );
+    is \@offsets, [ 1, undef, 7 ], "the texts that fit go into the joined room, one after another";
+    is [ map [ $_->{offset}, $_->{text} ], us_entries( $filled, metadata_layout($filled) ) ],
+      [ [ 1, "Hi" ], [ 7, "Hello" ] ], "the texts read back at their offsets, and nothing else";
+    is substr( stream( $filled, $layout, "#US" ), 19, 10 ), "\0" x 10,
+      "the rest of the room becomes empty strings";
+    is length $filled, length $dll, "the assembly keeps its size";
+    is stream( $filled, $layout, $_ ), stream( $dll, $layout, $_ ), "$_ stays the same"
+      for "#~", "#Strings", "#Blob", "#GUID";
+    return;
+}
+
+sub test_filling_one_slot ( $dll, $layout ) {
+    my ( $filled, $offset ) = fill_unused_us_slots( $dll, [13], "Bye" );
+    is [ map [ $_->{offset}, $_->{text} ], us_entries( $filled, metadata_layout($filled) ) ],
+      [ [ 1, "こんにちは" ], [ 13, "Bye" ] ], "a string that isn't given as unused stays";
     return;
 }
 
