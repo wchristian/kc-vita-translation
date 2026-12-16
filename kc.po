@@ -427,9 +427,11 @@ msgctxt "Assembly-CSharp.dll|4524978"
 msgid " 旗艦 "
 msgstr " Flagship "
 
+# Claude 2026-12-16: translated as a space, so that the expedition screen's header ends its
+#   date like English, "Apr 26", instead of "Apr 26 日" (UIMissionHeader.Refresh)
 msgctxt "Assembly-CSharp.dll|4609045"
 msgid " 日"
-msgstr ""
+msgstr " "
 
 msgctxt "Assembly-CSharp.dll|4603592"
 msgid " 月頭ボーナス:燃/弾/鋼/ボ:{0}/{1}/{2}/{3} 高速建造/高速修復/開発資材/改修資材:{4}/{5}/{6}/{7}\n"
