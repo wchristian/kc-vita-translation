@@ -49,5 +49,10 @@
    "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level20/level20_00121.-8" :
       { "overflow" : 2 },
    "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets5/sharedassets5_01216.-4" :
-      { "overflow" : 2 }
+      { "overflow" : 2 },
+
+   "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level4/level4_00282.-15" :
+      { "overflow" : 0, "width" : 170 },
+   "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets5/sharedassets5_01376.-4" :
+      { "overflow" : 0, "width" : 170 }
 }
