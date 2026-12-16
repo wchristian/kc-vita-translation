@@ -81,7 +81,8 @@ sub judge_clamp ( $font, $label, $ja, $en ) {
     # A label whose Japanese text doesn't fit either probably gets its text while the game runs.
     return if $en_lines <= $room or $ja_lines > $room;
     return "cut off" => $en_lines - $room,
-      sprintf( "needs %d lines, has room for %d (Japanese %d)", $en_lines, $room, $ja_lines );
+      sprintf( qq{needs %d lines, has room for %d (Japanese %d), shows "%s"},
+        $en_lines, $room, $ja_lines, shown_text( clamped_text( $font, $label, $en ) ) );
 }
 
 sub judge_resize_freely ( $font, $label, $ja, $en ) {
@@ -170,6 +171,56 @@ sub wrap ( $font, $label, $text, $size ) {
     return $lines, $unbroken;
 }
 
+# NGUIText.WrapText with the label's line limit, at its full size: returns the text that a label
+# which cuts off its text shows. Lines break as in wrap, except the last one that fits the box,
+# which keeps every character that fits and cuts the word that doesn't, so that "Entering Dock" in
+# a box 51 px wide shows as "Enteri" rather than "Entering".
+sub clamped_text ( $font, $label, $text ) {
+    my $drawn = drawn( $label, $label->font_size );
+    my @chars = split //, visible_text( $label, $text );
+    my ( $width, $max_lines ) = ( $label->width, max_lines( $label, $label->font_size ) );
+    my ( $shown, $room, $start, $lines, $line_is_empty, $breaks_anywhere ) =
+      ( "", $width, 0, 1, 1, 0 );
+    my $i = 0;
+    for ( ; $i < @chars ; $i++ ) {
+        my $char = $chars[$i];
+        $breaks_anywhere = 1 if ord $char > 0x2FFF;
+        if ( $char eq "\n" ) {
+            last if $lines == $max_lines;
+            $shown .= join "", @chars[ $start .. $i ];
+            ( $room, $start, $line_is_empty ) = ( $width, $i + 1, 1 );
+            $lines++;
+            next;
+        }
+        next unless    #
+          my $glyph = glyph_width( $font, $drawn, $char );
+        my $advance = $drawn->{spacing_x} + $glyph;
+        $room -= $advance;
+        if ( is_space($char) and not $breaks_anywhere and $start < $i ) {
+            $shown .= join "", @chars[ $start .. $i ];
+            ( $start, $line_is_empty ) = ( $i + 1, 0 );
+        }
+        next if sprintf( "%.0f", $room ) >= 0;
+        if ( $line_is_empty or $lines == $max_lines ) {
+            $shown .= join "", @chars[ $start .. $i - 1 ];
+            if ( $lines == $max_lines ) {
+                $start = $i;
+                last;
+            }
+            ( $start, $room ) = is_space($char) ? ( $i + 1, $width ) : ( $i, $width - $advance );
+        }
+        else {
+            # Go back to the start of the word that didn't fit, to lay it out on the new line.
+            ( $room, $i ) = ( $width, $start - 1 );
+        }
+        ( $line_is_empty, $shown ) = ( 1, "$shown\n" );
+        $lines++;
+    }
+    $shown .= join "", @chars[ $start .. $i - 1 ];
+    # NGUI ends a line by turning the space at its end into the line break.
+    return $shown =~ s/ \n/\n/gr =~ s/\s+\z//r;
+}
+
 # Unity gives a glyph's advance in whole pixels at the size it renders the font, and NGUI skips
 # characters that the font doesn't have.
 sub glyph_width ( $font, $drawn, $char ) {
@@ -228,6 +279,10 @@ game, made from fonts/ume-pgs4.ttf, and lines are broken and fonts shrunk by the
 game's own NGUI code. Icons from font_mod_icons/ are shown as <U+F380> and the like. Each label is
 named by its msgctxt in kc.po, where a translation for only that label can replace the generic
 one. Labels with the same text and box in several scenes are listed together.
+
+In Vita3K some texts came out a few pixels wider than measured here, so a label that is cut off
+may show a character less than its "shows" says: "Forma" showed as "Form", and "Ship Select" as
+"Ship Selec".
 
 $placeholders labels are left out, because their Japanese text is a placeholder that repeats a word,
 such as 装備名装備名装備名. The game replaces their text while it runs, and so it probably does
