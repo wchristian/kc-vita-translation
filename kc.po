@@ -44221,9 +44221,15 @@ msgctxt "███ generic translation ███"
 msgid "日"
 msgstr ""
 
+# Claude 2026-12-16: translated as a space, so that the day change animation after Turn End
+#   reads "0 Year Dec 9" instead of "0 Year Dec 9日" (DayAnimation.StartDayAnimation; the
+#   only other use, StrategyBottomInfo.getDeckStateString, is never called)
+#   (was "----------", the empty generic translation)
+# Claude 2026-12-16: seen in Vita3K, strategy map's day change animation after Turn End
+#   ("0 Year Dec 9")
 msgctxt "Assembly-CSharp.dll|4571557"
 msgid "日"
-msgstr "----------"
+msgstr " "
 
 msgctxt "level23_00001.-6|-1"
 msgid "日"
@@ -44241,9 +44247,13 @@ msgctxt "level23_00077.-6|-1"
 msgid "日"
 msgstr "----------"
 
+# Claude 2026-12-16: translated as a space, so that the strategy map's date reads "Dec 8"
+#   instead of "Dec 8日", like the expedition header's
+#   (was "----------", the empty generic translation)
+# Claude 2026-12-16: seen in Vita3K, strategy map's date ("0 Year Dec 8")
 msgctxt "level4_00176.-15|-1"
 msgid "日"
-msgstr "----------"
+msgstr " "
 
 msgctxt "resources_00186.-10|-1"
 msgid "日"
@@ -44277,9 +44287,13 @@ msgctxt "sharedassets5_00245.-4|-1"
 msgid "日"
 msgstr "----------"
 
+# Claude 2026-12-16: translated as a space, so that the strategy map's date reads "Dec 8"
+#   instead of "Dec 8日", like the expedition header's
+#   (was "----------", the empty generic translation)
+# Claude 2026-12-16: seen in Vita3K, strategy map's date ("0 Year Dec 8")
 msgctxt "sharedassets5_00307.-4|-1"
 msgid "日"
-msgstr "----------"
+msgstr " "
 
 msgctxt "sharedassets5_00418.-4|-1"
 msgid "日"
