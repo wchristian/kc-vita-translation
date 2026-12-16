@@ -3140,6 +3140,9 @@
       "Transport Ship" : {
          "$Transport| |$Shi|p" : 1
       },
+      "Transport Ship Construction" : {
+         "$Transport| |$Ship| |$Construction" : 1
+      },
       "Transport Ship x" : {
          "$Transport| |$Ship| x" : 1
       },

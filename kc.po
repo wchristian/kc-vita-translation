@@ -65879,9 +65879,12 @@ msgstr ""
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
 #   (was "Transport      Construction ")
+# Claude 2026-12-16: added "Ship", as in the Japanese, which also fills the Vita patch's five
+#   glyphs without padding
+#   (was "Transport Construction")
 msgctxt "Assembly-CSharp.dll|4517774"
 msgid "輸送船建造"
-msgstr "Transport Construction"
+msgstr "Transport Ship Construction"
 
 # mst_mission2.xml
 msgctxt "mst_mission2.xml|9"
