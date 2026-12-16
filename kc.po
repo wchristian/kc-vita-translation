@@ -6335,9 +6335,13 @@ msgctxt "Assembly-CSharp.dll|4604631"
 msgid "{0} {1}個"
 msgstr ""
 
+# Claude 2026-12-16: 番艦 is the ship's number in its class, not "battleship"; the ship album
+#   shows it under the name, as "Akatsuki-class #4" (UIShipAlbumDetail)
+#   (was "{0} {1}Battleship")
+# Claude 2026-12-16: seen in Vita3K, ship album page of Inazuma ("Akatsuki-class #4")
 msgctxt "Assembly-CSharp.dll|4488604"
 msgid "{0} {1}番艦"
-msgstr "{0} {1}Battleship"
+msgstr "{0} #{1}"
 
 msgctxt "Assembly-CSharp.dll|4597984"
 msgid "{0} 餌艦効果(火:{1} 雷:{2} 空:{3} 装:{4})\n"
