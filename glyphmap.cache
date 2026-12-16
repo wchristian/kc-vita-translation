@@ -2301,6 +2301,9 @@
       "No dock release key available." : {
          "$No| |$dock| |$rele|$ase| key |$available|." : 1
       },
+      "No expeditions for the First Fleet" : {
+         "$No| |$expedition|s |$for| |$the| |$First| |$Fl|$eet" : 1
+      },
       "Noshiro" : {
          "$No|$shiro" : 1
       },

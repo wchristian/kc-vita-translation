@@ -58481,9 +58481,12 @@ msgctxt "Assembly-CSharp.dll|4609641"
 msgid "第一艦隊です"
 msgstr "It is the first fleet."
 
+# Claude 2026-12-16: reworded to say what can't be done; the game shows it only when Fleet
+#   Expedition is chosen for fleet 1 (DeckModel.IsValidMission)
+#   (was "It can not be performed in the first fleet")
 msgctxt "Assembly-CSharp.dll|4500712"
 msgid "第一艦隊では実行できません"
-msgstr "It can not be performed in the first fleet"
+msgstr "No expeditions for the First Fleet"
 
 # mst_quest.xml
 msgctxt "mst_quest.xml|50"
