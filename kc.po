@@ -44217,9 +44217,12 @@ msgctxt "Assembly-CSharp.dll|4500830"
 msgid "既に入渠している艦です"
 msgstr ""
 
+# Claude 2026-12-16: translated as "d", like the end of war countdown's "[-]日", for the days
+#   a ship still needs in the repair dock ("あと 3 日", board.cs text_day), the only labels
+#   left that use this generic translation (was empty)
 msgctxt "███ generic translation ███"
 msgid "日"
-msgstr ""
+msgstr "d"
 
 # Claude 2026-12-16: translated as a space, so that the day change animation after Turn End
 #   reads "0 Year Dec 9" instead of "0 Year Dec 9日" (DayAnimation.StartDayAnimation; the
