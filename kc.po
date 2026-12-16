@@ -429,6 +429,7 @@ msgstr " Flagship "
 
 # Claude 2026-12-16: translated as a space, so that the expedition screen's header ends its
 #   date like English, "Apr 26", instead of "Apr 26 日" (UIMissionHeader.Refresh)
+# Claude 2026-12-16: seen in Vita3K, expedition screen's header ("1 Year　Apr 26")
 msgctxt "Assembly-CSharp.dll|4609045"
 msgid " 日"
 msgstr " "
@@ -58484,6 +58485,7 @@ msgstr "It is the first fleet."
 # Claude 2026-12-16: reworded to say what can't be done; the game shows it only when Fleet
 #   Expedition is chosen for fleet 1 (DeckModel.IsValidMission)
 #   (was "It can not be performed in the first fleet")
+# Claude 2026-12-16: seen in Vita3K, strategy map, Fleet Expedition chosen for fleet 1
 msgctxt "Assembly-CSharp.dll|4500712"
 msgid "第一艦隊では実行できません"
 msgstr "No expeditions for the First Fleet"
