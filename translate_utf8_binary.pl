@@ -17,6 +17,7 @@ use motionlist;
 use presetdeck;
 use presetship;
 use countdown;
+use whole_word_glyphs 'whole_word_glyphs';
 use Locale::PO;
 use Devel::Confess;
 use Test::More;
@@ -137,6 +138,14 @@ sub map_str_to_multi_chars {
             $used->{ $rev_prep{$_} }++ for grep defined $rev_prep{$_}, @filtered_map_parts;
             return $e->(@filtered_map_parts);
         }
+    }
+
+    # Keep the words that have a glyph of their own whole, and pad with spaces, before the search
+    # below tries to fill the length by splitting words over smaller glyphs.
+    if ( my @fitted = whole_word_glyphs( \@parts, $enc, $length_target, $prepared ) ) {
+        say "fitted with whole words" if $verbose;
+        $used->{ $rev_prep{$_} }++ for grep defined $rev_prep{$_}, @fitted;
+        return ( $e->(@fitted), join "|", map +( $rev_prep{$_} ? "\$$rev_prep{$_}" : $_ ), @fitted );
     }
 
     my @tasks = ( \@parts );
