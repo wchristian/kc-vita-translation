@@ -12093,6 +12093,7 @@ msgstr " Year "
 # Claude 2026-12-15: added a leading space, because the expedition screen's header joins it to
 # the year (UIMissionHeader.Refresh)
 # (was "Year　")
+# Claude 2026-12-16: seen in Vita3K, expedition screen's header ("1 Year　Apr 26 日")
 msgctxt "Assembly-CSharp.dll|4609037"
 msgid "の年　"
 msgstr " Year　"
