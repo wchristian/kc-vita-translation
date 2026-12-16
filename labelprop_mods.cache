@@ -39,5 +39,10 @@
    "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets5/sharedassets5_00983.-4" :
       { "font_size" : 20, "width" : 150 },
    "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets5/sharedassets5_00533.-4" :
-      { "font_size" : 20, "width" : 150 }
+      { "font_size" : 20, "width" : 150 },
+
+   "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/level20/level20_00108.-8" :
+      { "spacing_x" : 4 },
+   "../kc_original_unpack/repatch/PCSG00684/Media/Unity_Assets_Files/sharedassets5/sharedassets5_00940.-4" :
+      { "spacing_x" : 4 }
 }
