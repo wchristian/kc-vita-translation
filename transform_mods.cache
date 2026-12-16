@@ -16,4 +16,19 @@
    #    "1352" : { "x" : -8 },
    #    "1494" : { "x" : 13 },
    # },
+
+   # Parks the day, week, month and chocolate banners of the strategy map (StrategyTaskManager,
+   # OverView/DayAnimation/AnimationTypes) far enough off the left edge that a label as wide as
+   # the screen stays hidden, because all of them are drawn in the map's first 5 frames, until
+   # DayAnimation.Start hides them. At the original x -849.8, their centre is 370 px left of the
+   # screen, so the end of "A Ship Girl gave you chocolate as a gift!" (about 790 px wide) showed
+   # as "ft!" at the left edge, while the Japanese (630 px) stayed hidden. The animations set the
+   # x of AnimationTypes from their first frame on, so they still slide in as before. level4 is
+   # the strategy map scene, and sharedassets5.assets holds a copy of the same objects.
+   "level4" : {
+      "72" : { "x" : -960 },
+   },
+   "sharedassets5.assets" : {
+      "6600" : { "x" : -960 },
+   },
 }
