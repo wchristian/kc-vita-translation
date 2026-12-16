@@ -6404,13 +6404,16 @@ msgid "{0},{1}で"
 msgstr ""
 
 # SortieMap.Defines
+# Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
+#   itself
+#   (was "{0}x{1}\nGained!\\x{200B}")
 msgctxt "███ generic translation ███"
 msgid ""
 "{0}x{1}\n"
 "を入手しました！"
 msgstr ""
 "{0}x{1}\n"
-"Gained!\\x{200B}"
+"Gained!"
 
 msgctxt "Assembly-CSharp.dll|4563211"
 msgid ""
@@ -8429,14 +8432,20 @@ msgid "」"
 msgstr "\""
 
 # Production.ProdBattleRewardItem
+# Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
+#   itself
+#   (was "\"\\x{200B}")
 msgctxt "Assembly-CSharp.dll|4492306"
 msgid "」を"
-msgstr "\"\\x{200B}"
+msgstr "\""
 
 # Production.ProdBattleRewardItem
+# Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
+#   itself now
+#   (was "\" acquired. ")
 msgctxt "Assembly-CSharp.dll|4492328"
 msgid "」を入手しました。"
-msgstr "\" acquired. "
+msgstr "\" acquired."
 
 # Battle.Production.ProdFlagshipWreck
 msgctxt "███ generic translation ███"
@@ -9741,9 +9750,12 @@ msgid "うんりゅう"
 msgstr "----------"
 
 # I need to see it in use for flavour. Knofbath translation does not feel right at this time. since the tr was VERY short i added zero width spaces
+# Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
+#   itself
+#   (was "Here!\\x{200B}\\x{200B}\\x{200B}")
 msgctxt "Assembly-CSharp.dll|4564885"
 msgid "えいえいえーいっ"
-msgstr "Here!\\x{200B}\\x{200B}\\x{200B}"
+msgstr "Here!"
 
 # it is a sound uttered/made when someone is exerting force, or throwing something. you would be best ignoring the "っ" for now. It is not a tsu. "つ" is. I am nt reallt set to explain sokuon and glottal stops.
 msgctxt "Assembly-CSharp.dll|4564647"
@@ -31457,9 +31469,12 @@ msgid "大型ソナー"
 msgstr "Large Sonar"
 
 # Large Ship Construction | .Arsenal.TaskConstructManager
+# Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
+#   itself
+#   (was "LSC\\x{200B}")
 msgctxt "Assembly-CSharp.dll|4517764"
 msgid "大型建造"
-msgstr "LSC\\x{200B}"
+msgstr "LSC"
 
 # mst_slotitem_equiptype.xml
 msgctxt "mst_slotitem_equiptype.xml|41"
@@ -33296,9 +33311,12 @@ msgid "建造"
 msgstr "Construction"
 
 # factory ship construction subscreen
+# Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
+#   itself now
+#   (was "Construction ")
 msgctxt "Assembly-CSharp.dll|4517710"
 msgid "建造"
-msgstr "Construction "
+msgstr "Construction"
 
 msgctxt "level20_00108.-8|-1"
 msgid "建造"
@@ -45501,9 +45519,12 @@ msgid "未配備"
 msgstr "----------"
 
 # Number of Undeployed Vessels:{0}(Moving to this Region:{1}) - Total
+# Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
+#   itself now
+#   (was "Number of Transports:{0} (moving to this area: {1})  - Total number: {2}")
 msgctxt "Assembly-CSharp.dll|4595279"
 msgid "未配備の輸送船数:{0}(この海域への移動中:{1}) - 総数:{2}"
-msgstr "Number of Transports:{0} (moving to this area: {1})  - Total number: {2}"
+msgstr "Number of Transports:{0} (moving to this area: {1}) - Total number: {2}"
 
 # mst_mapinfo.xml
 msgctxt "███ generic translation ███"
@@ -65855,9 +65876,12 @@ msgstr ""
 "transport the resources!"
 
 # title transport ship factory screen, has issues with spaces between chars
+# Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
+#   itself now
+#   (was "Transport      Construction ")
 msgctxt "Assembly-CSharp.dll|4517774"
 msgid "輸送船建造"
-msgstr "Transport      Construction "
+msgstr "Transport Construction"
 
 # mst_mission2.xml
 msgctxt "mst_mission2.xml|9"
@@ -69132,9 +69156,12 @@ msgid "開放キーを持っていません"
 msgstr "----------"
 
 # factory equipment development subscreen
+# Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
+#   itself now
+#   (was "Development ")
 msgctxt "Assembly-CSharp.dll|4517736"
 msgid "開発"
-msgstr "Development "
+msgstr "Development"
 
 msgctxt "███ generic translation ███"
 msgid "開発資材"

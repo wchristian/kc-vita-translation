@@ -66,6 +66,9 @@
       " characters can be entered.)" : {
          " |$char|$acte|$rs| |$can |$be| |$entered|.)" : 1
       },
+      "\" acquired." : {
+         "\"|$ a|$cq|uired." : 1
+      },
       "\" acquired. " : {
          "\" |$ac|qu|$ir|$ed|. " : 1
       },
@@ -938,7 +941,7 @@
          "$Confirm| |$your| |$mi|$ss|$ion| |$at| t|$he| |$Flag|s|$hip| |$Office|!" : 1
       },
       "Construction" : {
-         "$Construct|$ion" : 1
+         "$Construction| " : 1
       },
       "Construction " : {
          "$Construction| " : 1
@@ -1035,7 +1038,7 @@
          "$Dev| |$Ma|$ts| |$Re|$quir|$ed" : 1
       },
       "Development" : {
-         "$Develop|$ment" : 1
+         "$Development| " : 1
       },
       "Development " : {
          "$Development| " : 1
@@ -2346,6 +2349,9 @@
       "Number of Transports:{0} (moving to this area: {1})  - Total number: {2}" : {
          "$Number of| |$Transport|s:|{0}| (|$mo|v|$ing| |$to |$this |$are|a: |{1}|)|$  |- |$Tota|$l |$nu|$mber|: |{2}" : 1
       },
+      "Number of Transports:{0} (moving to this area: {1}) - Total number: {2}" : {
+         "$Number of| |$Transport|s:|{0}| (|$mo|v|$ing| |$to| |$this |$ar|$ea|: |{1}|) - |$Tota|$l |$number|: |{2}" : 1
+      },
       "Number of owned fleets" : {
          "$Number |$of |$owned| |$fleets" : 1
       },
@@ -3126,7 +3132,7 @@
          "$Trans|$port|$   |C|$onstruction" : 1
       },
       "Transport Construction" : {
-         "$Trans|$port| |$Construct|$ion" : 1
+         "$Transport| |$Construction|  " : 1
       },
       "Transport Construction " : {
          "$Transport| |$Construct|$ion| " : 1
