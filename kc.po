@@ -429,6 +429,7 @@ msgstr " Flagship "
 
 # Claude 2026-12-16: translated as a space, so that the expedition screen's header ends its
 #   date like English, "Apr 26", instead of "Apr 26 日" (UIMissionHeader.Refresh)
+#   AI-ADDED, was untranslated
 # Claude 2026-12-16: seen in Vita3K, expedition screen's header ("1 Year　Apr 26")
 msgctxt "Assembly-CSharp.dll|4609045"
 msgid " 日"
@@ -44219,7 +44220,8 @@ msgstr ""
 
 # Claude 2026-12-16: translated as "d", like the end of war countdown's "[-]日", for the days
 #   a ship still needs in the repair dock ("あと 3 日", board.cs text_day), the only labels
-#   left that use this generic translation (was empty)
+#   left that use this generic translation
+#   AI-ADDED, was untranslated
 msgctxt "███ generic translation ███"
 msgid "日"
 msgstr "d"
@@ -44227,7 +44229,7 @@ msgstr "d"
 # Claude 2026-12-16: translated as a space, so that the day change animation after Turn End
 #   reads "0 Year Dec 9" instead of "0 Year Dec 9日" (DayAnimation.StartDayAnimation; the
 #   only other use, StrategyBottomInfo.getDeckStateString, is never called)
-#   (was "----------", the empty generic translation)
+#   AI-ADDED, was "----------", the generic entry, which was untranslated
 # Claude 2026-12-16: seen in Vita3K, strategy map's day change animation after Turn End
 #   ("0 Year Dec 9")
 msgctxt "Assembly-CSharp.dll|4571557"
@@ -44252,7 +44254,7 @@ msgstr "----------"
 
 # Claude 2026-12-16: translated as a space, so that the strategy map's date reads "Dec 8"
 #   instead of "Dec 8日", like the expedition header's
-#   (was "----------", the empty generic translation)
+#   AI-ADDED, was "----------", the generic entry, which was untranslated
 # Claude 2026-12-16: seen in Vita3K, strategy map's date ("0 Year Dec 8")
 msgctxt "level4_00176.-15|-1"
 msgid "日"
@@ -44292,7 +44294,7 @@ msgstr "----------"
 
 # Claude 2026-12-16: translated as a space, so that the strategy map's date reads "Dec 8"
 #   instead of "Dec 8日", like the expedition header's
-#   (was "----------", the empty generic translation)
+#   AI-ADDED, was "----------", the generic entry, which was untranslated
 # Claude 2026-12-16: seen in Vita3K, strategy map's date ("0 Year Dec 8")
 msgctxt "sharedassets5_00307.-4|-1"
 msgid "日"
@@ -65900,7 +65902,7 @@ msgstr ""
 #   AI-REPLACED-HUMAN, was "Transport      Construction "
 # Claude 2026-12-16: added "Ship", as in the Japanese, which also fills the Vita patch's five
 #   glyphs without padding
-#   (was "Transport Construction")
+#   AI-REPLACED-AI, was "Transport Construction"
 # Claude 2026-12-16: seen in Vita3K, arsenal header for the transport ship recipe, at full length
 #   and squeezed (patch file moved aside), with the header's letter spacing of todo/06
 msgctxt "Assembly-CSharp.dll|4517774"
