@@ -69166,6 +69166,8 @@ msgstr "----------"
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
 #   (was "Development ")
+# Claude 2026-12-17: seen in Vita3K, arsenal header for Equipment Development, at full length,
+#   on Meepmarp
 msgctxt "Assembly-CSharp.dll|4517736"
 msgid "開発"
 msgstr "Development"
