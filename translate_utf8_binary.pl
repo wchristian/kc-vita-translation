@@ -46,8 +46,8 @@ my $generic_ctxt        = "███ generic translation ███";
 my $label_prop_file     = "labelprops.cache";
 my $label_properties;
 my $label_prop_mods;
-my $label_prop_mods_file = "labelprop_mods.cache";
-# The label settings that labelprop_mods.cache can change, to make a translation fit its label.
+my $label_prop_mods_file = "labelprop_mods.json";
+# The label settings that labelprop_mods.json can change, to make a translation fit its label.
 # overflow is what happens to text that is too long: 0 shrinks it, 1 cuts it off, 2 grows the
 # label, 3 grows only its height.
 my @modifiable_label_props = qw( width height font_size font_style alignment overflow max_line_count spacing_x spacing_y );
@@ -457,13 +457,13 @@ sub value_pairs_for_type {
       :                    die "unknown type $type";
 }
 
-# Applies a label's changes from labelprop_mods.cache. A value of 0 is applied too, because some
+# Applies a label's changes from labelprop_mods.json. A value of 0 is applied too, because some
 # settings use it, such as overflow 0 (shrink).
 sub modify_label {
     my ( $file, $obj, $mods ) = @_;
     my %modifiable = map +( $_ => 1 ), @modifiable_label_props;
     my @unknown    = grep !$modifiable{$_}, sort keys $mods->%*;
-    die "labelprop_mods.cache: unknown setting @unknown for $file->{file}. Known settings: @modifiable_label_props\n" if @unknown;
+    die "labelprop_mods.json: unknown setting @unknown for $file->{file}. Known settings: @modifiable_label_props\n" if @unknown;
     $obj->${ \"Set$_" }( $mods->{$_} ) for grep defined $mods->{$_}, sort keys $mods->%*;
     store_file_as_modded $file, 1, $obj->dump;
     return;
