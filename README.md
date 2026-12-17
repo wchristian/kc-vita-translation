@@ -54,6 +54,36 @@ Then create issues with links and explanation of your edited files.
 
 If you want to make it a little nicer for us, make a fork of the repo and create pull requests.
 
+### Translations Made By AI
+
+Since 2026-12, some translations in kc.po have been written or changed by Claude, an AI.
+Each of them has translator comments that say so: a dated line for every change, and a
+marker that says what the change replaced.
+
+```
+# Claude 2026-12-16: reworded to say what can't be done; the game shows it only when Fleet
+#   Expedition is chosen for fleet 1 (DeckModel.IsValidMission)
+#   AI-REPLACED-HUMAN, was "It can not be performed in the first fleet"
+# Claude 2026-12-16: seen in Vita3K, strategy map, Fleet Expedition chosen for fleet 1
+msgctxt "Assembly-CSharp.dll|4500712"
+msgid "第一艦隊では実行できません"
+msgstr "No expeditions for the First Fleet"
+```
+
+- `AI-REPLACED-HUMAN, was "..."`: Claude replaced a human's translation, which is quoted as
+  it was.
+- `AI-ADDED, was untranslated`: Claude translated an entry that had no translation.
+- `AI-REPLACED-AI, was "..."`: Claude changed its own earlier translation.
+
+Search for `AI-REPLACED-HUMAN` to find the human translations Claude overrode. Entries
+without a `# Claude` line are human work.
+
+A `seen in Vita3K` or `seen on a Vita` line records that the text was checked in the game.
+When you edit or review one of these entries, add a line of your own below the others and
+leave theirs as they are, for example `# YourName 2026-12-18: reviewed`.
+`perl list_unchecked_translations.pl` lists Claude's translations that nobody has seen in the
+game or that no human has reviewed yet.
+
 Further information is here: [README_mith.txt](README_mith.txt), and [the wiki](../../wiki) for some supplementary information.
 
 Building The Patch
