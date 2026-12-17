@@ -596,6 +596,22 @@ sub escape_for_po {
     return $text;
 }
 
+# Reads the translator comments of each entry again from the file, keeping their indentation,
+# because Locale::PO's loader matches them with /^#\s+(.*)/, which takes every space after the #.
+sub restore_comment_indentation {
+    my ( $file, @pos ) = @_;
+    my @lines = split /\r?\n/, io($file)->utf8->all;
+    for my $po ( grep defined $_->comment, @pos ) {
+        my @comment;
+        for my $line ( @lines[ $po->loaded_line_number - 1 .. $#lines ] ) {
+            last if $line eq "";
+            push @comment, $1 if $line =~ /^#\s(.*)/ or $line =~ /^#()$/;
+        }
+        $po->comment( join "\n", @comment );
+    }
+    return;
+}
+
 sub po_ctxt {
     my ( $file, $offset ) = @_;
     my @parts = split m@/@, $file->{file};
@@ -846,6 +862,7 @@ sub run {
     say "loading po file";
     my ( $pofile, $unused_ctxt_marker ) = qw( kc.po ---------- );
     my @pof = ( -f $pofile ? Locale::PO->load_file_asarray( $pofile, "UTF-8" ) : [] )->@*;
+    restore_comment_indentation $pofile, @pof if -f $pofile;
     for my $po ( @pof[ 1 .. $#pof ] ) {
         my $c = $po->dequote( $po->msgctxt ) || "";
         $c = "" if $c eq $generic_ctxt;
