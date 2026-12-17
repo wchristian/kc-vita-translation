@@ -4,6 +4,7 @@ requires 'Array::Split';
 requires 'Capture::Tiny';
 requires 'Devel::Confess';
 requires 'Digest::SHA1';
+requires 'Feature::Compat::Try';
 requires 'File::Which';
 requires 'Getopt::Long::Descriptive';
 requires 'IO::All';

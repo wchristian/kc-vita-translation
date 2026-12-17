@@ -1,6 +1,7 @@
 use 5.020;
 use strictures 2;
 use experimental qw( signatures postderef );
+use Feature::Compat::Try;
 use FindBin '$Bin';
 use Getopt::Long::Descriptive;
 use IO::All -binary;
@@ -22,6 +23,13 @@ _build_translation_patch.pl - build the translation patch, and install it if ask
       --ssh PATH           the ssh program (default: ssh)
       --vita3k-ux0 DIR     install the build into Vita3K, whose ux0 folder this is
       --vita3k-patch DIR   Vita3K's patch folder, needed with --vita3k-ux0
+      --vita3k-copy SHARE=DIR
+                           then copy that install into a portable Vita3K on another
+                           machine, given as the shared folder of its Vita3K.exe and
+                           the same folder as that machine sees it, for example
+                           //buildbox/D/vita3k=D:/vita3k (can be given several times)
+      --vita3k-try SHARE=DIR
+                           the same, but only warn if that fails
       --vita DIR           copy the build onto a Vita, into the game's rePatch folder,
                            for example E:/rePatch/PCSG00684
       --help               show this
@@ -59,6 +67,12 @@ the squeezed ones the Vita patch has: F<grow_dll_strings.pl> writes them into th
 and writes F<PCSG00684_kc-vita-translation.txt> into Vita3K's patch folder (C<--vita3k-patch>),
 which points the game's code at them. To get the untouched game back, delete that file too.
 
+C<--vita3k-copy> and C<--vita3k-try> then mirror the installed game and the patch file
+into F<portable/fs/ux0/app/PCSG00684> and F<portable/patch> of a portable Vita3K on another
+Windows machine, through a network share of its folder. Before that, they close the Vita3K that
+runs from that folder there, over SSH, because its open files can't be replaced; other Vita3Ks
+there stay open. The machine is the host of the share, and its shell may be cmd or PowerShell.
+
 =cut
 
 sub timestamp;
@@ -76,6 +90,8 @@ sub run {
         [ "ssh=s",          "the ssh program", { default => "ssh" } ],
         [ "vita3k-ux0=s",   "install the build into Vita3K, whose ux0 folder this is" ],
         [ "vita3k-patch=s", "Vita3K's patch folder, needed with --vita3k-ux0" ],
+        [ "vita3k-copy=s@", "then copy it into another machine's Vita3K", { default => [] } ],
+        [ "vita3k-try=s@",  "the same, but only warn if that fails",      { default => [] } ],
         [ "vita=s",         "copy the build onto a Vita, into the game's rePatch folder" ],
         [ "help",           "show this", { shortcircuit => 1 } ],
     );
@@ -84,6 +100,9 @@ sub run {
       if $OPT->remote_host and not( $OPT->remote_dir and $OPT->remote_share );
     die "--vita3k-ux0 needs --vita3k-patch\n"
       if $OPT->vita3k_ux0 and not $OPT->vita3k_patch;
+    my @copies = ( map( [ $_, 0 ], $OPT->vita3k_copy->@* ), map [ $_, 1 ], $OPT->vita3k_try->@* );
+    die "--vita3k-copy and --vita3k-try need --vita3k-ux0\n"
+      if @copies and not $OPT->vita3k_ux0;
     assert_vita3k_closed() if $OPT->vita3k_ux0;
 
     chdir $Bin;
@@ -103,8 +122,9 @@ sub run {
     unshift @steps,
       unpack_original_files => unityex_step( "unpack_original_files", undef, "kc_original_unpack" )
       if not -d "../kc_original_unpack";
-    push @steps, install_into_vita3k => \&install_into_vita3k                 if $OPT->vita3k_ux0;
-    push @steps, vita_copy           => local_step( "vita_copy", $OPT->vita ) if $OPT->vita;
+    push @steps, install_into_vita3k => \&install_into_vita3k if $OPT->vita3k_ux0;
+    push @steps, map vita3k_copy_step( $_->@* ), @copies;
+    push @steps, vita_copy => local_step( "vita_copy", $OPT->vita ) if $OPT->vita;
 
     my $start = time;
     run_steps(@steps);
@@ -189,7 +209,7 @@ sub local_step ( $script, @options ) {
 
 sub install_into_vita3k ($log) {
     assert_vita3k_closed();
-    my $game = $OPT->vita3k_ux0 . "/app/PCSG00684";
+    my $game = vita3k_game();
     die "$game doesn't exist. Install the game in Vita3K first.\n" if not -d $game;
     robocopy( $log, win_path("../kc_original/repatch/PCSG00684"), win_path($game), "/E" );
     robocopy( $log, win_path("../kc_translation_mod_candidate/repatch/PCSG00684"),
@@ -198,6 +218,48 @@ sub install_into_vita3k ($log) {
     run_or_die( $log, "perl", "grow_dll_strings.pl", "--dll",
         "$game/Media/Managed/Assembly-CSharp.dll",
         "--patch-file", $OPT->vita3k_patch . "/PCSG00684_kc-vita-translation.txt" );
+    return;
+}
+
+sub vita3k_game { $OPT->vita3k_ux0 . "/app/PCSG00684" }
+
+sub vita3k_copy_step ( $target, $optional ) {
+    my ( $share, $dir ) = split /=/, $target, 2;
+    my ($host) = $share =~ m{\A//([^/]+)/};
+    die "a Vita3K to copy into must be given as SHARE=DIR, such as //buildbox/D/vita3k=D:/vita3k,"
+      . " not $target\n"
+      if not $host or not $dir;
+    my $copy = sub ($log) {
+        close_remote_vita3k( $log, $host, $dir );
+        my $portable = "$share/portable" =~ tr{/}{\\}r;
+        robocopy( $log, win_path( vita3k_game() ), "$portable\\fs\\ux0\\app\\PCSG00684", "/MIR" );
+        robocopy( $log, win_path( $OPT->vita3k_patch ),
+            "$portable\\patch", "PCSG00684_kc-vita-translation.txt" );
+        return;
+    };
+    return "copy_into_vita3k_on_$host" => $copy if not $optional;
+    return "copy_into_vita3k_on_$host" => sub ($log) {
+        try { $copy->($log) }
+        catch ($error) {
+            warn "WARNING: not installed into Vita3K on $host, so it runs an older build:$error"
+        }
+        return;
+    };
+}
+
+# Retries, because looking up the machine's name on the local network fails now and then.
+sub close_remote_vita3k ( $log, $host, $dir ) {
+    my $exe = "$dir/Vita3K.exe" =~ tr{/}{\\}r;
+    my $command =
+        qq[powershell -NoProfile -Command "Get-Process Vita3K -ErrorAction SilentlyContinue]
+      . qq[ | Where-Object Path -eq '$exe' | Stop-Process; Start-Sleep 2"];
+    for my $wait ( 1, 2, 4, 8, 0 ) {
+        return
+          if not run_logged( $log, $OPT->ssh, qw( -o BatchMode=yes -o ConnectTimeout=10 ),
+            $host, $command );
+        die failure( $log, "closing Vita3K on $host failed" ) if not $wait;
+        sleep $wait;
+    }
     return;
 }
 
