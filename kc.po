@@ -6337,7 +6337,7 @@ msgstr ""
 
 # Claude 2026-12-16: 番艦 is the ship's number in its class, not "battleship"; the ship album
 #   shows it under the name, as "Akatsuki-class #4" (UIShipAlbumDetail)
-#   (was "{0} {1}Battleship")
+#   AI-REPLACED-HUMAN, was "{0} {1}Battleship"
 # Claude 2026-12-16: seen in Vita3K, ship album page of Inazuma ("Akatsuki-class #4")
 msgctxt "Assembly-CSharp.dll|4488604"
 msgid "{0} {1}番艦"
@@ -6406,7 +6406,7 @@ msgstr ""
 # SortieMap.Defines
 # Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
 #   itself
-#   (was "{0}x{1}\nGained!\\x{200B}")
+#   AI-REPLACED-HUMAN, was "{0}x{1}\nGained!\\x{200B}"
 msgctxt "███ generic translation ███"
 msgid ""
 "{0}x{1}\n"
@@ -8434,7 +8434,7 @@ msgstr "\""
 # Production.ProdBattleRewardItem
 # Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
 #   itself
-#   (was "\"\\x{200B}")
+#   AI-REPLACED-HUMAN, was "\"\\x{200B}"
 msgctxt "Assembly-CSharp.dll|4492306"
 msgid "」を"
 msgstr "\""
@@ -8442,7 +8442,7 @@ msgstr "\""
 # Production.ProdBattleRewardItem
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
-#   (was "\" acquired. ")
+#   AI-REPLACED-HUMAN, was "\" acquired. "
 msgctxt "Assembly-CSharp.dll|4492328"
 msgid "」を入手しました。"
 msgstr "\" acquired."
@@ -9752,7 +9752,7 @@ msgstr "----------"
 # I need to see it in use for flavour. Knofbath translation does not feel right at this time. since the tr was VERY short i added zero width spaces
 # Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
 #   itself
-#   (was "Here!\\x{200B}\\x{200B}\\x{200B}")
+#   AI-REPLACED-HUMAN, was "Here!\\x{200B}\\x{200B}\\x{200B}"
 msgctxt "Assembly-CSharp.dll|4564885"
 msgid "えいえいえーいっ"
 msgstr "Here!"
@@ -12094,7 +12094,7 @@ msgstr "----------"
 
 # Claude 2026-12-14: added a leading space, because the strategy map's date joins it to the
 # year (StrategyUpperInfo.UpdateDayLabel)
-# (was "Year")
+# AI-REPLACED-HUMAN, was "Year"
 # Claude 2026-12-15: seen in Vita3K, strategy map ("0 Year Dec 8日")
 msgctxt "Assembly-CSharp.dll|4571813"
 msgid "の年"
@@ -12102,7 +12102,7 @@ msgstr " Year"
 
 # Claude 2026-12-15: added a leading space, because the strategy map's day change animation
 # joins it to the year (DayAnimation.StartDayAnimation)
-# (was "Year ")
+# AI-REPLACED-HUMAN, was "Year "
 # Claude 2026-12-15: seen in Vita3K, strategy map's day change animation after Turn End
 #   ("0 Year Dec 9日")
 msgctxt "Assembly-CSharp.dll|4571819"
@@ -12111,7 +12111,7 @@ msgstr " Year "
 
 # Claude 2026-12-15: added a leading space, because the expedition screen's header joins it to
 # the year (UIMissionHeader.Refresh)
-# (was "Year　")
+# AI-REPLACED-HUMAN, was "Year　"
 # Claude 2026-12-16: seen in Vita3K, expedition screen's header ("1 Year　Apr 26 日")
 msgctxt "Assembly-CSharp.dll|4609037"
 msgid "の年　"
@@ -31471,7 +31471,7 @@ msgstr "Large Sonar"
 # Large Ship Construction | .Arsenal.TaskConstructManager
 # Claude 2026-12-16: removed the padding for the Vita patch's byte length, which the build adds
 #   itself
-#   (was "LSC\\x{200B}")
+#   AI-REPLACED-HUMAN, was "LSC\\x{200B}"
 msgctxt "Assembly-CSharp.dll|4517764"
 msgid "大型建造"
 msgstr "LSC"
@@ -33313,7 +33313,7 @@ msgstr "Construction"
 # factory ship construction subscreen
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
-#   (was "Construction ")
+#   AI-REPLACED-HUMAN, was "Construction "
 # Claude 2026-12-16: seen in Vita3K, arsenal header for Ship Construction, at full length and
 #   squeezed (patch file moved aside), with the header's letter spacing of todo/06
 msgctxt "Assembly-CSharp.dll|4517710"
@@ -44146,14 +44146,14 @@ msgstr "----------"
 
 # Claude 2026-12-14: added a leading space, because the ending's ship list joins it to the
 # fleet name (EndingShipView.SetLabel)
-# (was "Flagship")
+# AI-REPLACED-HUMAN, was "Flagship"
 msgctxt "Assembly-CSharp.dll|4512780"
 msgid "旗艦"
 msgstr " Flagship"
 
 # Claude 2026-12-14: added a leading space, because the strategy map's fleet info joins it to
 # the fleet name (StrategyBottomInfo)
-# (was "Flagship\n")
+# AI-REPLACED-HUMAN, was "Flagship\n"
 # Claude 2026-12-15: seen in Vita3K, strategy map (Mithaldu's screenshot of 2026-12-14)
 msgctxt "Assembly-CSharp.dll|4571525"
 msgid "旗艦\n"
@@ -45540,7 +45540,7 @@ msgstr "----------"
 # Number of Undeployed Vessels:{0}(Moving to this Region:{1}) - Total
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
-#   (was "Number of Transports:{0} (moving to this area: {1})  - Total number: {2}")
+#   AI-REPLACED-HUMAN, was "Number of Transports:{0} (moving to this area: {1})  - Total number: {2}"
 msgctxt "Assembly-CSharp.dll|4595279"
 msgid "未配備の輸送船数:{0}(この海域への移動中:{1}) - 総数:{2}"
 msgstr "Number of Transports:{0} (moving to this area: {1}) - Total number: {2}"
@@ -58528,7 +58528,7 @@ msgstr "It is the first fleet."
 
 # Claude 2026-12-16: reworded to say what can't be done; the game shows it only when Fleet
 #   Expedition is chosen for fleet 1 (DeckModel.IsValidMission)
-#   (was "It can not be performed in the first fleet")
+#   AI-REPLACED-HUMAN, was "It can not be performed in the first fleet"
 # Claude 2026-12-16: seen in Vita3K, strategy map, Fleet Expedition chosen for fleet 1
 msgctxt "Assembly-CSharp.dll|4500712"
 msgid "第一艦隊では実行できません"
@@ -65578,7 +65578,7 @@ msgstr ""
 # Claude 2026-12-15: the arsenal's dialog joins it, the count and 隻入手しました, so the two
 # halves now read "Got 3 Transport Ship(s)"; the count can be 1, and the Vita patch's glyphs
 # leave no room for more
-# (was "Transport Ship")
+# AI-REPLACED-HUMAN, was "Transport Ship"
 # Claude 2026-12-15: seen in Vita3K, arsenal after a transport construction ("Got 1 Transport
 #   Ship(s)")
 msgctxt "Assembly-CSharp.dll|4516784"
@@ -65897,7 +65897,7 @@ msgstr ""
 # title transport ship factory screen, has issues with spaces between chars
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
-#   (was "Transport      Construction ")
+#   AI-REPLACED-HUMAN, was "Transport      Construction "
 # Claude 2026-12-16: added "Ship", as in the Japanese, which also fills the Vita patch's five
 #   glyphs without padding
 #   (was "Transport Construction")
@@ -69182,7 +69182,7 @@ msgstr "----------"
 # factory equipment development subscreen
 # Claude 2026-12-16: removed the padding for the Vita patch's glyphs, which the build adds
 #   itself now
-#   (was "Development ")
+#   AI-REPLACED-HUMAN, was "Development "
 # Claude 2026-12-17: seen in Vita3K, arsenal header for Equipment Development, at full length,
 #   on Meepmarp
 msgctxt "Assembly-CSharp.dll|4517736"
@@ -69948,7 +69948,7 @@ msgstr "Ships"
 # main screen transport ship count
 # Claude 2026-12-15: U+F380, an icon of three ships (font_mod_icons/F380.txt), because "Ships"
 # doesn't fit the 16 px box of 隻 next to the number; transform_mods.cache has a fallback with text
-# (was " Ships")
+# AI-REPLACED-HUMAN, was " Ships"
 # Claude 2026-12-15: seen in Vita3K, strategy map
 msgctxt "level4_00076.-15|-1"
 msgid "隻"
@@ -69962,7 +69962,7 @@ msgstr "    Ships"
 # main screen combat ship at sea count
 # Claude 2026-12-15: U+F380, an icon of three ships (font_mod_icons/F380.txt), because "Ships"
 # doesn't fit the 16 px box of 隻 next to the number; transform_mods.cache has a fallback with text
-# (was " Ships")
+# AI-REPLACED-HUMAN, was " Ships"
 # Claude 2026-12-15: seen in Vita3K, strategy map
 msgctxt "level4_00319.-15|-1"
 msgid "隻"
@@ -69989,7 +69989,7 @@ msgstr " Ships"
 
 # 隻 is a counter for ships. this could be very different, | Arsenal.ArsenalTankerDialog
 # Claude 2026-12-15: second half of "Got 3 Transport Ship(s)", see 輸送船を
-# (was "Ships Acquired")
+# AI-REPLACED-HUMAN, was "Ships Acquired"
 # Claude 2026-12-15: seen in Vita3K, arsenal after a transport construction ("Got 1 Transport
 #   Ship(s)")
 msgctxt "Assembly-CSharp.dll|4516794"
