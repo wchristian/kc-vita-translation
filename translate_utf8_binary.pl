@@ -598,6 +598,7 @@ sub escape_for_po {
 
 # Reads the translator comments of each entry again from the file, keeping their indentation,
 # because Locale::PO's loader matches them with /^#\s+(.*)/, which takes every space after the #.
+# Can go once a release has the fix from https://github.com/cosimo/perl5-locale-po/pull/10.
 sub restore_comment_indentation {
     my ( $file, @pos ) = @_;
     my @lines = split /\r?\n/, io($file)->utf8->all;
