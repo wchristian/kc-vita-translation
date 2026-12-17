@@ -90,9 +90,8 @@ The following stuff doesn't need to be done everytime, it's just preparation.
 - install Perl 5.20 or newer (Strawberry Perl or Cygwin's) and the modules from
   the cpanfile: cpanm --installdeps .
   (Imager needs FreeType for Imager::Font::FT2.)
-- install Python 3, so that it runs as "python", and FontForge, which the build
-  finds through the FONTFORGE environment variable, PATH or its default install
-  folders
+- install FontForge, which the build finds through the FONTFORGE environment
+  variable, PATH or its default install folders
 - put unityex in ../unity_tools
 - put the decrypted game in ../kc_original/repatch/PCSG00684
   - decrypt on console: https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-vitashell-decryption-on-console

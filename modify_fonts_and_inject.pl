@@ -52,7 +52,7 @@ sub make_font {
 
     say "modding font with multi-glyphs";
     my $mod_dir = "$work_base\_mod.sfdir";
-    my ( $out, $err, $res ) = capture { system(qq[python font_mod_run.py "$font{name}" "$prepped_path" "$mod_dir"]) };
+    my ( $out, $err, $res ) = capture { system(qq["$^X" font_mod_run.pl "$font{name}" "$prepped_path" "$mod_dir"]) };
     die _clean_and_report $out, $err, $res, $mod_dir if $out or $err or $res;
 
     say "generating font file from mod dir";
