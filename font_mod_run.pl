@@ -12,8 +12,8 @@ font_mod_run.pl - give a font the multi-character glyphs and icons of the patch
 
     perl font_mod_run.pl FONT_NAME SOURCE.sfdir TARGET.sfdir
 
-It works on a font that FontForge saved as a folder of SFD files. It copies SOURCE to TARGET,
-unless TARGET exists already, and renames the font there to FONT_NAME. Each entry of
+It works on a font that FontForge saved as a folder of SFD files. It replaces TARGET with a copy of
+SOURCE and renames the font there to FONT_NAME. Each entry of
 F<font_mod_character_pairs> becomes a glyph in the private use area, from U+E000 on, made of
 references to the glyphs of its characters, so that the binary-patched strings of
 F<Assembly-CSharp.dll> fit more text into their bytes. Each picture in F<font_mod_icons/>
@@ -40,7 +40,7 @@ my %GLYPH_NAMES = (
 run(@ARGV);
 
 sub run ( $font_name, $source_dir, $target_dir ) {
-    copy_font_dir( $source_dir, $target_dir ) if not -d $target_dir;
+    copy_font_dir( $source_dir, $target_dir );
     my @props = read_lines("$target_dir/font.props");
     s/\A(FontName:|FullName:|FamilyName:).*/$1 $font_name\n/s for @props;
 
@@ -57,7 +57,11 @@ sub run ( $font_name, $source_dir, $target_dir ) {
     return;
 }
 
+# Starts from a fresh copy, because the changes below add to what they find: a second run on the
+# same folder would add each glyph to the kerning classes again, and keep the glyphs of pairs that
+# font_mod_character_pairs no longer has.
 sub copy_font_dir ( $source_dir, $target_dir ) {
+    io($target_dir)->rmtree if -d $target_dir;
     io($target_dir)->mkdir;
     $_->copy($target_dir) for io($source_dir)->all_files;
     return;
