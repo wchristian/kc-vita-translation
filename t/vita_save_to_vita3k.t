@@ -7,6 +7,7 @@ use utf8;
 use Capture::Tiny 'capture';
 use File::Temp 'tempdir';
 use IO::All -binary;
+use Path::Tiny 'path';
 
 run();
 done_testing;
@@ -64,7 +65,8 @@ sub convert ( $vita_save, $target, @arguments ) {
     return $stdout;
 }
 
-sub files_in ($dir) { sort map $_->name =~ s{^\Q$dir\E/}{}r, io->dir($dir)->All_Files }
+sub files_in ($dir)    #
+{ sort map path( $_->name )->relative($dir)->stringify, io->dir($dir)->All_Files }
 
 sub test_chosen_order ( $vita_save, $target ) {
     convert( $vita_save, $target, 2, 0 );

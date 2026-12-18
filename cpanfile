@@ -21,5 +21,6 @@ requires 'experimental';
 requires 'strictures', '2';
 
 on test => sub {
+    requires 'Path::Tiny';
     requires 'Test2::V0';
 };
