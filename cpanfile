@@ -7,7 +7,12 @@ requires 'Digest::SHA1';
 requires 'Feature::Compat::Try';
 requires 'File::Which';
 requires 'Getopt::Long::Descriptive';
-requires 'IO::All';
+# Takes IO::All from our fork on GitHub, because 0.87, the newest on CPAN, can't create files on
+# another drive on Windows. cpanm can't find this version by itself, so install it first:
+#   cpanm https://github.com/wchristian/io-all-pm/archive/refs/tags/v0.87001.tar.gz
+# Can go back to plain 'IO::All' once a release has the fix from
+# https://github.com/ingydotnet/io-all-pm/pull/123.
+requires 'IO::All', '0.87001';
 requires 'IPC::Run3';
 requires 'Imager';
 requires 'Imager::Font::FT2';

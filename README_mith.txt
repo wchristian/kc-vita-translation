@@ -88,7 +88,9 @@ in the taskbar but not actually visible, click on that and hit esc once.
 The following stuff doesn't need to be done everytime, it's just preparation.
 
 - install Perl 5.20 or newer (Strawberry Perl or Cygwin's) and the modules from
-  the cpanfile: cpanm --installdeps .
+  the cpanfile, with a fixed IO::All from GitHub first:
+    cpanm https://github.com/wchristian/io-all-pm/archive/refs/tags/v0.87001.tar.gz
+    cpanm --installdeps .
   (Imager needs FreeType for Imager::Font::FT2.)
 - install FontForge, which the build finds through the FONTFORGE environment
   variable, PATH or its default install folders
